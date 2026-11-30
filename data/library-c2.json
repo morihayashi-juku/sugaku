@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（中2）：中2のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c2_ から始める。このファイルは中2の作成チャットだけが書く。",
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "items": [
   {
    "file": "c2_goudou_shoumei_L1_A.pdf",
@@ -354,6 +354,36 @@
    "title": "実力テスト対策① 連立方程式の利用 こたえ",
    "pages": 4,
    "note": "問題に赤で連立方程式・途中式・答えを書きこんだ形",
+   "ans": true
+  },
+  {
+   "file": "c2_nitouhen1.pdf",
+   "step": "c2-sankaku-nitouhen",
+   "title": "二等辺三角形①（定義と性質・角度・証明・逆）",
+   "pages": 4,
+   "note": "各ページにポイント・例題。①定義と性質・角度の基本 ②角度の応用（二等辺三角形が2つ・角の二等分線）③性質の証明（穴うめ）④ことがらの逆・二等辺三角形になるための条件（証明を書く）"
+  },
+  {
+   "file": "c2_nitouhen1_ans.pdf",
+   "step": "c2-sankaku-nitouhen",
+   "title": "二等辺三角形① こたえ",
+   "pages": 4,
+   "note": "問題に赤で答え・途中の考え・証明を書きこんだ形",
+   "ans": true
+  },
+  {
+   "file": "c2_quiz_1130.pdf",
+   "step": "c2-renritsu-bunsho",
+   "title": "月曜の復習小テスト 11/30（連立方程式の利用）",
+   "pages": 1,
+   "note": "11/26 実力テスト対策①の類題5問（代金・入園料・速さ・割引・過不足）。上に解き方の手順のポイントつき（月曜だけの子は説明してから解く）"
+  },
+  {
+   "file": "c2_quiz_1130_ans.pdf",
+   "step": "c2-renritsu-bunsho",
+   "title": "月曜の復習小テスト 11/30 こたえ",
+   "pages": 1,
+   "note": "赤で連立方程式と答え",
    "ans": true
   }
  ]
