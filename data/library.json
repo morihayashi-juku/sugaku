@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ：作ったプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。生徒の JSON からは file 名で呼ぶ。",
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "items": [
   {
    "file": "seifu_shisoku_A.pdf",
@@ -849,6 +849,21 @@
    "title": "計算の順序 ×÷の宿題 こたえ",
    "pages": 6,
    "note": "本人に渡して毎日丸つけ",
+   "ans": true
+  },
+  {
+   "file": "hirei_tejun_A.pdf",
+   "step": "hirei-hirei",
+   "title": "比例の問題の解き方（手順を書き出す）A",
+   "pages": 4,
+   "note": "先生の手順（式はわかる？→ y＝ax に代入して a → 式 → 聞かれているもの → わかっていること → 代入）。その1 全部の欄（6問）／その2 欄の名前だけ（6問）／その3 欄なし（8問）／その4 まとめ（8問）。式がわかる問題・わからない問題をまぜる"
+  },
+  {
+   "file": "hirei_tejun_A_ans.pdf",
+   "step": "hirei-hirei",
+   "title": "比例の問題の解き方（手順を書き出す）A こたえ",
+   "pages": 4,
+   "note": "手順の順に赤で書きこんだ形",
    "ans": true
   }
  ]
