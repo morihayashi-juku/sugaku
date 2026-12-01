@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（高1）：高1のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は k1_ から始める。このファイルは高1の作成チャットだけが書く。",
- "updated": "2026-11-27",
+ "updated": "2026-12-01",
  "items": [
   {
    "file": "k1_niji_matome_kiso.pdf",
@@ -382,6 +382,21 @@
    "file": "k1_fukushuu_1gakki_ans.pdf",
    "step": "k1-fukushuu-review",
    "title": "1学期の復習（やさしめ）こたえ",
+   "pages": 4,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
+  },
+  {
+   "file": "k1_zukei_hiritsu_1.pdf",
+   "step": "k1-zukei-sankaku",
+   "title": "三角形と比（平行線と線分の比・内分と外分・角の二等分線と比）",
+   "pages": 4,
+   "note": "A4 4ページ（その1〜その4・各4問）。各ページにポイントつき。学校の進度（角の二等分線と比まで）に合わせた授業用"
+  },
+  {
+   "file": "k1_zukei_hiritsu_1_ans.pdf",
+   "step": "k1-zukei-sankaku",
+   "title": "三角形と比 こたえ",
    "pages": 4,
    "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
    "ans": true
