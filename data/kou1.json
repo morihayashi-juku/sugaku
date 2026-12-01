@@ -245,12 +245,25 @@
      ]
     },
     {
+     "kind": "lesson",
+     "day": "tue",
+     "label": "火曜 12/1 追加：内分と外分の練習",
+     "items": [
+      {
+       "file": "k1_naibun_gaibun_1.pdf"
+      }
+     ]
+    },
+    {
      "kind": "teacher",
      "day": "tue",
      "label": "火曜 12/1 のこたえ（先生用）",
      "items": [
       {
        "file": "k1_zukei_hiritsu_1_ans.pdf"
+      },
+      {
+       "file": "k1_naibun_gaibun_1_ans.pdf"
       }
      ]
     }

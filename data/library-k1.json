@@ -400,6 +400,21 @@
    "pages": 4,
    "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
    "ans": true
+  },
+  {
+   "file": "k1_naibun_gaibun_1.pdf",
+   "step": "k1-zukei-sankaku",
+   "title": "内分と外分の練習（数直線にしるす・長さを求める）",
+   "pages": 2,
+   "note": "A4 2ページ。その1＝数直線に内分点・外分点をしるす（4本）／その2＝長さを求める（8問）。ポイントつき"
+  },
+  {
+   "file": "k1_naibun_gaibun_1_ans.pdf",
+   "step": "k1-zukei-sankaku",
+   "title": "内分と外分の練習 こたえ",
+   "pages": 2,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
   }
  ]
 }
