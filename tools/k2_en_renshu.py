@@ -99,7 +99,7 @@ def eq_work(a, b, r2):
 
 
 def header(no, title):
-    return f"""<div class="hd"><div class="ht"><span class="tag">数学Ⅱ 円の方程式 練習 その{no}</span>{title}<span class="key">解答</span></div>
+    return f"""<div class="hd"><div class="ht"><span class="tag">数学Ⅱ 円の方程式 {TAG} その{no}</span>{title}<span class="key">解答</span></div>
 <div class="nm">名前（　　　　　　　　）</div></div>"""
 
 
@@ -187,6 +187,8 @@ def page3():
 # ---------- その4 接する円＋まとめ ----------
 P4x = [(2, 5), (-3, -4), (5, -1)]
 P4y = [(-6, 2), (3, -7), (-1, 4)]
+MATOME = {"eq": ((-2, 6), 8), "read": (-5, 3, 45), "thru": ((4, -1), (-2, 7)), "tangent": ((-5, 2), "x")}
+TAG = "練習"  # ヘッダーの「円の方程式 練習 その1」
 
 
 def page4():
@@ -207,20 +209,24 @@ def page4():
 
     # まとめ（大問1・2・3を1問ずつ＋接する円）
     m = []
-    a, b, r2 = -2, 6, 8
+    (a, b), r2 = MATOME["eq"]
     check(a, b, r2)
     m.append(it(1, f"中心 {M(pt(a, b))}、半径 {M(sq(r2))} の円の方程式を求めよ。", ans(M(std(a, b, r2)), 54), M(eq_work(a, b, r2))))
-    a, b, r2 = -5, 3, 45
+    a, b, r2 = MATOME["read"]
     check(a, b, r2)
     m.append(it(2, f"円 {M(std(a, b, r2))} の中心の座標と半径を求めよ。",
                 "中心 " + ans(M(pt(a, b)), 24) + "　半径 " + ans(M(sq(r2)), 16), M(sq_work(r2))))
-    a, b, px, py = 4, -1, -2, 7
+    (a, b), (px, py) = MATOME["thru"]
     r2, w = thru_work(a, b, px, py)
-    assert r2 == 100
+    check(a, b, r2)
     m.append(it(3, f"中心が点 {M(pt(a, b))} で、点 {M(pt(px, py))} を通る円の方程式を求めよ。", ans(M(std(a, b, r2)), 54), M(w)))
-    a, b = -5, 2
-    m.append(it(4, f"中心が点 {M(pt(a, b))} で、$x$軸に接する円の方程式を求めよ。", ans(M(std(a, b, b * b)), 54),
-                f"半径＝中心の $y$座標の絶対値＝{M(f'|{b}|={abs(b)}')}"))
+    (a, b), axis = MATOME["tangent"]
+    if axis == "x":
+        r, w = abs(b), f"半径＝中心の $y$座標の絶対値＝{M(f'|{b}|={abs(b)}')}"
+    else:
+        r, w = abs(a), f"半径＝中心の $x$座標の絶対値＝{M(f'|{a}|={abs(a)}')}"
+    check(a, b, r * r)
+    m.append(it(4, f"中心が点 {M(pt(a, b))} で、${axis}$軸に接する円の方程式を求めよ。", ans(M(std(a, b, r * r)), 54), w))
     return f"""<section class="page">
 {header(4, "軸に接する円・まとめ")}
 <div class="box"><b>ポイント</b>　$x$軸に接する円 → 半径＝中心の <b>$y$座標</b>の絶対値　／　$y$軸に接する円 → 半径＝中心の <b>$x$座標</b>の絶対値<br>
@@ -260,7 +266,8 @@ h3 { font-size: 11pt; margin: 3mm 0 2mm; font-weight:700; }
 .mondai .key { display:none; }
 """
 
-html = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
+def make_html():
+    return f"""<!DOCTYPE html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="file://{KATEX}/katex.min.css">
 <script src="file://{KATEX}/katex.min.js"></script>
 <script src="file://{KATEX}/contrib/auto-render.min.js"></script>
@@ -272,13 +279,16 @@ document.body.setAttribute("data-done","1");
 </script>
 </body></html>"""
 
-if __name__ == "__main__":
+
+def render(name=None):
     from playwright.sync_api import sync_playwright
 
+    name = name or NAME
+    html = make_html()
     with sync_playwright() as pw:
         br = pw.chromium.launch()
-        for mode, fname in [("mondai", f"{NAME}.pdf"), ("kaitou", f"{NAME}_ans.pdf")]:
-            hp = pathlib.Path(f"/tmp/{NAME}_{mode}.html")
+        for mode, fname in [("mondai", f"{name}.pdf"), ("kaitou", f"{name}_ans.pdf")]:
+            hp = pathlib.Path(f"/tmp/{name}_{mode}.html")
             hp.write_text(html.replace("__MODE__", mode), encoding="utf-8")
             pg = br.new_page()
             pg.goto(f"file://{hp.resolve()}")
@@ -294,3 +304,7 @@ if __name__ == "__main__":
             pg.pdf(path=str(OUT / fname), format="A4", print_background=True, prefer_css_page_size=True)
             pg.close()
         br.close()
+
+
+if __name__ == "__main__":
+    render()
