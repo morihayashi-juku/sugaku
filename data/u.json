@@ -1,6 +1,6 @@
 {
  "_memo": "U（月木）の教材と記録。sets の最後に足し、前の cur を消して新しいほうに \"cur\": true。items は library.json の file 名（copies・note は上書きできる）。log は新しいものを上に。",
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "name": "U",
  "longName": "U（月・木）",
  "days": [
@@ -12,8 +12,8 @@
   "正負の数と基本の方程式はできる。分数などが入った複雑な方程式がまだ。"
  ],
  "now": {
-  "step": "hirei-hirei",
-  "text": "比例の基本をもう1回（C・D）。次は反比例の基本"
+  "step": "heimen-kihon",
+  "text": "平面図形の基本（図形の呼び方・記号）と面積の復習。比例・反比例も復習"
  },
  "checks": [
   [
@@ -30,6 +30,10 @@
   ]
  ],
  "log": [
+  {
+   "date": "2026-12-03",
+   "text": "平面図形の基本と面積の復習（⑥）。その4 は比例・反比例の復習。"
+  },
   {
    "date": "2026-11-30",
    "text": "まだ計算の順序の定着ができていない。"
@@ -272,7 +276,6 @@
    "steps": [
     "hirei-hirei"
    ],
-   "cur": true,
    "note": "11/26 先生の希望で、比例をもう1回（パターン C・D）。木 11/26＝C、月 11/30 の自習＝D。次は反比例の基本。 11/30 の自習は、先生の希望で「手順を書き出す」プリントに差しかえ（D は予備）。",
    "groups": [
     {
@@ -312,6 +315,37 @@
       {
        "file": "hirei_kihon_D_ans.pdf",
        "copies": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "label": "⑥",
+   "title": "平面図形の基本と面積＋比例・反比例の復習",
+   "steps": [
+    "heimen-kihon",
+    "hirei-hirei"
+   ],
+   "cur": true,
+   "note": "12/3〜。その1〜3＝平面図形の図形の呼び方と面積の復習、その4＝比例・反比例の復習（先生の手順で）。",
+   "groups": [
+    {
+     "kind": "thu",
+     "label": "木曜 12/3（授業）",
+     "items": [
+      {
+       "file": "heimen_kihon_un.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "teacher",
+     "label": "こたえ（先生用）",
+     "items": [
+      {
+       "file": "heimen_kihon_un_ans.pdf"
       }
      ]
     }

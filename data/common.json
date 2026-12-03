@@ -144,6 +144,10 @@
    "grade": "中1",
    "steps": [
     {
+     "id": "heimen-kihon",
+     "name": "図形の基本（直線・角・記号・円）と面積の復習"
+    },
+    {
      "id": "heimen-idou",
      "name": "図形の移動"
     },
