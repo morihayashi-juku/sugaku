@@ -415,6 +415,516 @@
    "pages": 4,
    "note": "問題に赤で途中式と答えを書きこんだ形",
    "ans": true
+  },
+  {
+   "file": "c2_jitsu_r101_d1.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問1 小問集合",
+   "pages": 1,
+   "note": "計算・比例式・反比例・五角形の角・垂線の作図の手順"
+  },
+  {
+   "file": "c2_jitsu_r101_d1_ans.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問1 小問集合 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r101_renritsu.pdf",
+   "step": "c3jitsu-renritsu",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問2-1 連立方程式の利用",
+   "pages": 1,
+   "note": "去年と今年の生徒数（男子4％・女子5％減少）。表の式・男子と女子の人数"
+  },
+  {
+   "file": "c2_jitsu_r101_renritsu_ans.pdf",
+   "step": "c3jitsu-renritsu",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問2-1 連立方程式の利用 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r101_data.pdf",
+   "step": "c3jitsu-data",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問2-2 データの活用",
+   "pages": 1,
+   "note": "たまごの重さ10個。最頻値・中央値と比べて軽いか重いか"
+  },
+  {
+   "file": "c2_jitsu_r101_data_ans.pdf",
+   "step": "c3jitsu-data",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問2-2 データの活用 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r101_moji.pdf",
+   "step": "c3jitsu-moji",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問3-1・2 文字式の利用",
+   "pages": 1,
+   "note": "偶数を選ぶ・連続する3つの整数の和が3の倍数になる説明（穴うめ）"
+  },
+  {
+   "file": "c2_jitsu_r101_moji_ans.pdf",
+   "step": "c3jitsu-moji",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問3-1・2 文字式の利用 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r101_zukei.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問3-3 平面図形（合同の証明）",
+   "pages": 1,
+   "note": "中点と平行線で AC＝DB の証明・角・図の位置を変えたとき"
+  },
+  {
+   "file": "c2_jitsu_r101_zukei_ans.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問3-3 平面図形（合同の証明） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r101_ichiji.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問4 一次関数",
+   "pages": 1,
+   "note": "2直線の交点・平行な直線の式・△CDEの面積"
+  },
+  {
+   "file": "c2_jitsu_r101_ichiji_ans.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問4 一次関数 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r101_kuukan.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問5 空間図形",
+   "pages": 1,
+   "note": "立方体。辺と平行な面・△EMNの名称・正八面体の切り口の面積と体積"
+  },
+  {
+   "file": "c2_jitsu_r101_kuukan_ans.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r1-2-01",
+   "title": "令和元年度 2年・1月 大問5 空間図形 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r201_d1.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問1 小問集合",
+   "pages": 1,
+   "note": "計算・素因数分解・連立方程式・反比例・正九角形・折り目の作図"
+  },
+  {
+   "file": "c2_jitsu_r201_d1_ans.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問1 小問集合 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r201_data.pdf",
+   "step": "c3jitsu-data",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問2-1 データの活用",
+   "pages": 1,
+   "note": "読書時間の度数分布表。度数・最頻値と中央値・累積相対度数で説明"
+  },
+  {
+   "file": "c2_jitsu_r201_data_ans.pdf",
+   "step": "c3jitsu-data",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問2-1 データの活用 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r201_moji.pdf",
+   "step": "c3jitsu-moji",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問2-2 文字式の利用（規則性）",
+   "pages": 1,
+   "note": "ランニングの順序と曜日。31日目・10回目の曜日・n回目は何日目か"
+  },
+  {
+   "file": "c2_jitsu_r201_moji_ans.pdf",
+   "step": "c3jitsu-moji",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問2-2 文字式の利用（規則性） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r201_ichiji.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問3 一次関数（動点）",
+   "pages": 1,
+   "note": "台形の辺を動く点Pと△DPBの面積。式・変域ごとの式・面積が等しくなるとき"
+  },
+  {
+   "file": "c2_jitsu_r201_ichiji_ans.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問3 一次関数（動点） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r201_zukei.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問4 平面図形（合同の証明）",
+   "pages": 1,
+   "note": "正方形とBE＝CF。△ABE≡△BCFの証明・角・面積・EGの長さ"
+  },
+  {
+   "file": "c2_jitsu_r201_zukei_ans.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問4 平面図形（合同の証明） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r201_kuukan.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問5 空間図形（円錐）",
+   "pages": 1,
+   "note": "直角三角形を回転させた円錐。切り口・展開図・体積・切った立体の側面積"
+  },
+  {
+   "file": "c2_jitsu_r201_kuukan_ans.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r2-2-01",
+   "title": "令和2年度 2年・1月 大問5 空間図形（円錐） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r301_d1.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問1 小問集合",
+   "pages": 1,
+   "note": "計算・素因数分解・比例式・反比例・正二十角形・のりしろの文字式・75°の作図"
+  },
+  {
+   "file": "c2_jitsu_r301_d1_ans.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問1 小問集合 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r301_data.pdf",
+   "step": "c3jitsu-data",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問2-1 データの活用",
+   "pages": 1,
+   "note": "50m走の度数分布表と累積度数。階級の幅・中央値の階級・達成率で説明"
+  },
+  {
+   "file": "c2_jitsu_r301_data_ans.pdf",
+   "step": "c3jitsu-data",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問2-1 データの活用 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r301_renritsu.pdf",
+   "step": "c3jitsu-renritsu",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問2-2 連立方程式の利用",
+   "pages": 1,
+   "note": "遊園地の入園料（学生割引）。おとなと小学生の人数"
+  },
+  {
+   "file": "c2_jitsu_r301_renritsu_ans.pdf",
+   "step": "c3jitsu-renritsu",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問2-2 連立方程式の利用 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r301_ichiji.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問3 一次関数",
+   "pages": 1,
+   "note": "排水のグラフの形・2直線の交点とa・△ABCの面積"
+  },
+  {
+   "file": "c2_jitsu_r301_ichiji_ans.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問3 一次関数 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r301_zukei.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問4 平面図形（合同の証明）",
+   "pages": 1,
+   "note": "正三角形とBD＝CE。△ABD≡△BCEの証明・角・長さ"
+  },
+  {
+   "file": "c2_jitsu_r301_zukei_ans.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問4 平面図形（合同の証明） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r301_kuukan.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問5 空間図形（円柱）",
+   "pages": 1,
+   "note": "円柱の展開図・体積・中心角120°で切った立体の表面積"
+  },
+  {
+   "file": "c2_jitsu_r301_kuukan_ans.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r3-2-01",
+   "title": "令和3年度 2年・1月 大問5 空間図形（円柱） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r401_d1.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問1 小問集合",
+   "pages": 1,
+   "note": "計算・方程式・式の値・連立方程式・反比例・正十角形・円の中心の作図"
+  },
+  {
+   "file": "c2_jitsu_r401_d1_ans.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問1 小問集合 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r401_kuukan.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問2 空間図形（円錐）",
+   "pages": 1,
+   "note": "円錐の展開図（中心角60°）・表面積・いちばん短いひも"
+  },
+  {
+   "file": "c2_jitsu_r401_kuukan_ans.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問2 空間図形（円錐） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r401_data.pdf",
+   "step": "c3jitsu-data",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問3 データの活用",
+   "pages": 2,
+   "note": "通学時間の相対度数・累積相対度数。空らん・中央値の階級値・最頻値・人数を求めて説明"
+  },
+  {
+   "file": "c2_jitsu_r401_data_ans.pdf",
+   "step": "c3jitsu-data",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問3 データの活用 こたえ",
+   "pages": 2,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r401_zukei.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問4 平面図形（合同の証明）",
+   "pages": 2,
+   "note": "直角二等辺三角形と直線ℓ。△DBA≡△EACの穴うめ証明・台形の面積"
+  },
+  {
+   "file": "c2_jitsu_r401_zukei_ans.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問4 平面図形（合同の証明） こたえ",
+   "pages": 2,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r401_ichiji.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問5 一次関数",
+   "pages": 1,
+   "note": "y＝3x と正方形ABCD。座標・直線ACの式・傾き3/2の直線とx軸の交点"
+  },
+  {
+   "file": "c2_jitsu_r401_ichiji_ans.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r4-2-01",
+   "title": "令和4年度 2年・1月 大問5 一次関数 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r501_d1.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問1 小問集合",
+   "pages": 1,
+   "note": "計算・素因数分解・等式の変形・小数の方程式・正十二角形・垂直二等分線と角の二等分線の作図"
+  },
+  {
+   "file": "c2_jitsu_r501_d1_ans.pdf",
+   "step": "c3jitsu-d1",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問1 小問集合 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r501_data.pdf",
+   "step": "c3jitsu-data",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問2-1 データの活用",
+   "pages": 1,
+   "note": "フリースローのヒストグラム（男女）。正しいものを選ぶ・累積相対度数で説明"
+  },
+  {
+   "file": "c2_jitsu_r501_data_ans.pdf",
+   "step": "c3jitsu-data",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問2-1 データの活用 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r501_renritsu.pdf",
+   "step": "c3jitsu-renritsu",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問2-2 連立方程式の利用",
+   "pages": 1,
+   "note": "池のまわりを歩く速さ（出会う・追い抜く）"
+  },
+  {
+   "file": "c2_jitsu_r501_renritsu_ans.pdf",
+   "step": "c3jitsu-renritsu",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問2-2 連立方程式の利用 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r501_ichiji.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問3 一次関数",
+   "pages": 1,
+   "note": "2直線の交点・a・BCの長さ・△ADEの面積"
+  },
+  {
+   "file": "c2_jitsu_r501_ichiji_ans.pdf",
+   "step": "c3jitsu-ichiji",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問3 一次関数 こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r501_zukei.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問4 平面図形（合同の証明）",
+   "pages": 1,
+   "note": "四角形とAE＝CF。△ABE≡△CBFの証明・角（文字式）・∠DEF"
+  },
+  {
+   "file": "c2_jitsu_r501_zukei_ans.pdf",
+   "step": "c3jitsu-zukei",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問4 平面図形（合同の証明） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_r501_kuukan.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問5 空間図形（円柱）",
+   "pages": 1,
+   "note": "切り口・側面積・転がる円柱と四角錐の体積"
+  },
+  {
+   "file": "c2_jitsu_r501_kuukan_ans.pdf",
+   "step": "c3jitsu-kuukan",
+   "test": "r5-2-01",
+   "title": "令和5年度 2年・1月 大問5 空間図形（円柱） こたえ",
+   "pages": 1,
+   "note": "問題に赤字で答え・途中式を書き込んだもの",
+   "ans": true
   }
  ]
 }

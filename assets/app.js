@@ -358,13 +358,13 @@ function renderJitsu(J) {
   for (const t of sorted) {
     const key = jitsuMode === "year" ? "y" + t.year : "m" + t.month;
     let g = groups.find(x => x.key === key);
-    if (!g) groups.push(g = {key, name: jitsuMode === "year" ? `令和${t.year}年度` : `${t.month}月`, tests: []});
+    if (!g) groups.push(g = {key, name: jitsuMode === "year" ? `令和${t.year === 1 ? "元" : t.year}年度` : `${t.month}月`, tests: []});
     g.tests.push(t);
   }
   if (jitsuMode === "month") groups.sort((a, b) => schoolMonth(a.tests[0].month) - schoolMonth(b.tests[0].month));
   return bar(groups.map(g => [g.key, g.name, g.tests.reduce((n, t) => n + cnt(all.filter(x => x.test === t.id)), 0)])) + lead
     + groups.map(g => `<section class="unit" id="${esc(X)}-${esc(g.key)}"><h2>${esc(g.name)}</h2><div class="steps">${g.tests.map(t =>
-      testSec(t, jitsuMode === "year" ? (t.sub || `${t.grade}年・${t.month}月`) : `令和${t.year}年度　${t.grade}年`)).join("")}</div></section>`).join("");
+      testSec(t, jitsuMode === "year" ? (t.sub || `${t.grade}年・${t.month}月`) : `令和${t.year === 1 ? "元" : t.year}年度　${t.grade}年`)).join("")}</div></section>`).join("");
 }
 
 /* ------------------------------------------------------------ 画面の切りかえ */
