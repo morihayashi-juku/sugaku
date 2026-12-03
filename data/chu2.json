@@ -29,6 +29,10 @@
  "log": [
   {
    "date": "2026-12-03",
+   "text": "実力テスト（1月）の範囲が出た。対策③（計算・基本問題＋連立方程式を解く・4ページ・12/10 木用）を作った。"
+  },
+  {
+   "date": "2026-12-03",
    "text": "実力テスト対策②（一次関数の利用：グラフと図形・4ページ）を作った。"
   },
   {
@@ -399,6 +403,38 @@
      "items": [
       {
        "file": "c2_jitsu_ichiji1_ans.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c210",
+   "label": "⑩",
+   "steps": [
+    "c2teiki-jitsu",
+    "c2-renritsu-fukuzatsu"
+   ],
+   "title": "実力テスト対策③ 計算・基本問題＋連立方程式を解く",
+   "note": "12/10（木）用。実力テスト（1月）の範囲 1①②③・2① の分。次の月曜（12/14）はこの類題の復習小テスト。",
+   "groups": [
+    {
+     "kind": "lesson",
+     "label": "木曜（授業）",
+     "day": "thu",
+     "items": [
+      {
+       "file": "c2_jitsu_kihon1.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "teacher",
+     "label": "木曜 こたえ（先生用）",
+     "day": "thu",
+     "items": [
+      {
+       "file": "c2_jitsu_kihon1_ans.pdf"
       }
      ]
     }
