@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（中2）：中2のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c2_ から始める。このファイルは中2の作成チャットだけが書く。",
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "items": [
   {
    "file": "c2_goudou_shoumei_L1_A.pdf",
@@ -384,6 +384,21 @@
    "title": "月曜の復習小テスト 11/30 こたえ",
    "pages": 1,
    "note": "赤で連立方程式と答え",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_ichiji1.pdf",
+   "step": "c2-ichiji-riyou",
+   "title": "実力テスト対策② 一次関数の利用（グラフと図形・4ページ）",
+   "pages": 4,
+   "note": "各ページにポイント・例題。①直線の式と交点 ②グラフと三角形の面積（四角形も）③面積を2等分する直線・面積の条件 ④実力テストの形（大問・誘導つき）。図はマス目なし・座標や式を問題文に"
+  },
+  {
+   "file": "c2_jitsu_ichiji1_ans.pdf",
+   "step": "c2-ichiji-riyou",
+   "title": "実力テスト対策② 一次関数の利用 こたえ",
+   "pages": 4,
+   "note": "問題に赤で途中式と答えを書きこんだ形",
    "ans": true
   }
  ]
