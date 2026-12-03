@@ -322,14 +322,20 @@ const xtOf = id => XT.find(T => T.id === id);
 const modeKey = id => `sugaku-${id}-mode`;
 const schoolMonth = m => (m + 8) % 12;                  // 4月＝0 … 3月＝11（学校の1年の順）
 function renderJitsu(J) {
-  const steps = J.steps, tests = J.tests || [], X = J.id;
+  const steps = J.steps, X = J.id;
   let jitsuMode = store.get(modeKey(X), "unit");
+  // 学年のタブ（12/3 先生の希望）：プリントのある回の学年が2つ以上のとき、学年ごとに分けて出す（この端末に残る sugaku-{id}-grade）
+  const hasItems = t => D.library.items.some(x => x.test === t.id);
+  const grades = [...new Set((J.tests || []).filter(hasItems).map(t => t.grade))].sort((a, b) => b - a);
+  let jg = +store.get(`sugaku-${X}-grade`, grades[0]);
+  if (!grades.includes(jg)) jg = grades[0];
+  const tests = (J.tests || []).filter(t => grades.length < 2 || t.grade === jg);
   const TST = new Map(tests.map(t => [t.id, t]));
   const SI = new Map(steps.map((st, i) => [st.id, i]));
   const tOf = x => TST.get(x.test) || {year: 0, grade: 0, month: 4, label: ""};
   const base = x => x.file.replace(/_ans\.pdf$/, ".pdf");
   const byTest = (a, b) => (b.year - a.year) || (a.grade - b.grade) || (schoolMonth(a.month) - schoolMonth(b.month));
-  const all = D.library.items.filter(x => SI.has(x.step));
+  const all = D.library.items.filter(x => SI.has(x.step) && TST.has(x.test));
   // タイルの並び：単元別は回の順、年度別・月別は大問の順。問題とこたえを並べる
   const tilesU = its => its.sort((a, b) => byTest(tOf(a), tOf(b)) || base(a).localeCompare(base(b)) || (a.ans ? 1 : 0) - (b.ans ? 1 : 0));
   const tilesT = its => its.sort((a, b) => (SI.get(a.step) - SI.get(b.step)) || base(a).localeCompare(base(b)) || (a.ans ? 1 : 0) - (b.ans ? 1 : 0));
@@ -339,7 +345,9 @@ function renderJitsu(J) {
   const ML = {unit: "単元別", year: "年度別", month: "月別"};
   const modes = (J.modes || ["unit", "year", "month"]).map(m => [m, ML[m]]);
   if (!modes.some(m => m[0] === jitsuMode)) jitsuMode = "unit";
-  const bar = links => `<div class="libbar"><div class="filters grades" role="group" aria-label="並べかた">${modes.map(([m, l]) =>
+  const gbar = grades.length < 2 ? "" : `<div class="filters grades" role="group" aria-label="学年">${grades.map(g =>
+    `<button type="button" data-act="jitsugrade" data-x="${esc(X)}" data-grade="${g}" aria-pressed="${g === jg}">${g}年</button>`).join("")}</div>`;
+  const bar = links => `<div class="libbar">${gbar}<div class="filters grades" role="group" aria-label="並べかた">${modes.map(([m, l]) =>
     `<button type="button" data-act="jitsumode" data-x="${esc(X)}" data-mode="${m}" aria-pressed="${m === jitsuMode}">${l}</button>`).join("")}</div>${nav(links)}</div>`;
   const lead = `<p class="lead">${esc(J.lead || "")}</p>`;
   const testSec = (t, head) => {
@@ -721,6 +729,10 @@ document.addEventListener("click", e => {
   else if (act === "maruset") {
     const T = D.s[b.dataset.track], s = T.sets.find(x => x.id === b.dataset.set);
     if (s) openViewer(setAnswers(s).map(a => a.file), `${T.name} ${s.label} のこたえ`);
+  }
+  else if (act === "jitsugrade") {
+    const xt = xtOf(b.dataset.x); store.set(`sugaku-${b.dataset.x}-grade`, b.dataset.grade);
+    if (xt) { $("#app").innerHTML = renderJitsu(xt); observeThumbs(); window.scrollTo(0, 0); }
   }
   else if (act === "jitsumode") {
     const xt = xtOf(b.dataset.x); store.set(modeKey(b.dataset.x), b.dataset.mode);
