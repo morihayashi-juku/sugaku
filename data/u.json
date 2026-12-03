@@ -32,6 +32,10 @@
  "log": [
   {
    "date": "2026-12-03",
+   "text": "4ページ目を「比例のつまずき対策」に差しかえ（比例定数・整数×分数・y＝3x と y＝6 のちがい・y への代入・練習＋思い出しテスト）。"
+  },
+  {
+   "date": "2026-12-03",
    "text": "平面図形の基本と面積の復習（⑥）。その4 は比例・反比例の復習。"
   },
   {
@@ -323,13 +327,13 @@
   {
    "id": "u06",
    "label": "⑥",
-   "title": "平面図形の基本と面積＋比例・反比例の復習",
+   "title": "平面図形の基本と面積＋比例のつまずき対策",
    "steps": [
     "heimen-kihon",
     "hirei-hirei"
    ],
    "cur": true,
-   "note": "12/3〜。その1〜3＝平面図形の図形の呼び方と面積の復習、その4＝比例・反比例の復習（先生の手順で）。",
+   "note": "12/3〜。その1〜3＝平面図形の図形の呼び方と面積の復習、4ページ目は「比例のつまずき対策」（6p）に差しかえ（12/3 先生の希望）。思い出しテストは毎回の最初に1回分。",
    "groups": [
     {
      "kind": "thu",
@@ -337,6 +341,12 @@
      "items": [
       {
        "file": "heimen_kihon_un.pdf"
+      },
+      {
+       "file": "hirei_tsumazuki.pdf"
+      },
+      {
+       "file": "hirei_omoidashi.pdf"
       }
      ]
     },
@@ -346,6 +356,12 @@
      "items": [
       {
        "file": "heimen_kihon_un_ans.pdf"
+      },
+      {
+       "file": "hirei_tsumazuki_ans.pdf"
+      },
+      {
+       "file": "hirei_omoidashi_ans.pdf"
       }
      ]
     }

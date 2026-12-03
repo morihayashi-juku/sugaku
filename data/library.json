@@ -870,14 +870,14 @@
    "file": "heimen_kihon_un.pdf",
    "step": "heimen-kihon",
    "title": "平面図形の基本と面積（U・N）",
-   "pages": 4,
-   "note": "その1 直線・線分・半直線・角／その2 垂直・平行・中点・距離・円／その3 面積の求め方の復習／その4 比例・反比例の復習（先生の手順で）"
+   "pages": 3,
+   "note": "その1 直線・線分・半直線・角／その2 垂直・平行・中点・距離・円／その3 面積の求め方の復習（4ページ目は「比例のつまずき対策」に差しかえ）"
   },
   {
    "file": "heimen_kihon_un_ans.pdf",
    "step": "heimen-kihon",
    "title": "平面図形の基本と面積（U・N） こたえ",
-   "pages": 4,
+   "pages": 3,
    "note": "問題に赤で答えを書きこんだ形（図にかく問題は図に赤で）",
    "ans": true
   },
@@ -909,6 +909,36 @@
    "title": "図形の呼び方 宿題（6日分） こたえ",
    "pages": 6,
    "note": "問題に赤で答えを書きこんだ形（図にかく問題は図に赤で）",
+   "ans": true
+  },
+  {
+   "file": "hirei_tsumazuki.pdf",
+   "step": "hirei-hirei",
+   "title": "比例のつまずき対策（書きこみ式）",
+   "pages": 6,
+   "note": "① 比例定数＝いつもかける数（y÷x で確かめ）／② 整数×分数（6×1/5＝6/1×1/5）／③ y＝3x（表ぜんぶ）と y＝6 のとき（1か所）のちがい／④ y への代入（y を□で囲む → (6)＝2x）／⑤ 練習1 探す・代入した式を書く／⑤ 練習2 解く（後半は分数・負の数）"
+  },
+  {
+   "file": "hirei_tsumazuki_ans.pdf",
+   "step": "hirei-hirei",
+   "title": "比例のつまずき対策（書きこみ式） こたえ",
+   "pages": 6,
+   "note": "問題に赤で答えを書きこんだ形",
+   "ans": true
+  },
+  {
+   "file": "hirei_omoidashi.pdf",
+   "step": "hirei-hirei",
+   "title": "比例 思い出しテスト（5問×4回分）",
+   "pages": 1,
+   "note": "毎回の最初に1回分。切って使う。比例定数・整数×分数・代入した式・x を求める・y を求める"
+  },
+  {
+   "file": "hirei_omoidashi_ans.pdf",
+   "step": "hirei-hirei",
+   "title": "比例 思い出しテスト（5問×4回分） こたえ",
+   "pages": 1,
+   "note": "問題に赤で答えを書きこんだ形",
    "ans": true
   }
  ]

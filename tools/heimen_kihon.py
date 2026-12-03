@@ -605,7 +605,8 @@ if __name__ == "__main__":
     docs = []
     for answer in (False, True):
         suf = "_ans" if answer else ""
-        un = common_pages(answer) + [fpage(TITLE, *TIPS[3], PAGE4_UN, 24, answer)]
+        # 12/3 先生の希望：U・N の4ページ目（比例・反比例の復習 PAGE4_UN）は「比例のつまずき対策」（hirei_tsumazuki.py）に差しかえ → 3ページ
+        un = common_pages(answer)
         k = common_pages(answer) + [kpage(TITLE, answer, kp)]
         docs += [(doc(un, answer), f"heimen_kihon_un{suf}.pdf"), (doc(k, answer), f"heimen_kihon_k{suf}.pdf"),
                  (hw(answer), f"heimen_hw1{suf}.pdf")]
