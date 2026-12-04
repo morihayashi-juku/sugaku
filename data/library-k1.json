@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（高1）：高1のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は k1_ から始める。このファイルは高1の作成チャットだけが書く。",
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "items": [
   {
    "file": "k1_niji_matome_kiso.pdf",
@@ -413,6 +413,21 @@
    "step": "k1-zukei-sankaku",
    "title": "内分と外分の練習 こたえ",
    "pages": 2,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
+  },
+  {
+   "file": "k1_en_seishitsu_1.pdf",
+   "step": "k1-zukei-en",
+   "title": "円の性質（円周角の定理・円周角の定理の逆・円に内接する四角形・接線と接線の長さ）",
+   "pages": 4,
+   "note": "A4 4ページ（その1〜その4・各4問）。各ページにポイントつき。学校の進度（接線と接線の長さまで）に合わせた授業用"
+  },
+  {
+   "file": "k1_en_seishitsu_1_ans.pdf",
+   "step": "k1-zukei-en",
+   "title": "円の性質 こたえ",
+   "pages": 4,
    "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
    "ans": true
   }
