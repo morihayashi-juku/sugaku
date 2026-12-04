@@ -462,6 +462,36 @@
    "ans": true
   },
   {
+   "file": "k1_fukkou_r7_1001.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 10/1 2学期中間考査【前段】",
+   "pages": 2,
+   "note": "2次関数のグラフ・最大最小・決定"
+  },
+  {
+   "file": "k1_fukkou_r7_1001_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 10/1 2学期中間考査【前段】こたえ",
+   "pages": 2,
+   "note": "2次関数のグラフ・最大最小・決定",
+   "ans": true
+  },
+  {
+   "file": "k1_fukkou_r7_1002.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 10/2 2学期中間考査【後半】",
+   "pages": 2,
+   "note": "2次方程式・2次不等式・三角比"
+  },
+  {
+   "file": "k1_fukkou_r7_1002_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 10/2 2学期中間考査【後半】こたえ",
+   "pages": 2,
+   "note": "2次方程式・2次不等式・三角比",
+   "ans": true
+  },
+  {
    "file": "k1_fukkou_r8_1124.pdf",
    "step": "k1-fukkou-teiki",
    "title": "福高過去問 令和8年度 11/24 2学期期末考査【前段】",
