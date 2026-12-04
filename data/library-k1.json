@@ -445,6 +445,21 @@
    "pages": 2,
    "note": "数学Ⅰ 図形と計量（A3 両面・No.1・No.2）",
    "ans": true
+  },
+  {
+   "file": "k1_fukkou_r8_1126.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和8年度 11/26 2学期期末考査【後段】",
+   "pages": 2,
+   "note": "図形の性質・図形と計量（A3 両面・No.1・No.2）"
+  },
+  {
+   "file": "k1_fukkou_r8_1126_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和8年度 11/26 2学期期末考査【後段】こたえ",
+   "pages": 2,
+   "note": "図形の性質・図形と計量（A3 両面・No.1・No.2）",
+   "ans": true
   }
  ]
 }
