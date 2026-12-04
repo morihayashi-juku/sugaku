@@ -820,6 +820,17 @@
    ]
   },
   {
+   "id": "k1-fukkou",
+   "name": "福高過去問（定期考査）",
+   "grade": "高1",
+   "steps": [
+    {
+     "id": "k1-fukkou-teiki",
+     "name": "福高過去問（定期考査）"
+    }
+   ]
+  },
+  {
    "id": "k2-shiki",
    "name": "式と証明（数学Ⅱ）",
    "grade": "高2",

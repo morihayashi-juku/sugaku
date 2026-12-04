@@ -430,6 +430,21 @@
    "pages": 4,
    "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
    "ans": true
+  },
+  {
+   "file": "k1_fukkou_r8_1124.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和8年度 11/24 2学期期末考査【前段】",
+   "pages": 2,
+   "note": "数学Ⅰ 図形と計量（A3 両面・No.1・No.2）"
+  },
+  {
+   "file": "k1_fukkou_r8_1124_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和8年度 11/24 2学期期末考査【前段】こたえ",
+   "pages": 2,
+   "note": "数学Ⅰ 図形と計量（A3 両面・No.1・No.2）",
+   "ans": true
   }
  ]
 }
