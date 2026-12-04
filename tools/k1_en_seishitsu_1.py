@@ -148,57 +148,49 @@ def page3():
         lead="四角形 ABCD は円に内接している。$x$（と $y$）を求めよ。", items=it)
 
 # ---------- その4 接線と接線の長さ ----------
+def tangent_fig(half, scale, r=1.0):
+    """円 O（半径 r）と、外の点 P から引いた2本の接線。half＝∠APB の半分（度）。"""
+    O = P(0, 0); d = r/math.sin(math.radians(half)); Pp = P(-d, 0)
+    A, B = C(180-(90-half), r), C(180+(90-half), r)
+    f = F(scale); f.circle(O, r)
+    for T in (A, B):
+        u = unit(sub(T, Pp)); L = dist(Pp, T)
+        f.seg(sub(Pp, mul(u, .45*L)), add(T, mul(u, .45*L)), 1.4)
+    f.dot(O, r=2.2); f.text(add(O, (12/f.s, -14/f.s)), "O", 14)
+    return f, O, Pp, A, B
+
 def page4():
-    it = []; O = P(0, 0)
-    d = 1/math.sin(math.radians(25)); Pp = P(d, 0); A, B = C(65), C(-65)
-    ang_ok("4-1 直角", A, O, Pp, 90); ang_ok("4-1a", Pp, A, B, 50); ang_ok("4-1", O, A, B, 130)
-    f = F(72); f.circle(O, 1); f.seg(Pp, A); f.seg(Pp, B); f.seg(O, A, 1.2); f.seg(O, B, 1.2); f.dot(O, r=2)
-    f.right(A, O, Pp); f.right(B, O, Pp)
-    f.out(A, "A"); f.out(B, "B"); f.name(Pp, "P", (1, 0)); f.text(add(O, (-14/f.s, 0)), "O", 14)
-    f.angmark(Pp, A, B, "50°", .5); f.angmark(O, A, B, "x", .25)
-    it.append((f.svg(), [r"$\angle\mathrm{OAP}=\angle\mathrm{OBP}=90^\circ$", r"四角形 OAPB の内角の和は $360^\circ$",
-                          r"$x=360^\circ-(90^\circ+90^\circ+50^\circ)$"], r"x=130^\circ", r"PA，PB は円 O の接線"))
-    A, B, Cc = tri_sides(8, 9, 7); I = incenter(A, B, Cc); s = 12
-    Pt, Qt, Rt = lerp(B, Cc, (s-9)/8), lerp(Cc, A, (s-7)/9), lerp(A, B, (s-8)/7)
-    r = dist(I, Pt); ok("4-2 接点", dist(I, Qt), r); ok("4-2 接点R", dist(I, Rt), r); ok("4-2", dist(A, Rt), 4)
-    f = F(27); f.poly(A, B, Cc); f.circle(I, r, 1.2)
-    for p in (Pt, Qt, Rt): f.dot(p, r=2.2)
-    f.name(A, "A", (0, 1)); f.name(B, "B", (-1, -.5)); f.name(Cc, "C", (1, -.5))
-    f.name(Pt, "P", (0, 1)); f.name(Qt, "Q", sub(I, Qt)); f.name(Rt, "R", sub(I, Rt))
-    f.arc(B, A, "7", -1, .3); f.arc(A, Cc, "9", -1, .3); f.arc(Cc, B, "8", -1, .3)
-    it.append((f.svg(), [r"$\mathrm{AQ}=\mathrm{AR}=x$", r"$\mathrm{BP}=\mathrm{BR}=7-x,\ \mathrm{CP}=\mathrm{CQ}=9-x$",
-                          r"$(7-x)+(9-x)=8$", r"$2x=8$"], r"x=4", r"P，Q，R は内接円との接点。$\mathrm{AR}=x$ とする"))
-    O2 = P(0, 0); Pp = P(13, 0); A = P(25/13, 60/13)
-    ok("4-3 半径", dist(O2, A), 5); ang_ok("4-3 直角", A, O2, Pp, 90); ok("4-3", dist(A, Pp), 12)
-    f = F(15); f.circle(O2, 5); f.seg(O2, A, 1.2); f.seg(A, Pp); f.seg(O2, Pp, 1.2); f.dot(O2, r=2); f.right(A, O2, Pp, .5)
-    f.text(add(O2, (-14/f.s, -4/f.s)), "O", 14); f.name(A, "A", (0, 1)); f.name(Pp, "P", (1, 0))
-    f.lab(O2, A, "5", 1, .3); f.lab(A, Pp, "x", 1, .3); f.lab(O2, Pp, "13", -1, .3)
-    it.append((f.svg(), [r"接線は半径に垂直だから $\angle\mathrm{OAP}=90^\circ$", r"三平方の定理より $x^2=13^2-5^2=144$", r"$x>0$ より"],
-               r"x=12", r"PA は円 O の接線，A は接点"))
-    t = [2, 4, 4, 3]
-    lo, hi = .5, 10.0
-    for _ in range(100):
-        rr = (lo+hi)/2
-        if sum(math.atan(ti/rr) for ti in t) > math.pi: lo = rr
-        else: hi = rr
-    th = [math.atan(ti/rr) for ti in t]
-    a0 = 90 + math.degrees(th[0])
-    angs = []; cur = a0
-    for k in range(4):
-        angs.append(cur); cur -= math.degrees(th[k] + th[(k+1) % 4])
-    V = [C(angs[k], math.hypot(rr, t[k])) for k in range(4)]
-    Aq, Bq, Cq, Dq = V
-    for (p, q, L) in ((Aq, Bq, 6), (Bq, Cq, 8), (Cq, Dq, 7), (Dq, Aq, 5)): ok(f"4-4 辺{L}", dist(p, q), L, 1e-6)
-    f = F(19); f.poly(Aq, Bq, Cq, Dq); f.circle(O, rr, 1.2)
-    f.ctr = (sum(p[0] for p in V)/4, sum(p[1] for p in V)/4)
-    for p, n in zip(V, "ABCD"): f.name(p, n, sub(p, O))
-    f.lab(Aq, Bq, "6"); f.lab(Bq, Cq, "8"); f.lab(Cq, Dq, "7"); f.lab(Dq, Aq, "x")
-    it.append((f.svg(), [r"頂点から接点までの長さは等しいので", r"$\mathrm{AB}+\mathrm{CD}=\mathrm{BC}+\mathrm{DA}$", r"$6+7=8+x$"],
-               r"x=5", r"円は四角形 ABCD の4つの辺に接する"))
+    it = []
+    f, O, Pp, A, B = tangent_fig(40, 95)
+    ang_ok("4-1 接線", A, O, Pp, 90); ang_ok("4-1a", A, Pp, B, 50); ang_ok("4-1", Pp, A, B, 80); ok("4-1 PA=PB", dist(Pp, A), dist(Pp, B))
+    f.seg(A, B); f.name(A, "A", (-.2, 1)); f.name(B, "B", (-.2, -1)); f.name(Pp, "P", (0, 1))
+    f.angmark(A, Pp, B, "50°", .3); f.angmark(Pp, A, B, "x", .45)
+    it.append((f.svg(), [r"接線の長さは等しいから $\mathrm{PA}=\mathrm{PB}$", r"$\triangle\mathrm{PAB}$ は二等辺三角形で $\angle\mathrm{PBA}=50^\circ$",
+                          r"$x=180^\circ-50^\circ\times 2$"], r"x=80^\circ", r"PA，PB は円 O の接線。$\angle\mathrm{APB}=x$"))
+    f, O, Pp, A, B = tangent_fig(23, 62)
+    ang_ok("4-2a", Pp, A, B, 46); ang_ok("4-2", B, Pp, A, 67)
+    f.seg(A, B); f.name(A, "A", (-.2, 1)); f.name(B, "B", (-.2, -1)); f.name(Pp, "P", (0, 1))
+    f.angmark(Pp, A, B, "46°", .5); f.angmark(B, Pp, A, "x", .4)
+    it.append((f.svg(), [r"$\mathrm{PA}=\mathrm{PB}$ だから $\triangle\mathrm{PAB}$ は二等辺三角形", r"$x=(180^\circ-46^\circ)\div 2$"],
+               r"x=67^\circ", r"PA，PB は円 O の接線。$\angle\mathrm{PBA}=x$"))
+    f, O, Pp, A, B = tangent_fig(math.degrees(math.asin(3/5)), 22, 3)
+    ok("4-3 OP", dist(O, Pp), 5); ok("4-3", dist(Pp, A), 4)
+    f.seg(O, A, 1.3, dash=True); f.seg(O, Pp, 1.3, dash=True); f.dot(Pp, r=2.6); f.dot(A, r=2.6); f.dot(B, r=2.6)
+    f.name(A, "A", (-.2, 1)); f.name(B, "B", (-.2, -1)); f.name(Pp, "P", (-1, .5))
+    f.lab(O, A, "3", -1, .3); f.lab(Pp, O, "5", -1, .3)
+    it.append((f.svg(), [r"接線は接点を通る半径に垂直だから $\angle\mathrm{OAP}=90^\circ$", r"三平方の定理より $\mathrm{PA}^2=5^2-3^2=16$", r"$\mathrm{PA}>0$ より"],
+               r"4", r"半径 $3$ の円 O と外の点 P。$\mathrm{OP}=5$ のとき，P から円 O に引いた接線の長さ PA"))
+    f, O, Pp, A, B = tangent_fig(math.degrees(math.asin(6/10)), 15, 6)
+    ok("4-4 PA", dist(Pp, A), 8); ok("4-4", dist(O, Pp), 10)
+    f.seg(O, A, 1.3, dash=True); f.seg(O, Pp, 1.3, dash=True); f.dot(Pp, r=2.6); f.dot(A, r=2.6); f.dot(B, r=2.6)
+    f.name(A, "A", (-.2, 1)); f.name(B, "B", (-.2, -1)); f.name(Pp, "P", (-1, .5))
+    f.lab(O, A, "6", -1, .3); f.lab(Pp, A, "8", 1, .3)
+    it.append((f.svg(), [r"$\angle\mathrm{OAP}=90^\circ$（接線は半径に垂直）", r"三平方の定理より $\mathrm{OP}^2=6^2+8^2=100$", r"$\mathrm{OP}>0$ より"],
+               r"10", r"半径 $6$ の円 O に，外の点 P から引いた接線の長さ PA が $8$ のとき，OP の長さ"))
     return dict(title="その4　接線と接線の長さ",
-        point=r"円の<b>接線</b>は，接点を通る<b>半径に垂直</b>。<br>"
-              r"円の外の点 P から引いた2本の接線の長さは<b>等しい</b>（$\mathrm{PA}=\mathrm{PB}$）。三角形・四角形の頂点から接点までも同じ。",
-        lead="次の図で，$x$ を求めよ。", items=it)
+        point=r"円の<b>接線</b>は，接点を通る<b>半径に垂直</b>（$\angle\mathrm{OAP}=90^\circ$）。<br>"
+              r"円の外の点 P から引いた2本の接線の長さは<b>等しい</b>（$\mathrm{PA}=\mathrm{PB}$）→ $\triangle\mathrm{PAB}$ は二等辺三角形。",
+        lead="次の問いに答えよ。A，B は接点，O は円の中心である。", items=it)
 
 CSS = r"""
 @page{size:A4;margin:0}*{box-sizing:border-box}
