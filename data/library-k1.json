@@ -433,153 +433,173 @@
   },
   {
    "file": "k1_fukkou_r7_0624.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-1kimatsu",
    "title": "福高過去問 令和7年度 6/24 1学期期末考査【前半】",
    "pages": 2,
-   "note": "数と式"
+   "note": "数と式",
+   "test": "fk-r7-1kimatsu"
   },
   {
    "file": "k1_fukkou_r7_0624_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-1kimatsu",
    "title": "福高過去問 令和7年度 6/24 1学期期末考査【前半】こたえ",
    "pages": 2,
    "note": "数と式",
-   "ans": true
+   "ans": true,
+   "test": "fk-r7-1kimatsu"
   },
   {
    "file": "k1_fukkou_r7_0626.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-1kimatsu",
    "title": "福高過去問 令和7年度 6/26 1学期期末考査【後半】",
    "pages": 2,
-   "note": "根号の計算・1次不等式"
+   "note": "根号の計算・1次不等式",
+   "test": "fk-r7-1kimatsu"
   },
   {
    "file": "k1_fukkou_r7_0626_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-1kimatsu",
    "title": "福高過去問 令和7年度 6/26 1学期期末考査【後半】こたえ",
    "pages": 2,
    "note": "根号の計算・1次不等式",
-   "ans": true
+   "ans": true,
+   "test": "fk-r7-1kimatsu"
   },
   {
    "file": "k1_fukkou_r7_1001.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2chukan",
    "title": "福高過去問 令和7年度 10/1 2学期中間考査【前段】",
    "pages": 2,
-   "note": "2次関数のグラフ・最大最小・決定"
+   "note": "2次関数のグラフ・最大最小・決定",
+   "test": "fk-r7-2chukan"
   },
   {
    "file": "k1_fukkou_r7_1001_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2chukan",
    "title": "福高過去問 令和7年度 10/1 2学期中間考査【前段】こたえ",
    "pages": 2,
    "note": "2次関数のグラフ・最大最小・決定",
-   "ans": true
+   "ans": true,
+   "test": "fk-r7-2chukan"
   },
   {
    "file": "k1_fukkou_r7_1002.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2chukan",
    "title": "福高過去問 令和7年度 10/2 2学期中間考査【後半】",
    "pages": 2,
-   "note": "2次方程式・2次不等式・三角比"
+   "note": "2次方程式・2次不等式・三角比",
+   "test": "fk-r7-2chukan"
   },
   {
    "file": "k1_fukkou_r7_1002_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2chukan",
    "title": "福高過去問 令和7年度 10/2 2学期中間考査【後半】こたえ",
    "pages": 2,
    "note": "2次方程式・2次不等式・三角比",
-   "ans": true
+   "ans": true,
+   "test": "fk-r7-2chukan"
   },
   {
    "file": "k1_fukkou_r7_1125.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2kimatsu",
    "title": "福高過去問 令和7年度 11/25 2学期期末考査【前段】",
    "pages": 2,
-   "note": "三角比・正弦定理・余弦定理"
+   "note": "三角比・正弦定理・余弦定理",
+   "test": "fk-r7-2kimatsu"
   },
   {
    "file": "k1_fukkou_r7_1125_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2kimatsu",
    "title": "福高過去問 令和7年度 11/25 2学期期末考査【前段】こたえ",
    "pages": 2,
    "note": "三角比・正弦定理・余弦定理",
-   "ans": true
+   "ans": true,
+   "test": "fk-r7-2kimatsu"
   },
   {
    "file": "k1_fukkou_r7_1127.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2kimatsu",
    "title": "福高過去問 令和7年度 11/27 2学期期末考査【後半】",
    "pages": 2,
-   "note": "図形の性質（内分外分・外心内心・チェバ・メネラウス）"
+   "note": "図形の性質（内分外分・外心内心・チェバ・メネラウス）",
+   "test": "fk-r7-2kimatsu"
   },
   {
    "file": "k1_fukkou_r7_1127_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2kimatsu",
    "title": "福高過去問 令和7年度 11/27 2学期期末考査【後半】こたえ",
    "pages": 2,
    "note": "図形の性質（内分外分・外心内心・チェバ・メネラウス）",
-   "ans": true
+   "ans": true,
+   "test": "fk-r7-2kimatsu"
   },
   {
    "file": "k1_fukkou_r7_0218.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-gakunen",
    "title": "福高過去問 令和7年度 2/18 学年末考査【前段】",
    "pages": 2,
-   "note": "命題と条件・円の性質"
+   "note": "命題と条件・円の性質",
+   "test": "fk-r7-gakunen"
   },
   {
    "file": "k1_fukkou_r7_0218_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-gakunen",
    "title": "福高過去問 令和7年度 2/18 学年末考査【前段】こたえ",
    "pages": 2,
    "note": "命題と条件・円の性質",
-   "ans": true
+   "ans": true,
+   "test": "fk-r7-gakunen"
   },
   {
    "file": "k1_fukkou_r7_0219.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-gakunen",
    "title": "福高過去問 令和7年度 2/19 学年末考査【後半】",
    "pages": 2,
-   "note": "集合・場合の数"
+   "note": "集合・場合の数",
+   "test": "fk-r7-gakunen"
   },
   {
    "file": "k1_fukkou_r7_0219_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-gakunen",
    "title": "福高過去問 令和7年度 2/19 学年末考査【後半】こたえ",
    "pages": 2,
    "note": "集合・場合の数",
-   "ans": true
+   "ans": true,
+   "test": "fk-r7-gakunen"
   },
   {
    "file": "k1_fukkou_r8_1124.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2kimatsu",
    "title": "福高過去問 令和8年度 11/24 2学期期末考査【前段】",
    "pages": 2,
-   "note": "数学Ⅰ 図形と計量（A3 両面・No.1・No.2）"
+   "note": "数学Ⅰ 図形と計量（A3 両面・No.1・No.2）",
+   "test": "fk-r8-2kimatsu"
   },
   {
    "file": "k1_fukkou_r8_1124_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2kimatsu",
    "title": "福高過去問 令和8年度 11/24 2学期期末考査【前段】こたえ",
    "pages": 2,
    "note": "数学Ⅰ 図形と計量（A3 両面・No.1・No.2）",
-   "ans": true
+   "ans": true,
+   "test": "fk-r8-2kimatsu"
   },
   {
    "file": "k1_fukkou_r8_1126.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2kimatsu",
    "title": "福高過去問 令和8年度 11/26 2学期期末考査【後段】",
    "pages": 2,
-   "note": "図形の性質・図形と計量（A3 両面・No.1・No.2）"
+   "note": "図形の性質・図形と計量（A3 両面・No.1・No.2）",
+   "test": "fk-r8-2kimatsu"
   },
   {
    "file": "k1_fukkou_r8_1126_ans.pdf",
-   "step": "k1-fukkou-teiki",
+   "step": "k1-fukkou-2kimatsu",
    "title": "福高過去問 令和8年度 11/26 2学期期末考査【後段】こたえ",
    "pages": 2,
    "note": "図形の性質・図形と計量（A3 両面・No.1・No.2）",
-   "ans": true
+   "ans": true,
+   "test": "fk-r8-2kimatsu"
   }
  ]
 }
