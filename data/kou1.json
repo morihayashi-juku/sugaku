@@ -271,7 +271,7 @@
   {
    "id": "7",
    "label": "⑦",
-   "title": "円の性質（円周角の定理〜接線と接線の長さ）",
+   "title": "円の性質（円周角の定理〜接線と接線の長さ）第1回・第2回",
    "steps": [
     "k1-zukei-en"
    ],
@@ -289,12 +289,35 @@
      ]
     },
     {
+     "kind": "lesson",
+     "day": "fri",
+     "label": "金曜 12/4 予備（別パターン 第2回）",
+     "items": [
+      {
+       "file": "k1_en_seishitsu_2.pdf",
+       "copies": 0,
+       "note": "くり返し用・次の授業でも使える"
+      }
+     ]
+    },
+    {
      "kind": "teacher",
      "day": "fri",
      "label": "金曜 12/4 のこたえ（先生用）",
      "items": [
       {
        "file": "k1_en_seishitsu_1_ans.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "teacher",
+     "day": "fri",
+     "label": "予備 第2回 のこたえ（先生用）",
+     "items": [
+      {
+       "file": "k1_en_seishitsu_2_ans.pdf",
+       "copies": 0
       }
      ]
     }

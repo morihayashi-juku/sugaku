@@ -634,6 +634,21 @@
    "note": "2次方程式・判別式・2次不等式・2次関数の決定",
    "test": "fk-r8-2chukan",
    "ans": true
+  },
+  {
+   "file": "k1_en_seishitsu_2.pdf",
+   "step": "k1-zukei-en",
+   "title": "円の性質 第2回（円周角の定理・逆・円に内接する四角形・接線と接線の長さ）",
+   "pages": 4,
+   "note": "第1回の別パターン（同じ並び・数と図を変えた）。A4 4ページ・各ページにポイントつき"
+  },
+  {
+   "file": "k1_en_seishitsu_2_ans.pdf",
+   "step": "k1-zukei-en",
+   "title": "円の性質 第2回 こたえ",
+   "pages": 4,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
   }
  ]
 }
