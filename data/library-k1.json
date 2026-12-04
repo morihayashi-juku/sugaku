@@ -432,6 +432,36 @@
    "ans": true
   },
   {
+   "file": "k1_fukkou_r7_0624.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 6/24 1学期期末考査【前半】",
+   "pages": 2,
+   "note": "数と式"
+  },
+  {
+   "file": "k1_fukkou_r7_0624_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 6/24 1学期期末考査【前半】こたえ",
+   "pages": 2,
+   "note": "数と式",
+   "ans": true
+  },
+  {
+   "file": "k1_fukkou_r7_0626.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 6/26 1学期期末考査【後半】",
+   "pages": 2,
+   "note": "根号の計算・1次不等式"
+  },
+  {
+   "file": "k1_fukkou_r7_0626_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 6/26 1学期期末考査【後半】こたえ",
+   "pages": 2,
+   "note": "根号の計算・1次不等式",
+   "ans": true
+  },
+  {
    "file": "k1_fukkou_r8_1124.pdf",
    "step": "k1-fukkou-teiki",
    "title": "福高過去問 令和8年度 11/24 2学期期末考査【前段】",
