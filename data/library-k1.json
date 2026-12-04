@@ -522,6 +522,36 @@
    "ans": true
   },
   {
+   "file": "k1_fukkou_r7_0218.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 2/18 学年末考査【前段】",
+   "pages": 2,
+   "note": "命題と条件・円の性質"
+  },
+  {
+   "file": "k1_fukkou_r7_0218_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 2/18 学年末考査【前段】こたえ",
+   "pages": 2,
+   "note": "命題と条件・円の性質",
+   "ans": true
+  },
+  {
+   "file": "k1_fukkou_r7_0219.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 2/19 学年末考査【後半】",
+   "pages": 2,
+   "note": "集合・場合の数"
+  },
+  {
+   "file": "k1_fukkou_r7_0219_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 2/19 学年末考査【後半】こたえ",
+   "pages": 2,
+   "note": "集合・場合の数",
+   "ans": true
+  },
+  {
    "file": "k1_fukkou_r8_1124.pdf",
    "step": "k1-fukkou-teiki",
    "title": "福高過去問 令和8年度 11/24 2学期期末考査【前段】",

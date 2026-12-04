@@ -154,5 +154,6 @@ def kou(s):
       +q('(3)&ensp;四角形ABCDの面積 $S$',[r'$S=\dfrac{1}{2}\cdot 3\cdot 1\cdot\sin 120^\circ+\dfrac{1}{2}\cdot 4\cdot 1\cdot\sin 60^\circ=\dfrac{7\sqrt{3}}{4}$']))
     return [(L1,R1),(L2,R2)]
 
-build("k1_fukkou_r7_1125", "令和7年度　2学期期末考査【前段】　11/25（火）", zen)
-build("k1_fukkou_r7_1127", "令和7年度　2学期期末考査【後半】　11/27（木）", kou)
+if __name__ == "__main__":
+  build("k1_fukkou_r7_1125", "令和7年度　2学期期末考査【前段】　11/25（火）", zen)
+  build("k1_fukkou_r7_1127", "令和7年度　2学期期末考査【後半】　11/27（木）", kou)
