@@ -492,6 +492,36 @@
    "ans": true
   },
   {
+   "file": "k1_fukkou_r7_1125.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 11/25 2学期期末考査【前段】",
+   "pages": 2,
+   "note": "三角比・正弦定理・余弦定理"
+  },
+  {
+   "file": "k1_fukkou_r7_1125_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 11/25 2学期期末考査【前段】こたえ",
+   "pages": 2,
+   "note": "三角比・正弦定理・余弦定理",
+   "ans": true
+  },
+  {
+   "file": "k1_fukkou_r7_1127.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 11/27 2学期期末考査【後半】",
+   "pages": 2,
+   "note": "図形の性質（内分外分・外心内心・チェバ・メネラウス）"
+  },
+  {
+   "file": "k1_fukkou_r7_1127_ans.pdf",
+   "step": "k1-fukkou-teiki",
+   "title": "福高過去問 令和7年度 11/27 2学期期末考査【後半】こたえ",
+   "pages": 2,
+   "note": "図形の性質（内分外分・外心内心・チェバ・メネラウス）",
+   "ans": true
+  },
+  {
    "file": "k1_fukkou_r8_1124.pdf",
    "step": "k1-fukkou-teiki",
    "title": "福高過去問 令和8年度 11/24 2学期期末考査【前段】",
