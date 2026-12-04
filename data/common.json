@@ -1274,6 +1274,14 @@
    ],
    "tests": [
     {
+     "id": "fk-r8-2chukan",
+     "label": "令和8年度 2学期中間考査",
+     "year": 8,
+     "grade": 1,
+     "month": 10,
+     "sub": "2学期中間考査"
+    },
+    {
      "id": "fk-r8-2kimatsu",
      "label": "令和8年度 2学期期末考査",
      "year": 8,

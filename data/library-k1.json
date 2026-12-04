@@ -600,6 +600,40 @@
    "note": "図形の性質・図形と計量（A3 両面・No.1・No.2）",
    "ans": true,
    "test": "fk-r8-2kimatsu"
+  },
+  {
+   "file": "k1_fukkou_r8_0930.pdf",
+   "title": "福高過去問 令和8年度 9/30 2学期中間考査【前段】",
+   "step": "k1-fukkou-2chukan",
+   "pages": 2,
+   "note": "2次関数のグラフ・平方完成・最大最小",
+   "test": "fk-r8-2chukan"
+  },
+  {
+   "file": "k1_fukkou_r8_0930_ans.pdf",
+   "title": "福高過去問 令和8年度 9/30 2学期中間考査【前段】こたえ",
+   "step": "k1-fukkou-2chukan",
+   "pages": 2,
+   "note": "2次関数のグラフ・平方完成・最大最小",
+   "test": "fk-r8-2chukan",
+   "ans": true
+  },
+  {
+   "file": "k1_fukkou_r8_1001.pdf",
+   "title": "福高過去問 令和8年度 10/1 2学期中間考査【後段】",
+   "step": "k1-fukkou-2chukan",
+   "pages": 2,
+   "note": "2次方程式・判別式・2次不等式・2次関数の決定",
+   "test": "fk-r8-2chukan"
+  },
+  {
+   "file": "k1_fukkou_r8_1001_ans.pdf",
+   "title": "福高過去問 令和8年度 10/1 2学期中間考査【後段】こたえ",
+   "step": "k1-fukkou-2chukan",
+   "pages": 2,
+   "note": "2次方程式・判別式・2次不等式・2次関数の決定",
+   "test": "fk-r8-2chukan",
+   "ans": true
   }
  ]
 }
