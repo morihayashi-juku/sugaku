@@ -122,7 +122,7 @@ def kou(s):
       +big(4,r'次の図において，線分ADは $\triangle\mathrm{ABC}$ の外角の二等分線である。このとき，長さ $x$ を求めよ。','知・技')+one(e)
       +fr([r'$12:x=\mathrm{BD}:\mathrm{DC}=16:10$ より $x=\dfrac{15}{2}$'],.6)
       +big(5,r'次の図において，点Gは $\triangle\mathrm{ABC}$ の重心であり，点Dは中線AGの延長線と辺BCの交点である。このとき，BD，AGの長さをそれぞれ求めよ。','知・技')+one(jg)
-      +fr([r'AG:GD $=2:1$'],.4)+'<div style="text-align:right;margin-right:8mm">答　BD＝'+s.blank(r"$\frac{3}{2}$",24)+'　，AG＝'+s.blank("$4$",24)+'</div>')
+      +fr([r'AG:GD $=2:1$'],.4)+'<div style="text-align:right;margin-right:8mm;margin-bottom:2mm">答　BD＝'+s.blank(r"$\frac{3}{2}$",24)+'　，AG＝'+s.blank("$4$",24)+'</div>')
     def eq(vals):
         fs=[f'<span style="display:inline-flex;flex-direction:column;gap:1.5pt;vertical-align:middle">{s.blank(a,14)}<span style="border-top:1pt solid #000;padding-top:1.5pt;display:flex">{s.blank(b,14)}</span></span>' for a,b in vals]
         return '<div style="margin:1mm 0 1mm 8mm;white-space:nowrap">'+' ・ '.join(fs)+' ＝1</div>'
