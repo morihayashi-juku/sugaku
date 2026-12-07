@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（高1）：高1のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は k1_ から始める。このファイルは高1の作成チャットだけが書く。",
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "items": [
   {
    "file": "k1_niji_matome_kiso.pdf",
@@ -646,6 +646,21 @@
    "file": "k1_en_seishitsu_2_ans.pdf",
    "step": "k1-zukei-en",
    "title": "円の性質 第2回 こたえ",
+   "pages": 4,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
+  },
+  {
+   "file": "k1_sankaku_shin_1.pdf",
+   "step": "k1-zukei-sankaku",
+   "title": "三角形の外心・内心・重心",
+   "pages": 4,
+   "note": "A4 4ページ（その1 外心／その2 内心／その3 重心／その4 まとめ（どの点？）・各4問）。各ページにポイントつき"
+  },
+  {
+   "file": "k1_sankaku_shin_1_ans.pdf",
+   "step": "k1-zukei-sankaku",
+   "title": "三角形の外心・内心・重心 こたえ",
    "pages": 4,
    "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
    "ans": true
