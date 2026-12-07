@@ -223,6 +223,7 @@
 | `junjo_jojo_hw1.pdf`（6p）＋`_ans`（6p） | 上の宿題（11/27 金〜12/2 水・1日1ページ8問・直接書く）。左＝×÷だけ、右＝＋−・( ) もまざる | `tools/junjo_jojo.py` |
 | `heimen_kihon_{un,k}.pdf`（4p）＋`_ans` | 平面図形の基本と面積の復習（12/3〜）。その1＝直線・線分・半直線・角・△、その2＝垂直・平行・中点・距離・円の各部・接線、その3＝面積（三角形・平行四辺形・台形・ひし形・円・半円。直角三角形・高さが外の三角形も）。**その4 だけ組でちがう**：U・N＝（12/3 に「比例のつまずき対策」に差しかえ・`heimen_kihon_un` は3ページ。前の比例・反比例の復習 `PAGE4_UN` はスクリプトに残してある）、K＝計算の順序（`junjo_jojo` の部品・前の問題はよける） | `tools/heimen_kihon.py`（図は `Fig`（SVG・1単位＝1mm）。呼び方の問題は `kinds` `draw` `angle_q` `tri` `quad_angle` `perp` `par` `rect` `mid` `pt_line` `par_dist` `circle_parts` `tangent`、面積は `area`。文字や数を変えて使い回せる） |
 | `hirei_tsumazuki.pdf`（6p）＋`_ans`・`hirei_omoidashi.pdf`（1p）＋`_ans` | **比例のつまずき対策**（U・N 用・書きこみ式・12/3〜。heimen_kihon_un の4ページ目と差しかえ）。先生が見たつまずき：分数のかけ算（6×1/5）ができない、y＝6 のとき y に代入できない、y＝6 と y＝3x を同じと思っている、比例定数がわからない。① 比例定数＝いつもかける数 → y＝ax → y÷x で確かめ ② 整数×分数（6/1×1/5） ③ y＝3x は表ぜんぶ／y＝6 のときは1か所 ④ y を□で囲む →(6)＝2x ⑤ 練習1（表から探す・代入した式を書くだけ）⑤ 練習2（解く。後半は分数・負の数少し）。説明は短く・例をまねる・1ページに新しいことは1つ。思い出しテスト＝毎回の最初の5問×4回分（切って使う） | `tools/hirei_tsumazuki.py` |
+| `heimen_kihon_{un,k}_b.pdf`（un 3p・k 4p）＋`_ans` | 平面図形の基本と面積 B（月 12/7 の自習用。A と同じ形で文字・数を変えた。K の その4 は計算の順序で、前の問題はよける） | `tools/heimen_kihon_b.py`（heimen_kihon の部品を import） |
 | `heimen_hw1.pdf`（6p）＋`_ans`（6p） | 図形の呼び方の宿題（N・K 用・12/4 金〜12/9 水・1日1ページ6問・プリントに直接書く）。授業のその1・2と同じ形で文字を変えた問題 | `tools/heimen_kihon.py`（`HW_DAYS`） |
 
 ### 中1 定期テスト対策（2学期期末・11/18・19。範囲：方程式の利用〜比例・反比例の利用）
@@ -260,7 +261,7 @@
 | U・N | U⑤・N⑤ | 比例の基本をもう1回（11/26〜） | 木 hirei_kihon_C／月（U の自習）hirei_kihon_D／N の宿題 hirei_kihon_hw2 |
 | K | ⑥ | 計算の順序：かけ算・わり算の混じった計算（正の数・11/26〜。先生の希望「負なし・計算の順番の練習」） | 木 junjo_jojo_A／月 junjo_jojo_B／宿題 junjo_jojo_hw1（11/27〜12/2） |
 | U | ⑤（月 11/30） | 自習を「手順を書き出す」プリントに差しかえ | 月 hirei_tejun_A（hirei_kihon_D は予備） |
-| U・N・K | U⑥・N⑥・K⑦ | 平面図形の基本と面積の復習（12/3〜）。4ページ目は U・N＝比例のつまずき対策（別ファイル・6p。heimen_kihon_un は3ページに）、K＝計算の順序 | 木 heimen_kihon_un（3p）＋hirei_tsumazuki＋hirei_omoidashi／heimen_kihon_k／宿題（N・K）heimen_hw1（12/4〜12/9） |
+| U・N・K | U⑥・N⑥・K⑦ | 平面図形の基本と面積の復習（12/3〜）。4ページ目は U・N＝比例のつまずき対策（別ファイル・6p。heimen_kihon_un は3ページに）、K＝計算の順序 | 木 heimen_kihon_un（3p）＋hirei_tsumazuki＋hirei_omoidashi／heimen_kihon_k／月（U・K の自習）heimen_kihon_un_b・heimen_kihon_k_b／宿題（N・K）heimen_hw1（12/4〜12/9） |
 
 ## 進度ボード（kiroku/shindo）との関係（11/26 追加）
 https://morihayashi-juku.github.io/kiroku/shindo/ の「プリント進度ボード」は、このリポジトリの `data/` の JSON を**自動で読んで**、組ごとの「今ここ・今の回・これまでの回・記録」と「どのプリントをどの組が使ったか」を表示している。教材を足して push すれば、ボードにも自動で出る（ボード側の作業は要らない）。
