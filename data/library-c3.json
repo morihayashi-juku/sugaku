@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（中3）：中3のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c3_ から始める。このファイルは中3の作成チャットだけが書く。",
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "items": [
   {
    "file": "c3_teiki_niji_ax2.pdf",
@@ -2226,6 +2226,21 @@
    "file": "c3_nyushi_shou1_ans.pdf",
    "step": "c3-nyushi-shou",
    "title": "入試対策 小問集合① こたえ",
+   "pages": 4,
+   "note": "問題に赤で書き込んだ形",
+   "ans": true
+  },
+  {
+   "file": "c3_nyushi_shou2.pdf",
+   "step": "c3-nyushi-shou",
+   "title": "入試対策 小問集合②（＋円周角の定理 練習）",
+   "pages": 4,
+   "note": "①と同じ形で問題を変えたもの。その1＝計算12問／その2＝方程式・関数・確率・データ10問／その3＝図形の小問8問／その4＝円周角の定理 練習6問"
+  },
+  {
+   "file": "c3_nyushi_shou2_ans.pdf",
+   "step": "c3-nyushi-shou",
+   "title": "入試対策 小問集合② こたえ",
    "pages": 4,
    "note": "問題に赤で書き込んだ形",
    "ans": true

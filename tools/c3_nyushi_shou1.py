@@ -269,7 +269,7 @@ def page4(ans):
     for i, (f, cond, r_, why) in enumerate(en_qs()):
         c += (f"<div class=cell><div class=tx><span class=no>({i + 1})</span><div>{cond}</div></div>"
               f"<div class=fg>{f.svg()}</div><div class=wk style='padding-left:0'>{st(*why)}</div>{ln(r_, 26, X_ + '＝')}</div>")
-    return (f"<div class='page{'' if ans else ' hide'}'>{head(4, '円周角の定理 練習', ans, kind='入試対策 小問集合①')}"
+    return (f"<div class='page{'' if ans else ' hide'}'>{head(4, "円周角の定理 練習", ans)}"
             f"<div class=big>次の図で，{X_} の値を求めなさい。</div>"
             f"<div class='grid c3' style='grid-template-rows:1fr 1fr'>{c}</div></div>")
 

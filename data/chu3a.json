@@ -1,6 +1,6 @@
 {
  "_memo": "中3前半組の教材と記録。sets の最後に足し、前の cur を消して新しいほうに \"cur\": true。月曜も木曜も授業（自習はない）なので、groups は曜日ごとに作り、グループに \"day\": \"mon\" または \"day\": \"thu\" を書く（書かないと、lesson・hw・teacher は木曜に出て、月曜には出ない）。kind は lesson（授業）／hw（宿題）／teacher（こたえ・先生用）。items は library-c3.json の file 名（copies・note は上書きできる）。log は新しいものを上に。now（今どこのステップか）は最初の教材を足すときに {step, text} で書く。",
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "name": "中3前半",
  "badge": "中3前",
  "longName": "中3 前半組（月・木）",
@@ -27,6 +27,10 @@
   ]
  ],
  "log": [
+  {
+   "date": "2026-12-07",
+   "text": "月曜は入試対策 小問集合②（3ページ）＋円周角の定理の練習（1ページ）。"
+  },
   {
    "date": "2026-12-03",
    "text": "木曜は円周角の定理（角度を求める）B。A（⑧）は予備として残す。"
@@ -332,7 +336,6 @@
     "c3-en-shuukaku"
    ],
    "title": "円周角の定理（角度を求める） B",
-   "cur": true,
    "note": "12/3（木）の授業用。⑧（A・未使用）と同じ形で数と図を変えた別パターン。A は予備・復習に使える。",
    "groups": [
     {
@@ -352,6 +355,39 @@
      "items": [
       {
        "file": "c3_en_shuukaku_B_ans.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3a11",
+   "label": "⑪",
+   "steps": [
+    "c3-nyushi-shou",
+    "c3-en-shuukaku"
+   ],
+   "title": "入試対策 小問集合②＋円周角の定理",
+   "note": "12/7（月）の授業用。4ページのうち3ページが入試対策（計算／方程式・関数・確率・データ／図形）、4ページ目が円周角の定理の練習。",
+   "cur": true,
+   "groups": [
+    {
+     "kind": "lesson",
+     "label": "月曜（授業）",
+     "day": "mon",
+     "items": [
+      {
+       "file": "c3_nyushi_shou2.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "teacher",
+     "label": "月曜 こたえ（先生用）",
+     "day": "mon",
+     "items": [
+      {
+       "file": "c3_nyushi_shou2_ans.pdf"
       }
      ]
     }
