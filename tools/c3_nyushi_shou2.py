@@ -1,9 +1,10 @@
-"""中3 入試対策 小問集合②（3ページ）＋円周角の定理 練習（1ページ）＝4ページ＋こたえ（赤で書き込み）
+"""中3 入試対策 小問集合②（2ページ）＋円周角の定理 練習（2ページ）＝4ページ＋こたえ（赤で書き込み）
 
   cd tools && python3 c3_nyushi_shou2.py
 
 - ①（c3_nyushi_shou1.py）と同じ形・同じ並びで、問題を変えたもの。部品とページの形は①から借りる。
-  その1＝計算12問／その2＝方程式・関数・確率・データ10問／その3＝図形8問／その4＝円周角の定理 練習6問
+  その1＝計算12問／その2＝方程式・関数・確率・図形10問（HOUTEI・ZUKEI から MIX でえらぶ）／
+  その3・その4＝円周角の定理 練習 各6問（12/7 先生の希望で「入試対策2ページ＋円周角2ページ」に）
 - 出力：pdf/c3_nyushi_shou2.pdf と c3_nyushi_shou2_ans.pdf
 """
 import math
@@ -149,6 +150,34 @@ def en_qs():
     return q
 
 
+def en_qs2():
+    q = []
+    f = central(215, 325, 90).mark("P", "A", "B", "55°", r=5, val=55).mark("O", "A", "B", "x", val=110)
+    q.append((f, "O は円の中心", "110°", ["中心角は円周角の2倍", "x＝55°×2"]))
+    f = central(220, 320, 270).mark("O", "A", "B", "100°", r=4, d=6.5, val=100).mark("P", "A", "B", "x", r=3, d=5, val=130)
+    f.lab["P"] = (0, 3.6)
+    q.append((f, "O は円の中心", "130°", [f"{S('P')} をふくまない弧 AB の中心角は 360°－100°＝260°", "x＝260°÷2"]))
+    f = CF({"O": O, "A": 180, "B": 0, "C": 68, "D": 240}).seg("AB", "AC", "BC", "AD", "DC")
+    f.mark("A", "C", "B", "34°", r=7, val=34).mark("D", "A", "C", "x", r=5, val=56)
+    f.lab["O"] = (3.2, -2.4)
+    q.append((f, f"{S('AB')} は直径", "56°", [f"{ANG('ACB')}＝90° → {ANG('ABC')}＝180°－90°－34°＝56°",
+                                             f"弧 AC → x＝{ANG('ABC')}"]))
+    f = CF({"A": 160, "B": 90, "C": 20}).seg("AB", "BC", "CA")
+    f.mark("B", "A", "C", "110°", r=4, val=110).mark("A", "B", "C", "x", r=6, val=35)
+    q.append((f, "弧 AB＝弧 BC", "35°", ["等しい弧の円周角は等しい → " + T(r"\angle\mathrm{BAC}=\angle\mathrm{BCA}"),
+                                       "x＝(180°－110°)÷2"]))
+    f = CF({"A": 150, "B": 250, "C": 350, "D": 80}).seg("AC", "BD", "AB", "CD").inter("E", "A", "C", "B", "D")
+    f.mark("B", "A", "D", "35°", r=7, val=35).mark("E", "B", "C", "85°", r=3.5, d=7, val=85)
+    f.mark("D", "B", "C", "x", r=6, val=50)
+    q.append((f, f"{S('E')} は {S('AC')} と {S('BD')} の交点", "50°",
+              [f"弧 AD → {ANG('ACD')}＝{ANG('ABD')}＝35°", f"△ECD の外角 {ANG('BEC')}＝{ANG('ECD')}＋{ANG('EDC')}", "x＝85°－35°"]))
+    f = CF({"O": O, "A": 90, "B": 220, "C": 340}).seg("OA", "OB", "OC", "AB", "AC")
+    f.mark("A", "O", "B", "25°", r=8, val=25).mark("A", "O", "C", "35°", r=8, val=35).mark("O", "B", "C", "x", r=4, val=120)
+    f.lab["O"] = (-3.2, -0.8)
+    q.append((f, "O は円の中心", "120°", [f"{ANG('BAC')}＝25°＋35°＝60°", "x は弧 BC の中心角 → 60°×2"]))
+    return q
+
+
 def check():
     for t, _, _, e, v in KEISAN:
         assert sp.simplify(sp.expand(e) - sp.expand(v)) == 0, t
@@ -167,6 +196,7 @@ def check():
     assert F(9 * 4, 6) == 6 and 14 / 2 == 7
     fig_parallel()
     en_qs()
+    en_qs2()
     # ①と同じ問題がないか
     assert not {k[0] for k in KEISAN} & {k[0] for k in ORIG_KEISAN}
     assert not {k[0] for k in HOUTEI} & {k[0] for k in ORIG_HOUTEI}
@@ -177,10 +207,34 @@ def head(no, title, ans, kind="入試対策 小問集合②"):
     return _HEAD(no, title, ans, kind)
 
 
-base.KEISAN, base.HOUTEI, base.ZUKEI, base.en_qs = KEISAN, HOUTEI, ZUKEI, en_qs
-base.fig_parallel, base.head = fig_parallel, head
+# その2：方程式・関数・確率・図形（HOUTEI・ZUKEI から えらぶ）
+MIX = [h + (None,) for h in (HOUTEI[0], HOUTEI[1], HOUTEI[2], HOUTEI[3], HOUTEI[6], HOUTEI[7])] + \
+      [ZUKEI[0], ZUKEI[1], ZUKEI[4], ZUKEI[6]]
+
+
+def page2(ans):
+    c = ""
+    for i, (q, mid, r_, fig) in enumerate(MIX):
+        c += base.cell(i + 1, q, base.st(*mid), base.ln(r_, 50 if len(r_) > 40 else 36), fig_parallel() if fig else "")
+    return (f"<div class='page{'' if ans else ' hide'}'>{head(2, '方程式・関数・確率・図形', ans)}"
+            f"<div class=grid style='grid-template-rows:repeat(5,1fr)'>{c}</div></div>")
+
+
+def en_page(no, sub, qs, ans):
+    c = ""
+    for i, (f, cond, r_, why) in enumerate(qs):
+        c += (f"<div class=cell><div class=tx><span class=no>({i + 1})</span><div>{cond}</div></div>"
+              f"<div class=fg>{f.svg()}</div><div class=wk style='padding-left:0'>{base.st(*why)}</div>{base.ln(r_, 26, X_ + '＝')}</div>")
+    return (f"<div class='page{'' if ans else ' hide'}'>{head(no, '円周角の定理 練習' + sub, ans)}"
+            f"<div class=big>次の図で，{X_} の値を求めなさい。</div>"
+            f"<div class='grid c3' style='grid-template-rows:1fr 1fr'>{c}</div></div>")
+
+
+base.fig_parallel = fig_parallel
+base.KEISAN = KEISAN
 
 if __name__ == "__main__":
     check()
-    pages = lambda ans: base.page1(ans) + base.page2(ans) + base.page3(ans) + base.page4(ans)
+    pages = lambda ans: (base.page1(ans).replace("入試対策 小問集合①", "入試対策 小問集合②") + page2(ans)
+                         + en_page(3, "（1）", en_qs(), ans) + en_page(4, "（2）", en_qs2(), ans))
     write_pdfs([(doc(CSS, pages(False)), f"{FILE}.pdf"), (doc(CSS, pages(True)), f"{FILE}_ans.pdf")])
