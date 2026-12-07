@@ -325,7 +325,7 @@
   {
    "id": "8",
    "label": "⑧",
-   "title": "三角形の外心・内心・重心",
+   "title": "三角形の外心・内心・重心／チェバ・メネラウスの定理",
    "steps": [
     "k1-zukei-sankaku"
    ],
@@ -349,6 +349,26 @@
      "items": [
       {
        "file": "k1_sankaku_shin_1_ans.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "lesson",
+     "day": "fri",
+     "label": "金曜 12/11（授業）チェバ・メネラウスと復習",
+     "items": [
+      {
+       "file": "k1_ceva_mene_1.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "teacher",
+     "day": "fri",
+     "label": "金曜 12/11 のこたえ（先生用）",
+     "items": [
+      {
+       "file": "k1_ceva_mene_1_ans.pdf"
       }
      ]
     }
