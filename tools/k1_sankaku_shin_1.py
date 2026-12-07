@@ -30,32 +30,32 @@ def page1():
     it = []
     A, B, C = tri_angles(68, 60); O = circumcenter(A, B, C)
     ang_ok("1-1a", B, O, C, 22); ang_ok("1-1b", C, O, A, 30); ang_ok("1-1", A, B, O, 38)
-    f = F(200); f.poly(A, B, C); f.seg(O, A, 1.2); f.seg(O, B, 1.2); f.seg(O, C, 1.2); f.dot(O, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(O, dist(O, A), 1.2); f.seg(O, A, 1.2); f.seg(O, B, 1.2); f.seg(O, C, 1.2); f.dot(O, r=2)
     names(f, A, B, C); f.text(add(O, (0, -16/f.s)), "O", 14)
     f.angmark(B, O, C, "22°"); f.angmark(C, O, A, "30°"); f.angmark(A, B, O, "x")
     it.append((f.svg(), [r"$\mathrm{OA}=\mathrm{OB}=\mathrm{OC}$ だから", r"$\angle\mathrm{OAB}=\angle\mathrm{OBA}=x$ などの二等辺三角形が3つ",
                           r"$2(x+22^\circ+30^\circ)=180^\circ$"], r"x=38^\circ"))
     A, B, C = tri_angles(55, 65); O = circumcenter(A, B, C)
     ang_ok("1-2", O, B, C, 110)
-    f = F(200); f.poly(A, B, C); f.seg(O, B, 1.2); f.seg(O, C, 1.2); f.dot(O, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(O, dist(O, A), 1.2); f.seg(O, B, 1.2); f.seg(O, C, 1.2); f.dot(O, r=2)
     names(f, A, B, C); f.text(add(O, (0, 16/f.s)), "O", 14)
     f.angmark(A, B, C, "55°"); f.angmark(O, B, C, "x", .3)
     it.append((f.svg(), [r"O は外接円の中心だから，$\angle\mathrm{BOC}$ は", r"弧 BC に対する中心角で，円周角 $\angle\mathrm{A}$ の $2$ 倍",
                           r"$x=2\times 55^\circ$"], r"x=110^\circ"))
     A, B, C = tri_angles(70, 60); O = circumcenter(A, B, C)
     ang_ok("1-3a", O, B, C, 140); ang_ok("1-3", C, O, B, 20)
-    f = F(200); f.poly(A, B, C); f.seg(O, B, 1.2); f.seg(O, C, 1.2); f.dot(O, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(O, dist(O, A), 1.2); f.seg(O, B, 1.2); f.seg(O, C, 1.2); f.dot(O, r=2)
     names(f, A, B, C); f.text(add(O, (0, 16/f.s)), "O", 14)
     f.angmark(O, B, C, "140°", .25); f.angmark(C, O, B, "x", .5)
     it.append((f.svg(), [r"$\mathrm{OB}=\mathrm{OC}$ だから $\triangle\mathrm{OBC}$ は二等辺三角形", r"$x=(180^\circ-140^\circ)\div 2$"], r"x=20^\circ"))
     A, B, C = tri_angles(90, 50); O = circumcenter(A, B, C)
     ok("1-4 Oは中点", dist(O, lerp(B, C, .5)), 0); ok("1-4", dist(O, A)/dist(B, C)*10, 5)
-    f = F(200); f.poly(A, B, C); f.seg(O, A, 1.2); f.dot(O, r=2); f.right(A, B, C, .25)
+    f = F(200); f.poly(A, B, C); f.circle(O, dist(O, A), 1.2); f.seg(O, A, 1.2); f.dot(O, r=2); f.right(A, B, C, .25)
     names(f, A, B, C); f.name(O, "O", (.8, -1)); f.arc(C, B, "10", 1, .9); f.lab(O, A, "x", -1, .25)
     it.append((f.svg(), [r"直角三角形の外心 O は斜辺 BC の中点", r"外接円の半径だから $\mathrm{OA}=\mathrm{OB}=\mathrm{OC}$", r"$x=10\div 2$"], r"x=5",
                r"$\angle\mathrm{A}=90^\circ$，$\mathrm{BC}=10$"))
     return dict(title="その1　外心",
-        point=r"<b>外心</b> O：3辺の<b>垂直二等分線</b>の交点。外接円の中心で <span class=nw>$\mathrm{OA}=\mathrm{OB}=\mathrm{OC}$</span> → 二等辺三角形ができる。<br>"
+        point=r"<b>外心</b> O：3辺の<b>垂直二等分線</b>の交点。3つの頂点を通る<b>外接円</b>の中心で <span class=nw>$\mathrm{OA}=\mathrm{OB}=\mathrm{OC}$</span> → 二等辺三角形ができる。<br>"
               r"$\angle\mathrm{BOC}=2\angle\mathrm{A}$（中心角）。直角三角形の外心は<b>斜辺の中点</b>。",
         lead="次の図で，点 O は $\\triangle\\mathrm{ABC}$ の外心である。$x$ を求めよ。", items=it)
 
@@ -64,34 +64,34 @@ def page2():
     it = []
     A, B, C = tri_angles(70, 60); I = incenter(A, B, C)
     ang_ok("2-1a", B, I, C, 30); ang_ok("2-1b", C, B, I, 25); ang_ok("2-1", A, B, I, 35)
-    f = F(200); f.poly(A, B, C); f.seg(I, A, 1.2); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(I, I[1], 1.2); f.seg(I, A, 1.2); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
     names(f, A, B, C); f.text(add(I, (10/f.s, 12/f.s)), "I", 14)
     f.angmark(B, I, C, "30°"); f.angmark(C, B, I, "25°"); f.angmark(A, B, I, "x")
     it.append((f.svg(), [r"I は角の二等分線の交点だから", r"$\angle\mathrm{IBA}=30^\circ,\ \angle\mathrm{ICA}=25^\circ,\ \angle\mathrm{IAC}=x$",
                           r"$2(x+30^\circ+25^\circ)=180^\circ$"], r"x=35^\circ"))
     A, B, C = tri_angles(70, 50); I = incenter(A, B, C)
     ang_ok("2-2", I, B, C, 125)
-    f = F(200); f.poly(A, B, C); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(I, I[1], 1.2); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
     names(f, A, B, C); f.text(add(I, (0, 14/f.s)), "I", 14)
     f.angmark(A, B, C, "70°"); f.angmark(I, B, C, "x", .22)
     it.append((f.svg(), [r"$\angle\mathrm{B}+\angle\mathrm{C}=180^\circ-70^\circ=110^\circ$", r"$\angle\mathrm{IBC}+\angle\mathrm{ICB}=110^\circ\div 2=55^\circ$",
                           r"$x=180^\circ-55^\circ$"], r"x=125^\circ"))
     A, B, C = tri_angles(80, 55); I = incenter(A, B, C)
     ang_ok("2-3a", I, B, C, 130); ang_ok("2-3", A, B, C, 80)
-    f = F(200); f.poly(A, B, C); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(I, I[1], 1.2); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
     names(f, A, B, C); f.text(add(I, (13/f.s, 2/f.s)), "I", 14)
     f.angmark(I, B, C, "130°", .22); f.angmark(A, B, C, "x", .5)
     it.append((f.svg(), [r"$\angle\mathrm{IBC}+\angle\mathrm{ICB}=180^\circ-130^\circ=50^\circ$", r"$\angle\mathrm{B}+\angle\mathrm{C}=50^\circ\times 2=100^\circ$",
                           r"$x=180^\circ-100^\circ$"], r"x=80^\circ"))
     A, B, C = tri_angles(68, 64); I = incenter(A, B, C)
     ang_ok("2-4a", C, A, B, 48); ang_ok("2-4", I, B, C, 124)
-    f = F(200); f.poly(A, B, C); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(I, I[1], 1.2); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
     names(f, A, B, C); f.text(add(I, (0, 14/f.s)), "I", 14)
     f.angmark(B, A, C, "64°"); f.angmark(C, A, B, "48°"); f.angmark(I, B, C, "x", .22)
     it.append((f.svg(), [r"$\angle\mathrm{IBC}=64^\circ\div 2=32^\circ$", r"$\angle\mathrm{ICB}=48^\circ\div 2=24^\circ$",
                           r"$x=180^\circ-(32^\circ+24^\circ)$"], r"x=124^\circ"))
     return dict(title="その2　内心",
-        point=r"<b>内心</b> I：3つの<b>角の二等分線</b>の交点。$\angle\mathrm{IBA}=\angle\mathrm{IBC}$ のように，I と頂点を結ぶ線は角を半分にする。<br>"
+        point=r"<b>内心</b> I：3つの<b>角の二等分線</b>の交点。3つの辺に接する<b>内接円</b>の中心。$\angle\mathrm{IBA}=\angle\mathrm{IBC}$ のように，I と頂点を結ぶ線は角を半分にする。<br>"
               r"角の大きさの和は $180^\circ$ → 半分ずつの和は $90^\circ$。",
         lead="次の図で，点 I は $\\triangle\\mathrm{ABC}$ の内心である。$x$ を求めよ。", items=it)
 
@@ -132,13 +132,13 @@ def page4():
     it = []
     A, B, C = tri_angles(60, 55); O = circumcenter(A, B, C)
     ang_ok("4-1a", A, B, O, 25); ang_ok("4-1b", A, O, C, 35); ang_ok("4-1", O, B, C, 120)
-    f = F(200); f.poly(A, B, C); f.seg(O, A, 1.2); f.seg(O, B, 1.2); f.seg(O, C, 1.2); f.dot(O, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(O, dist(O, A), 1.2); f.seg(O, A, 1.2); f.seg(O, B, 1.2); f.seg(O, C, 1.2); f.dot(O, r=2)
     names(f, A, B, C); f.text(add(O, (0, -16/f.s)), "O", 14)
     f.angmark(A, B, O, "25°", .5); f.angmark(A, O, C, "35°", .7); f.angmark(O, B, C, "x", .25)
     it.append((f.svg(), [r"$\angle\mathrm{A}=25^\circ+35^\circ=60^\circ$", r"中心角だから $x=2\times 60^\circ$"], r"x=120^\circ", r"O は外心"))
     A, B, C = tri_angles(56, 60); I = incenter(A, B, C)
     ang_ok("4-2a", A, I, C, 28); ang_ok("4-2b", C, B, I, 32); ang_ok("4-2", B, A, I, 30)
-    f = F(200); f.poly(A, B, C); f.seg(I, A, 1.2); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
+    f = F(200); f.poly(A, B, C); f.circle(I, I[1], 1.2); f.seg(I, A, 1.2); f.seg(I, B, 1.2); f.seg(I, C, 1.2); f.dot(I, r=2)
     names(f, A, B, C); f.text(add(I, (10/f.s, 12/f.s)), "I", 14)
     f.angmark(A, I, C, "28°", .6); f.angmark(C, B, I, "32°"); f.angmark(B, A, I, "x")
     it.append((f.svg(), [r"$\angle\mathrm{IAB}=28^\circ,\ \angle\mathrm{ICA}=32^\circ,\ \angle\mathrm{IBC}=x$", r"$2(28^\circ+32^\circ+x)=180^\circ$"],
@@ -151,7 +151,7 @@ def page4():
     it.append((f.svg(), [r"$\mathrm{AG}:\mathrm{GD}=2:1$", r"$x=15\times\dfrac{2}{3}$"], r"x=10", r"G は重心，D は BC の中点"))
     A, B, C = tri_angles(90, 50); D = lerp(B, C, .5); G = centroid(A, B, C)
     ok("4-4 Dは外心", dist(D, A), dist(D, B)); ok("4-4", dist(A, G)/dist(B, C)*18, 6)
-    f = F(200); f.poly(A, B, C); f.seg(A, D, 1.2); f.dot(G, r=2.2); f.right(A, B, C, .25); tick(f, B, D); tick(f, D, C)
+    f = F(200); f.poly(A, B, C); f.circle(D, dist(D, A), 1.2); f.seg(A, D, 1.2); f.dot(G, r=2.2); f.right(A, B, C, .25); tick(f, B, D); tick(f, D, C)
     names(f, A, B, C); f.name(D, "D", (0, -1)); f.text(add(G, (12/f.s, 4/f.s)), "G", 14)
     f.arc(C, B, "18", 1, .9); f.ctr = None; f.lab(A, G, "x", 1, .25)
     it.append((f.svg(), [r"D は斜辺の中点だから外心で $\mathrm{AD}=\mathrm{BD}=9$", r"G は重心だから $x=9\times\dfrac{2}{3}$"], r"x=6",
