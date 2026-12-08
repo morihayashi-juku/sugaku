@@ -1,6 +1,6 @@
 {
  "_memo": "U（月木）の教材と記録。sets の最後に足し、前の cur を消して新しいほうに \"cur\": true。items は library.json の file 名（copies・note は上書きできる）。log は新しいものを上に。",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "name": "U",
  "longName": "U（月・木）",
  "days": [
@@ -44,7 +44,9 @@
   },
   {
    "date": "2026-11-30",
-   "text": "まだ計算の順序の定着ができていない。"
+   "text": "まだ計算の順序の定着ができていない。",
+   "issue": true,
+   "step": "seifu-junjo"
   },
   {
    "date": "2026-11-30",

@@ -1,6 +1,6 @@
 {
  "_memo": "K（月木）の教材と記録。sets の最後に足し、前の cur を消して新しいほうに \"cur\": true。items は library.json の file 名（copies・note は上書きできる）。log は新しいものを上に。",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "name": "K",
  "longName": "K（月・木）",
  "days": [
@@ -42,7 +42,10 @@
   },
   {
    "date": "2026-11-30",
-   "text": "計算の順番を定着させる。"
+   "text": "計算の順番を定着させる。",
+   "set": "k06",
+   "issue": true,
+   "step": "seifu-junjo"
   },
   {
    "date": "2026-11-26",
