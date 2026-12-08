@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（中3）：中3のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c3_ から始める。このファイルは中3の作成チャットだけが書く。",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "items": [
   {
    "file": "c3_teiki_niji_ax2.pdf",
@@ -59,6 +59,21 @@
    "title": "式の展開 基礎 パターンL こたえ",
    "pages": 2,
    "note": "",
+   "ans": true
+  },
+  {
+   "file": "c3_r_tenkai1.pdf",
+   "step": "c3-tahan-tenkai",
+   "title": "展開と因数分解の基本（ポイント・例・書きこみ欄つき）",
+   "pages": 4,
+   "note": "展開・因数分解が苦手な子用。その1 分配法則・(a+b)(c+d)／その2 (x+a)(x+b)（たして・かけて）／その3 (x+a)²・(x+a)(x−a)（2倍・2乗）／その4 因数分解の入口（共通因数・かけて q たして p）。各8問"
+  },
+  {
+   "file": "c3_r_tenkai1_ans.pdf",
+   "step": "c3-tahan-tenkai",
+   "title": "展開と因数分解の基本 こたえ",
+   "pages": 4,
+   "note": "問題に赤で書き込んだ形",
    "ans": true
   },
   {
