@@ -142,6 +142,21 @@
    "ans": true
   },
   {
+   "file": "c3_r_tenkai2.pdf",
+   "step": "c3-tahan-riyou",
+   "title": "展開・因数分解を使った計算（ポイント・例・書きこみ欄つき）",
+   "pages": 4,
+   "note": "展開と因数分解の基本（c3_r_tenkai1）の続き。その1 √ の入った (a+b)²（前の2乗・2倍・後ろの2乗）／その2 √ の入った和と差の積・(x+a)(x+b)／その3 くふうして計算（102²・51×49・75²−25²）／その4 式の値（因数分解してから代入）。各8問"
+  },
+  {
+   "file": "c3_r_tenkai2_ans.pdf",
+   "step": "c3-tahan-riyou",
+   "title": "展開・因数分解を使った計算 こたえ",
+   "pages": 4,
+   "note": "問題に赤で書き込んだ形",
+   "ans": true
+  },
+  {
    "file": "c3_niji_miwake.pdf",
    "step": "c3-niji-miwake",
    "title": "二次方程式 解き方の見分け方",
