@@ -2321,6 +2321,23 @@
    "pages": 4,
    "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
    "ans": true
+  },
+  {
+   "file": "c3_shishikan_yosou2.pdf",
+   "step": "c3shi-shou",
+   "test": "shi-yosou2",
+   "title": "尚志館 令和9年度 予想問題② 大問1・大問2（別バージョン）",
+   "pages": 5,
+   "note": "1〜2p＝予想問題①でできなかった問題の類題（√an が整数になる n・標本調査・正三角形と三平方の定理 各3問・ポイントつき）／3p 計算6問／4〜5p 小問集合10問"
+  },
+  {
+   "file": "c3_shishikan_yosou2_ans.pdf",
+   "step": "c3shi-shou",
+   "test": "shi-yosou2",
+   "title": "尚志館 令和9年度 予想問題② 大問1・大問2（別バージョン） 解答・解説",
+   "pages": 5,
+   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+   "ans": true
   }
  ]
 }
