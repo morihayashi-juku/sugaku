@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ：作ったプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。生徒の JSON からは file 名で呼ぶ。",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "items": [
   {
    "file": "seifu_shisoku_A.pdf",
@@ -969,6 +969,70 @@
    "title": "平面図形の基本 B＋計算の順序の復習（K） こたえ",
    "pages": 4,
    "note": "問題に赤で答えを書きこんだ形（図にかく問題は図に赤で）",
+   "ans": true
+  },
+  {
+   "file": "heimen_yougo_un.pdf",
+   "step": "heimen-kihon",
+   "title": "図形の用語・記号を覚える＋比例の定着（U・N）",
+   "pages": 4,
+   "note": "その1 見て写す（まとめの表）／その2 かくして書く・使う／その3・4 比例の定着（式がある問題・式を完成させる問題）",
+   "ans": false
+  },
+  {
+   "file": "heimen_yougo_k.pdf",
+   "step": "heimen-kihon",
+   "title": "図形の用語・記号を覚える＋加減と乗除の計算（K）",
+   "pages": 4,
+   "note": "その1・2 は U・N と同じ／その3・4 加減と乗除がまざった計算（正の数）",
+   "ans": false
+  },
+  {
+   "file": "heimen_yougo_hw_n.pdf",
+   "step": "heimen-kihon",
+   "title": "宿題 図形のことば＋比例（6日分）",
+   "pages": 6,
+   "note": "1日1ページ・プリントに直接書く。左＝図形のことば3問、右＝比例3問",
+   "ans": false
+  },
+  {
+   "file": "heimen_yougo_hw_k.pdf",
+   "step": "heimen-kihon",
+   "title": "宿題 図形のことば＋計算（6日分）",
+   "pages": 6,
+   "note": "1日1ページ・プリントに直接書く。左＝図形のことば3問、右＝加減と乗除の計算4問",
+   "ans": false
+  },
+  {
+   "file": "heimen_yougo_un_ans.pdf",
+   "step": "heimen-kihon",
+   "title": "図形の用語・記号を覚える＋比例の定着（U・N）（こたえ）",
+   "pages": 4,
+   "note": "その1 見て写す（まとめの表）／その2 かくして書く・使う／その3・4 比例の定着（式がある問題・式を完成させる問題）",
+   "ans": true
+  },
+  {
+   "file": "heimen_yougo_k_ans.pdf",
+   "step": "heimen-kihon",
+   "title": "図形の用語・記号を覚える＋加減と乗除の計算（K）（こたえ）",
+   "pages": 4,
+   "note": "その1・2 は U・N と同じ／その3・4 加減と乗除がまざった計算（正の数）",
+   "ans": true
+  },
+  {
+   "file": "heimen_yougo_hw_n_ans.pdf",
+   "step": "heimen-kihon",
+   "title": "宿題 図形のことば＋比例（6日分）（こたえ）",
+   "pages": 6,
+   "note": "1日1ページ・プリントに直接書く。左＝図形のことば3問、右＝比例3問",
+   "ans": true
+  },
+  {
+   "file": "heimen_yougo_hw_k_ans.pdf",
+   "step": "heimen-kihon",
+   "title": "宿題 図形のことば＋計算（6日分）（こたえ）",
+   "pages": 6,
+   "note": "1日1ページ・プリントに直接書く。左＝図形のことば3問、右＝加減と乗除の計算4問",
    "ans": true
   }
  ]
