@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（中3）：中3のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c3_ から始める。このファイルは中3の作成チャットだけが書く。",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
    "file": "c3_teiki_niji_ax2.pdf",
@@ -2286,6 +2286,21 @@
    "file": "c3_en_shuukaku_B_ans.pdf",
    "step": "c3-en-shuukaku",
    "title": "円周角の定理（角度を求める） B こたえ",
+   "pages": 4,
+   "note": "問題に赤で書き込んだ形",
+   "ans": true
+  },
+  {
+   "file": "c3_en_shuukaku_C.pdf",
+   "step": "c3-en-shuukaku",
+   "title": "円周角の定理（角度を求める）C",
+   "pages": 4,
+   "note": "A・B と同じ形で数と図を変えたもの。その1 中心角と円周角・同じ弧／その2 直径・三角形と組み合わせる／その3 弧と円周角／その4 練習（☆あり）"
+  },
+  {
+   "file": "c3_en_shuukaku_C_ans.pdf",
+   "step": "c3-en-shuukaku",
+   "title": "円周角の定理（角度を求める）C こたえ",
    "pages": 4,
    "note": "問題に赤で書き込んだ形",
    "ans": true
