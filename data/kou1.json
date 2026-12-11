@@ -382,12 +382,12 @@
     "k1-zukei-sankaku"
    ],
    "cur": true,
-   "note": "A4 4ページ・各ページにポイントつき（教科書傍用問題集 139〜144 の類題）",
+   "note": "A4 4ページ×2（円に内接する四角形・内接円＝教科書傍用問題集 139〜144 の類題／チェバ・メネラウス練習2）。12/15 火の予定だったが先生の希望で 12/11 金に使う",
    "groups": [
     {
      "kind": "lesson",
-     "day": "tue",
-     "label": "火曜 12/15（授業）",
+     "day": "fri",
+     "label": "金曜 12/11（授業）",
      "items": [
       {
        "file": "k1_en_naisetsu_1.pdf"
@@ -399,8 +399,8 @@
     },
     {
      "kind": "teacher",
-     "day": "tue",
-     "label": "火曜 12/15 のこたえ（先生用）",
+     "day": "fri",
+     "label": "金曜 12/11 のこたえ（先生用）",
      "items": [
       {
        "file": "k1_en_naisetsu_1_ans.pdf"
