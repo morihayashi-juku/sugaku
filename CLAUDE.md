@@ -234,6 +234,7 @@
 | `heimen_hw1.pdf`（6p）＋`_ans`（6p） | 図形の呼び方の宿題（N・K 用・12/4 金〜12/9 水・1日1ページ6問・プリントに直接書く）。授業のその1・2と同じ形で文字を変えた問題 | `tools/heimen_kihon.py`（`HW_DAYS`） |
 | `heimen_yougo_{un,k}.pdf`（4p）＋`_ans` | 図形の用語・記号を**覚える**（木 12/10〜。12/7 の記録「3人とも用語・記号をまだ覚えていない」から）。その1＝まとめの表（図・ことば・書き方/記号の12個）を**見て写す**、その2＝A 図だけ見て**かくして書く**（10個・順番を入れかえ）・B 使う問題8問。その3・4 は U・N＝比例の定着（式がある問題・式を完成させる問題をまぜる・こたえは先生の手順）、K＝**加減と乗除がまざった計算だけ**（12/9 先生「K はだいぶできるようになったので乗除だけの計算はいらない」・前の問題はよける） | `tools/heimen_yougo.py`（図は `fg(kind)`、ことばの問題 `t_line` `t_angle` `t_tri` `t_perp` `t_par` `t_mid` `t_circ` `t_dist` `t_tanperp`） |
 | `heimen_yougo_hw_{n,k}.pdf`（6p）＋`_ans` | 上の宿題（12/11 金〜12/16 水・1日1ページ・直接書く）。左＝図形のことば3問、右＝N 比例3問／K 加減と乗除の計算4問 | `tools/heimen_yougo.py`（`HW_FIG` `HW_N`） |
+| `heimen_yougo_{un,k}_b.pdf`（4p）＋`_ans` | 月 12/14 の自習用（U・K）。木 12/10 の heimen_yougo と同じ形の B：その1＝まとめの表を見て写す（2回目）、その2＝A かくして書く（木曜と順番を変え、線分・弦も入れた）・B 使う（文字・数を変えた。点と直線の距離・弧・半径も）。その3・4 は U＝比例の定着（木曜・宿題・12/7 の B の問題はよけた）、K＝加減と乗除がまざった計算（木曜・宿題・前の問題はよけた） | `tools/heimen_yougo_b.py`（heimen_yougo の部品を import） |
 
 ### 中1 定期テスト対策（2学期期末・11/18・19。範囲：方程式の利用〜比例・反比例の利用）
 - 先生の決定（11/5）：**U・N は共通、K は別**（K は正負の計算が未定着なので、正の数中心・短い式・取れる問題にしぼる）。**いつもの4ページ形式**。
@@ -271,7 +272,7 @@
 | K | ⑥ | 計算の順序：かけ算・わり算の混じった計算（正の数・11/26〜。先生の希望「負なし・計算の順番の練習」） | 木 junjo_jojo_A／月 junjo_jojo_B／宿題 junjo_jojo_hw1（11/27〜12/2） |
 | U | ⑤（月 11/30） | 自習を「手順を書き出す」プリントに差しかえ | 月 hirei_tejun_A（hirei_kihon_D は予備） |
 | U・N・K | U⑥・N⑥・K⑦ | 平面図形の基本と面積の復習（12/3〜）。4ページ目は U・N＝比例のつまずき対策（別ファイル・6p。heimen_kihon_un は3ページに）、K＝計算の順序 | 木 heimen_kihon_un（3p）＋hirei_tsumazuki＋hirei_omoidashi／heimen_kihon_k／月（U・K の自習）heimen_kihon_un_b・heimen_kihon_k_b／宿題（N・K）heimen_hw1（12/4〜12/9） |
-| U・N・K | U⑦・N⑦・K⑧ | 図形の用語・記号を覚える（12/10〜）。3・4ページ目は U・N＝比例の定着、K＝加減と乗除がまざった計算 | 木 heimen_yougo_un／heimen_yougo_k／宿題（N・K）heimen_yougo_hw_n・heimen_yougo_hw_k（12/11〜12/16） |
+| U・N・K | U⑦・N⑦・K⑧ | 図形の用語・記号を覚える（12/10〜）。3・4ページ目は U・N＝比例の定着、K＝加減と乗除がまざった計算 | 木 heimen_yougo_un／heimen_yougo_k／月（U・K の自習 12/14）heimen_yougo_un_b・heimen_yougo_k_b／宿題（N・K）heimen_yougo_hw_n・heimen_yougo_hw_k（12/11〜12/16） |
 
 ## 進度ボード（kiroku/shindo）との関係（11/26 追加）
 https://morihayashi-juku.github.io/kiroku/shindo/ の「プリント進度ボード」は、このリポジトリの `data/` の JSON を**自動で読んで**、組ごとの「今ここ・今の回・これまでの回・記録」と「どのプリントをどの組が使ったか」を表示している。教材を足して push すれば、ボードにも自動で出る（ボード側の作業は要らない）。

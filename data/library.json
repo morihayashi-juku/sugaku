@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ：作ったプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。生徒の JSON からは file 名で呼ぶ。",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "items": [
   {
    "file": "seifu_shisoku_A.pdf",
@@ -1033,6 +1033,38 @@
    "title": "宿題 図形のことば＋計算（6日分）（こたえ）",
    "pages": 6,
    "note": "1日1ページ・プリントに直接書く。左＝図形のことば3問、右＝加減と乗除の計算4問",
+   "ans": true
+  },
+  {
+   "file": "heimen_yougo_un_b.pdf",
+   "step": "heimen-kihon",
+   "title": "図形の用語・記号を覚える B＋比例の定着（U）",
+   "pages": 4,
+   "note": "その1 見て写す（まとめの表・2回目）／その2 かくして書く（木曜と順番を変えた）・使う（文字・数を変えた）／その3・4 比例の定着（式がある問題・式を完成させる問題）",
+   "ans": false
+  },
+  {
+   "file": "heimen_yougo_un_b_ans.pdf",
+   "step": "heimen-kihon",
+   "title": "図形の用語・記号を覚える B＋比例の定着（U）（こたえ）",
+   "pages": 4,
+   "note": "問題に赤で答えを書きこんだ形。比例は先生の手順の順",
+   "ans": true
+  },
+  {
+   "file": "heimen_yougo_k_b.pdf",
+   "step": "heimen-kihon",
+   "title": "図形の用語・記号を覚える B＋加減と乗除の計算（K）",
+   "pages": 4,
+   "note": "その1・2 は U と同じ／その3・4 加減と乗除がまざった計算（正の数・木曜と宿題の問題はよけた）",
+   "ans": false
+  },
+  {
+   "file": "heimen_yougo_k_b_ans.pdf",
+   "step": "heimen-kihon",
+   "title": "図形の用語・記号を覚える B＋加減と乗除の計算（K）（こたえ）",
+   "pages": 4,
+   "note": "問題に赤で答えを書きこんだ形",
    "ans": true
   }
  ]
