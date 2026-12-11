@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（高1）：高1のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は k1_ から始める。このファイルは高1の作成チャットだけが書く。",
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "items": [
   {
    "file": "k1_niji_matome_kiso.pdf",
@@ -676,6 +676,21 @@
    "file": "k1_ceva_mene_1_ans.pdf",
    "step": "k1-zukei-sankaku",
    "title": "チェバの定理・メネラウスの定理と復習 こたえ",
+   "pages": 4,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
+  },
+  {
+   "file": "k1_en_naisetsu_1.pdf",
+   "step": "k1-zukei-en",
+   "title": "円に内接する四角形・内接円と接線の長さ",
+   "pages": 4,
+   "note": "A4 4ページ（その1 円に内接する四角形の角／その2 四角形が円に内接する条件／その3 内接円と接線の長さ／その4 直角三角形の内接円）。各ページにポイントつき"
+  },
+  {
+   "file": "k1_en_naisetsu_1_ans.pdf",
+   "step": "k1-zukei-en",
+   "title": "円に内接する四角形・内接円と接線の長さ こたえ",
    "pages": 4,
    "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
    "ans": true
