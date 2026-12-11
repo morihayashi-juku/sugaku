@@ -376,9 +376,10 @@
   {
    "id": "9",
    "label": "⑨",
-   "title": "円に内接する四角形・内接円と接線の長さ",
+   "title": "円に内接する四角形・内接円と接線の長さ／チェバ・メネラウス練習2",
    "steps": [
-    "k1-zukei-en"
+    "k1-zukei-en",
+    "k1-zukei-sankaku"
    ],
    "cur": true,
    "note": "A4 4ページ・各ページにポイントつき（教科書傍用問題集 139〜144 の類題）",
@@ -390,6 +391,9 @@
      "items": [
       {
        "file": "k1_en_naisetsu_1.pdf"
+      },
+      {
+       "file": "k1_ceva_mene_2.pdf"
       }
      ]
     },
@@ -400,6 +404,9 @@
      "items": [
       {
        "file": "k1_en_naisetsu_1_ans.pdf"
+      },
+      {
+       "file": "k1_ceva_mene_2_ans.pdf"
       }
      ]
     }
