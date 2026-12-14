@@ -1,2343 +1,2390 @@
 {
- "_memo": "教材ライブラリ（中3）：中3のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c3_ から始める。このファイルは中3の作成チャットだけが書く。",
- "updated": "2026-12-09",
- "items": [
-  {
-   "file": "c3_teiki_niji_ax2.pdf",
-   "step": "c3-teiki-niji-ax2",
-   "title": "定期テスト対策 二次方程式・y＝ax²（①②）",
-   "pages": 2,
-   "note": "A3で印刷。1ページ＝1パターン（①②）。左＝［1］二次方程式7問・［2］文章題など3問／右＝［3］式・グラフ・穴うめ・変域"
-  },
-  {
-   "file": "c3_teiki_niji_ax2_ans.pdf",
-   "step": "c3-teiki-niji-ax2",
-   "title": "定期テスト対策 二次方程式・y＝ax²（①②）こたえ",
-   "pages": 2,
-   "note": "途中の式とグラフつき",
-   "ans": true
-  },
-  {
-   "file": "c3_souji_nagasa_A.pdf",
-   "step": "c3-souji-nagasa",
-   "title": "相似比と長さ A",
-   "pages": 4,
-   "note": "その1＝相似比・比例式／その2＝向きが違う・図なし・四角形／その3＝重なった図形／その4＝利用"
-  },
-  {
-   "file": "c3_souji_nagasa_A_ans.pdf",
-   "step": "c3-souji-nagasa",
-   "title": "相似比と長さ A こたえ",
-   "pages": 2,
-   "note": "途中の式つき",
-   "ans": true
-  },
-  {
-   "file": "c3_tenkai_kiso_F.pdf",
-   "step": "c3-tahan-tenkai",
-   "title": "式の展開 基礎 パターンF",
-   "pages": 2,
-   "note": "乗法公式の基本練習（2ページ）"
-  },
-  {
-   "file": "c3_tenkai_kiso_G.pdf",
-   "step": "c3-tahan-tenkai",
-   "title": "式の展開 基礎 パターンG",
-   "pages": 2,
-   "note": "乗法公式の基本練習（2ページ）"
-  },
-  {
-   "file": "c3_tenkai_kiso_L.pdf",
-   "step": "c3-tahan-tenkai",
-   "title": "式の展開 基礎 パターンL",
-   "pages": 4,
-   "note": "乗法公式の基本練習（4ページ）"
-  },
-  {
-   "file": "c3_tenkai_kiso_L_ans.pdf",
-   "step": "c3-tahan-tenkai",
-   "title": "式の展開 基礎 パターンL こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_r_tenkai1.pdf",
-   "step": "c3-tahan-tenkai",
-   "title": "展開と因数分解の基本（ポイント・例・書きこみ欄つき）",
-   "pages": 4,
-   "note": "展開・因数分解が苦手な子用。その1 分配法則・(a+b)(c+d)／その2 (x+a)(x+b)（たして・かけて）／その3 (x+a)²・(x+a)(x−a)（2倍・2乗）／その4 因数分解の入口（共通因数・かけて q たして p）。各8問"
-  },
-  {
-   "file": "c3_r_tenkai1_ans.pdf",
-   "step": "c3-tahan-tenkai",
-   "title": "展開と因数分解の基本 こたえ",
-   "pages": 4,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_inshu_kiso_H.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "因数分解 基礎 パターンH",
-   "pages": 2,
-   "note": "公式の基本練習（2ページ）"
-  },
-  {
-   "file": "c3_inshu_yasashii_O.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "因数分解 やさしい パターンO",
-   "pages": 2,
-   "note": "公式の基本練習（2ページ）"
-  },
-  {
-   "file": "c3_inshu_futsuu_N.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "因数分解 ふつう パターンN",
-   "pages": 2,
-   "note": "公式・標準（2ページ）"
-  },
-  {
-   "file": "c3_tenkai_inshu_E.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "展開・因数分解 基礎 パターンE",
-   "pages": 4,
-   "note": "展開2ページ＋因数分解2ページ"
-  },
-  {
-   "file": "c3_tenkai_inshu_P.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "展開1・因数分解2 やさしい パターンP",
-   "pages": 3,
-   "note": "展開1ページ＋因数分解2ページ"
-  },
-  {
-   "file": "c3_tenkai_inshu_M.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "展開1・因数分解3 やさしい パターンM",
-   "pages": 4,
-   "note": "展開1ページ＋因数分解3ページ"
-  },
-  {
-   "file": "c3_tenkai_inshu_M_ans.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "展開1・因数分解3 やさしい パターンM こたえ",
-   "pages": 3,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_tenkai_inshu_root_J.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "展開・因数分解・ルート パターンJ",
-   "pages": 4,
-   "note": "展開1ページ＋因数分解2ページ＋平方根の計算1ページ"
-  },
-  {
-   "file": "c3_tenkai_inshu_root_J_ans.pdf",
-   "step": "c3-tahan-inshu",
-   "title": "展開・因数分解・ルート パターンJ こたえ",
-   "pages": 3,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_r_tenkai2.pdf",
-   "step": "c3-tahan-riyou",
-   "title": "展開・因数分解の練習と計算（ポイント・例・書きこみ欄つき）",
-   "pages": 4,
-   "note": "展開と因数分解の基本（c3_r_tenkai1）の続き。その1 展開の練習（①〜④の形を見分ける）／その2 因数分解の練習（①〜④）／その3 √ の入った (a+b)²（(√7+2)² など）／その4 √ の入った和と差の積・(x+a)(x+b)。各8問"
-  },
-  {
-   "file": "c3_r_tenkai2_ans.pdf",
-   "step": "c3-tahan-riyou",
-   "title": "展開・因数分解の練習と計算 こたえ",
-   "pages": 4,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_niji_miwake.pdf",
-   "step": "c3-niji-miwake",
-   "title": "二次方程式 解き方の見分け方",
-   "pages": 4,
-   "note": "1ページ目＝考え方（2ページ目は白紙）。練習1・2 ア〜エのどの方法で解くか"
-  },
-  {
-   "file": "c3_niji_kihon_A.pdf",
-   "step": "c3-niji-miwake",
-   "title": "二次方程式（基本）A",
-   "pages": 8,
-   "note": "見分け方つき・80問（8ページ）"
-  },
-  {
-   "file": "c3_niji_kihon_A_ans.pdf",
-   "step": "c3-niji-miwake",
-   "title": "二次方程式（基本）A こたえ",
-   "pages": 4,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_niji_kihon_B.pdf",
-   "step": "c3-niji-miwake",
-   "title": "二次方程式（基本）B",
-   "pages": 8,
-   "note": "Aと同じ形・別の問題（8ページ）"
-  },
-  {
-   "file": "c3_niji_kihon_B_ans.pdf",
-   "step": "c3-niji-miwake",
-   "title": "二次方程式（基本）B こたえ",
-   "pages": 4,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_niji_riyou.pdf",
-   "step": "c3-niji-riyou",
-   "title": "二次方程式の利用①〜④",
-   "pages": 4,
-   "note": "① 数／② 図形（面積）／③ 動く点など／④ チャレンジ"
-  },
-  {
-   "file": "c3_ax2_heniki.pdf",
-   "step": "c3-ax2-henka",
-   "title": "関数 y＝ax²（変域まで）",
-   "pages": 4,
-   "note": "1 式／2 式を求める／3 グラフ／4 変域（4ページ）"
-  },
-  {
-   "file": "c3_souji_shoumei.pdf",
-   "step": "c3-souji-joken",
-   "title": "相似の証明 1〜4",
-   "pages": 4,
-   "note": "1 2組の角／2 辺の比／3 図形の性質を使う／4 証明して長さを求める"
-  },
-  {
-   "file": "c3_souji_nagasa_old.pdf",
-   "step": "c3-souji-nagasa",
-   "title": "相似比を使って長さを求める 1〜4",
-   "pages": 4,
-   "note": "1 記号から対応／2 平行線でできる相似／3 角が等しい相似／4 いろいろな場面"
-  },
-  {
-   "file": "c3_souji_nagasa_old_ans.pdf",
-   "step": "c3-souji-nagasa",
-   "title": "相似比を使って長さを求める こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_souji_nagasa_hatten.pdf",
-   "step": "c3-souji-nagasa",
-   "title": "相似比を使って長さを求める 発展",
-   "pages": 4,
-   "note": "対応の順番と比から式を立てる（4ページ）"
-  },
-  {
-   "file": "c3_souji_nagasa_hatten_ans.pdf",
-   "step": "c3-souji-nagasa",
-   "title": "相似比を使って長さを求める 発展 こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_teiki_tenkai_heihou.pdf",
-   "step": "c3-teiki-tenkai-heihou",
-   "title": "定期テスト対策 展開・因数分解・平方根",
-   "pages": 4,
-   "note": "式の展開／因数分解／平方根の計算(1)(2)（4ページ）"
-  },
-  {
-   "file": "c3_teiki_tenkai_heihou_ans.pdf",
-   "step": "c3-teiki-tenkai-heihou",
-   "title": "定期テスト対策 展開・因数分解・平方根 こたえ",
-   "pages": 1,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_teiki_niji_ax2_v1.pdf",
-   "step": "c3-teiki-niji-ax2",
-   "title": "定期テスト対策 二次方程式・y＝ax²（①②・前の版）",
-   "pages": 2,
-   "note": "c3_teiki_niji_ax2 とは別の問題。1ページ＝1パターン"
-  },
-  {
-   "file": "c3_teiki_niji_ax2_v1_ans.pdf",
-   "step": "c3-teiki-niji-ax2",
-   "title": "定期テスト対策 二次方程式・y＝ax²（①②・前の版）こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_teiki_niji_ax2_34.pdf",
-   "step": "c3-teiki-niji-ax2",
-   "title": "定期テスト対策 二次方程式・y＝ax²（③④）",
-   "pages": 2,
-   "note": "A3で印刷。1ページ＝1パターン（③④）"
-  },
-  {
-   "file": "c3_teiki_niji_ax2_34_ans.pdf",
-   "step": "c3-teiki-niji-ax2",
-   "title": "定期テスト対策 二次方程式・y＝ax²（③④）こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_C.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント C",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_C_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント C こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_D.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント D",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_D_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント D こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_E.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント E",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_E_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント E こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_F.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント F",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_F_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント F こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_G.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント G",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_G_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント G こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_H.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント H",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_H_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント H こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_I.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント I",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）。こたえなし"
-  },
-  {
-   "file": "c3_soufukushuu_J.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント J",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_J_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント J こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_K.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント K",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_K_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント K こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_L.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント L",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_L_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント L こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_N.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント N",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_N_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント N こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_O.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント O",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_O_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント O こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_P.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント P",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）。こたえなし"
-  },
-  {
-   "file": "c3_soufukushuu_Q.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント Q",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_Q_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント Q こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_soufukushuu_R.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント R",
-   "pages": 4,
-   "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
-  },
-  {
-   "file": "c3_soufukushuu_R_ans.pdf",
-   "step": "c3-nyushi-sou",
-   "title": "中学数学 総復習プリント R こたえ",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_keisan_renshuu_C.pdf",
-   "step": "c3-nyushi-keisan",
-   "title": "中学数学 計算練習①〜④ C",
-   "pages": 4,
-   "note": "① 正負の数・文字式／② 単項式の乗除・式の値・等式の変形／③ 一次方程式・比例式／④ 連立方程式"
-  },
-  {
-   "file": "c3_keisan_renshuu_C_ans.pdf",
-   "step": "c3-nyushi-keisan",
-   "title": "中学数学 計算練習①〜④ C こたえ",
-   "pages": 1,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_keisan_renshuu_D.pdf",
-   "step": "c3-nyushi-keisan",
-   "title": "中学数学 計算練習①〜④ D",
-   "pages": 4,
-   "note": "① 正負の数・文字式／② 単項式の乗除・式の値・等式の変形／③ 一次方程式・比例式／④ 連立方程式"
-  },
-  {
-   "file": "c3_keisan_renshuu_D_ans.pdf",
-   "step": "c3-nyushi-keisan",
-   "title": "中学数学 計算練習①〜④ D こたえ",
-   "pages": 1,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_keisan_renshuu_E.pdf",
-   "step": "c3-nyushi-keisan",
-   "title": "中学数学 計算練習①〜④ E",
-   "pages": 4,
-   "note": "① 正負の数・文字式／② 単項式の乗除・式の値・等式の変形／③ 一次方程式・比例式／④ 連立方程式"
-  },
-  {
-   "file": "c3_keisan_renshuu_E_ans.pdf",
-   "step": "c3-nyushi-keisan",
-   "title": "中学数学 計算練習①〜④ E こたえ",
-   "pages": 1,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_ichiji_jissen_B.pdf",
-   "step": "c3-nyushi-kansu",
-   "title": "一次関数 実践編（高校入試型）パターンB",
-   "pages": 6,
-   "note": "1ページ目＝解説（2ページ目は白紙）"
-  },
-  {
-   "file": "c3_sakusen_1.pdf",
-   "step": "c3-nyushi-sakusen",
-   "title": "作戦プリント（試作）1・2 文章題",
-   "pages": 6,
-   "note": "答えは出さずに ①求めるもの ②材料 ③道具 ④作戦 を書く"
-  },
-  {
-   "file": "c3_sakusen_2.pdf",
-   "step": "c3-nyushi-sakusen",
-   "title": "作戦プリント（試作）A 図形など",
-   "pages": 6,
-   "note": "①求めるもの ②道具 ③材料 ④作戦"
-  },
-  {
-   "file": "c3_sakusen_2_ans.pdf",
-   "step": "c3-nyushi-sakusen",
-   "title": "作戦プリント（試作）A 解答例",
-   "pages": 6,
-   "note": "①〜④は一例",
-   "ans": true
-  },
-  {
-   "file": "c3_sakusen_fukugou.pdf",
-   "step": "c3-nyushi-sakusen",
-   "title": "作戦プリント 複合問題",
-   "pages": 1,
-   "note": "問題文から材料を選ぶ（1ページ）"
-  },
-  {
-   "file": "c3_sakusen_kansu_zukei.pdf",
-   "step": "c3-nyushi-sakusen",
-   "title": "作戦プリント 関数・図形（横向き）",
-   "pages": 2,
-   "note": "左に問題・右に①〜④（2ページ）"
-  },
-  {
-   "file": "c3_kansu_tokikata_quiz.pdf",
-   "step": "c3-nyushi-sakusen",
-   "title": "関数 解き方を考えるクイズ（横向き）",
-   "pages": 11,
-   "note": "問題は解かずに、ゴール→必要なもの→出し方をクイズで選ぶ（11ページ）"
-  },
-  {
-   "file": "c3_check_zenki.pdf",
-   "step": "c3check-check",
-   "title": "中3前期 習熟度チェック（中1・中2の計算）",
-   "pages": 4,
-   "note": ""
-  },
-  {
-   "file": "c3_check_zenki_ans.pdf",
-   "step": "c3check-check",
-   "title": "中3前期 習熟度チェック こたえ・診断シート",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_check_kouki.pdf",
-   "step": "c3check-check",
-   "title": "中3後期 習熟度チェック（中1〜中2＋展開・因数分解など）",
-   "pages": 4,
-   "note": ""
-  },
-  {
-   "file": "c3_check_kouki_ans.pdf",
-   "step": "c3check-check",
-   "title": "中3後期 習熟度チェック こたえ・診断シート",
-   "pages": 2,
-   "note": "",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_d1.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和8年度 3年・9月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算（正負・平方根・展開）・不等式・確率・空間図形・√5の整数部分と小数部分",
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和8年度 3年・9月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_renritsu.pdf",
-   "step": "c3jitsu-renritsu",
-   "title": "令和8年度 3年・9月 大問2 連立方程式の利用・整数",
-   "pages": 1,
-   "note": "文房具店のノートとおまけの鉛筆。連立方程式・倍数の説明・組み合わせの数え上げ",
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_renritsu_ans.pdf",
-   "step": "c3jitsu-renritsu",
-   "title": "令和8年度 3年・9月 大問2 連立方程式の利用・整数 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_data.pdf",
-   "step": "c3jitsu-data",
-   "title": "令和8年度 3年・9月 大問3 データの活用",
-   "pages": 2,
-   "note": "ヒストグラム（資料Ⅱ・Ⅲ）・最頻値・割合・箱ひげ図。紙飛行機の記録",
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_data_ans.pdf",
-   "step": "c3jitsu-data",
-   "title": "令和8年度 3年・9月 大問3 データの活用 こたえ",
-   "pages": 2,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和8年度 3年・9月 大問4 合同・平行線と面積",
-   "pages": 2,
-   "note": "台形ABCD・中点E・△AED≡△BEFの証明・面積と線分の長さ",
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和8年度 3年・9月 大問4 合同・平行線と面積 こたえ",
-   "pages": 2,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_ichiji.pdf",
-   "step": "c3jitsu-ichiji",
-   "title": "令和8年度 3年・9月 大問5 一次関数",
-   "pages": 1,
-   "note": "y＝−2x+12 と y＝x+6。交点・三角形の面積・面積を2等分する直線",
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu_ichiji_ans.pdf",
-   "step": "c3jitsu-ichiji",
-   "title": "令和8年度 3年・9月 大問5 一次関数 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-09"
-  },
-  {
-   "file": "c3_jitsu2_d1.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和8年度 3年・10月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・方程式・平方根・角錐の名称・関数でないもの・∠PBA=25°の作図",
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和8年度 3年・10月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_kakuritsu.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "title": "令和8年度 3年・10月 大問2-1 確率",
-   "pages": 1,
-   "note": "4枚の硬貨（500・100・50・10円）。表が出た合計が100円以下になる確率",
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_kakuritsu_ans.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "title": "令和8年度 3年・10月 大問2-1 確率 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_renritsu.pdf",
-   "step": "c3jitsu-renritsu",
-   "title": "令和8年度 3年・10月 大問2-2 連立方程式の利用",
-   "pages": 1,
-   "note": "子ども会の小学生・中学生とボールペン。式と計算を書く",
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_renritsu_ans.pdf",
-   "step": "c3jitsu-renritsu",
-   "title": "令和8年度 3年・10月 大問2-2 連立方程式の利用 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_data.pdf",
-   "step": "c3jitsu-data",
-   "title": "令和8年度 3年・10月 大問3 データの活用",
-   "pages": 2,
-   "note": "カバンの重さ。ヒストグラム・度数分布表・箱ひげ図（中央値・四分位範囲）",
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_data_ans.pdf",
-   "step": "c3jitsu-data",
-   "title": "令和8年度 3年・10月 大問3 データの活用 こたえ",
-   "pages": 2,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和8年度 3年・10月 大問4 図形（合同・面積）",
-   "pages": 2,
-   "note": "長方形ABCDとBE＝BC。△ABE≡△HCBの証明・角・面積比・回転体の体積",
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和8年度 3年・10月 大問4 図形（合同・面積） こたえ",
-   "pages": 2,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_ichiji.pdf",
-   "step": "c3jitsu-ichiji",
-   "title": "令和8年度 3年・10月 大問5 一次関数",
-   "pages": 1,
-   "note": "y＝ax−5 と y＝3/2x+9 が A(−4, 3) で交わる。a・面積・面積が等しい点E",
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_jitsu2_ichiji_ans.pdf",
-   "step": "c3jitsu-ichiji",
-   "title": "令和8年度 3年・10月 大問5 一次関数 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r8-3-10"
-  },
-  {
-   "file": "c3_teiki_matome.pdf",
-   "step": "c3-teiki-matome",
-   "title": "定期テスト対策 まとめ（二次方程式・y＝ax²・相似）①②",
-   "pages": 2,
-   "note": "A3で印刷。1ページ＝1パターン。左＝［1］二次方程式・［2］利用・［3］y＝ax²／右＝［4］相似と長さ・［5］相似の証明（穴うめ）"
-  },
-  {
-   "file": "c3_teiki_matome_ans.pdf",
-   "step": "c3-teiki-matome",
-   "title": "定期テスト対策 まとめ ①② こたえ",
-   "pages": 2,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_teiki_matome2.pdf",
-   "step": "c3-teiki-matome",
-   "title": "定期テスト対策 学習のまとめ(2) 類題",
-   "pages": 2,
-   "note": "A3で印刷（2枚）。学校の「学習のまとめ(2)」と同じ並びの類題。1枚目＝［1］〜［6］（二次方程式・y＝ax²・相似条件）、2枚目＝［7］〜［10］（放物線と直線・相似・証明・平行線と線分の比）"
-  },
-  {
-   "file": "c3_teiki_matome2_ans.pdf",
-   "step": "c3-teiki-matome",
-   "title": "定期テスト対策 学習のまとめ(2) 類題 こたえ",
-   "pages": 2,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu3_d1.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和5年度 3年・6月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・反比例・連立方程式・正十二角形の外角・箱ひげ図の読み取り・∠CAP=30°の作図",
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和5年度 3年・6月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_kakuritsu.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "title": "令和5年度 3年・6月 大問2-1 確率",
-   "pages": 1,
-   "note": "2つの箱の玉（2・6・15・24／3・4・12・30）。aがbの約数・bがaの約数の確率を比べて説明",
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_kakuritsu_ans.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "title": "令和5年度 3年・6月 大問2-1 確率 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_houtei.pdf",
-   "step": "c3jitsu-renritsu",
-   "title": "令和5年度 3年・6月 大問2-2 方程式の利用（割合）",
-   "pages": 1,
-   "note": "通学区域の円グラフ。B地区25％・C地区20％から全校生徒の人数を方程式で",
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_houtei_ans.pdf",
-   "step": "c3jitsu-renritsu",
-   "title": "令和5年度 3年・6月 大問2-2 方程式の利用（割合） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_ichiji.pdf",
-   "step": "c3jitsu-ichiji",
-   "title": "令和5年度 3年・6月 大問3 一次関数（動点と面積）",
-   "pages": 1,
-   "note": "長方形の辺上を動く点Pと△APDの面積。下線部の正誤・辺CD上の式",
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_ichiji_ans.pdf",
-   "step": "c3jitsu-ichiji",
-   "title": "令和5年度 3年・6月 大問3 一次関数（動点と面積） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和5年度 3年・6月 大問4 図形（合同・面積）",
-   "pages": 1,
-   "note": "正方形と対角線。△ABE≡△CBEの証明・角をaで表す・相似を使った面積",
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和5年度 3年・6月 大問4 図形（合同・面積） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_kuukan.pdf",
-   "step": "c3jitsu-kuukan",
-   "title": "令和5年度 3年・6月 大問5 空間図形（円錐）",
-   "pages": 1,
-   "note": "直角三角形を回転させた円錐。母線・体積・展開図のおうぎ形・表面積",
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu3_kuukan_ans.pdf",
-   "step": "c3jitsu-kuukan",
-   "title": "令和5年度 3年・6月 大問5 空間図形（円錐） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r5-3-06"
-  },
-  {
-   "file": "c3_jitsu4_d1.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和3年度 3年・6月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・単項式の除法・分数の式・連立方程式・反比例の式・カードの確率・面積を二等分する直線の作図",
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和3年度 3年・6月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_data.pdf",
-   "step": "c3jitsu-data",
-   "title": "令和3年度 3年・6月 大問2-1 データの活用（箱ひげ図）",
-   "pages": 1,
-   "note": "大縄跳びの並び方①②の箱ひげ図。範囲・合うヒストグラム・中央値と四分位範囲",
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_data_ans.pdf",
-   "step": "c3jitsu-data",
-   "title": "令和3年度 3年・6月 大問2-1 データの活用（箱ひげ図） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_moji.pdf",
-   "step": "c3jitsu-moji",
-   "title": "令和3年度 3年・6月 大問2-2 文字式の利用（規則性）",
-   "pages": 1,
-   "note": "青・白・黄の色紙を並べる。22枚目の色・横の長さ・青n枚のときの面積",
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_moji_ans.pdf",
-   "step": "c3jitsu-moji",
-   "title": "令和3年度 3年・6月 大問2-2 文字式の利用（規則性） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_ichiji.pdf",
-   "step": "c3jitsu-ichiji",
-   "title": "令和3年度 3年・6月 大問3 一次関数（料金プラン）",
-   "pages": 1,
-   "note": "携帯電話の3つの料金プラン。式・グラフの読み取り・Bがいちばん安くなる通話時間",
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_ichiji_ans.pdf",
-   "step": "c3jitsu-ichiji",
-   "title": "令和3年度 3年・6月 大問3 一次関数（料金プラン） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和3年度 3年・6月 大問4 図形（合同・面積）",
-   "pages": 1,
-   "note": "平行四辺形とADの中点E。△ABE≡△DFEの証明・長さ・角・面積比",
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和3年度 3年・6月 大問4 図形（合同・面積） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_kuukan.pdf",
-   "step": "c3jitsu-kuukan",
-   "title": "令和3年度 3年・6月 大問5 空間図形（直方体・角錐）",
-   "pages": 1,
-   "note": "直方体。辺と平行な面・表面積・六角錐の名称と体積",
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu4_kuukan_ans.pdf",
-   "step": "c3jitsu-kuukan",
-   "title": "令和3年度 3年・6月 大問5 空間図形（直方体・角錐） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r3-3-06"
-  },
-  {
-   "file": "c3_jitsu5_d1.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和7年度 3年・6月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・方程式・七角形の内角の和・ヒストグラムの代表値・2本の道路から等しい距離の点の作図",
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "title": "令和7年度 3年・6月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_kuukan.pdf",
-   "step": "c3jitsu-kuukan",
-   "title": "令和7年度 3年・6月 大問2 空間図形（円錐・回転体）",
-   "pages": 1,
-   "note": "円錐にかけたひもの最短・側面の面積・転がした回数・回転体の体積の差",
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_kuukan_ans.pdf",
-   "step": "c3jitsu-kuukan",
-   "title": "令和7年度 3年・6月 大問2 空間図形（円錐・回転体） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_moji.pdf",
-   "step": "c3jitsu-moji",
-   "title": "令和7年度 3年・6月 大問3-1(1) 文字式の利用（カレンダー）",
-   "pages": 1,
-   "note": "カレンダーの枠の4つの数の和・縦の列の第m週の数",
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_moji_ans.pdf",
-   "step": "c3jitsu-moji",
-   "title": "令和7年度 3年・6月 大問3-1(1) 文字式の利用（カレンダー） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_kakuritsu.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "title": "令和7年度 3年・6月 大問3-1(2) 確率（天気予報）",
-   "pages": 1,
-   "note": "カレンダーの12日間で晴れる確率・2週間で雨が降る時間",
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_kakuritsu_ans.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "title": "令和7年度 3年・6月 大問3-1(2) 確率（天気予報） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_renritsu.pdf",
-   "step": "c3jitsu-renritsu",
-   "title": "令和7年度 3年・6月 大問3-2 連立方程式の利用（牛乳パック）",
-   "pages": 1,
-   "note": "牛乳パックのたばとトイレットペーパー。先月の残りを使って連立方程式",
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_renritsu_ans.pdf",
-   "step": "c3jitsu-renritsu",
-   "title": "令和7年度 3年・6月 大問3-2 連立方程式の利用（牛乳パック） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和7年度 3年・6月 大問4 平面図形（平行線・比）",
-   "pages": 1,
-   "note": "角の二等分線と平行線。AF＝BGの証明の穴うめ・角・AE：EG",
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "title": "令和7年度 3年・6月 大問4 平面図形（平行線・比） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_hirei.pdf",
-   "step": "c3jitsu-hirei",
-   "title": "令和7年度 3年・6月 大問5 比例と反比例（双曲線と面積）",
-   "pages": 1,
-   "note": "y＝a/x 上の2点A・B。aの値・対称な点・三角形の面積・面積が等しい点P",
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu5_hirei_ans.pdf",
-   "step": "c3jitsu-hirei",
-   "title": "令和7年度 3年・6月 大問5 比例と反比例（双曲線と面積） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true,
-   "test": "r7-3-06"
-  },
-  {
-   "file": "c3_jitsu_r406_d1.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・文字式・連立方程式・比例の式・度数分布表の読み取り・紙を折った折り目の作図"
-  },
-  {
-   "file": "c3_jitsu_r406_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r406_kakuritsu.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問2-1 確率",
-   "pages": 1,
-   "note": "赤玉3個・白玉2個。戻して2回取り出すときの色が同じ・異なる確率を比べて説明"
-  },
-  {
-   "file": "c3_jitsu_r406_kakuritsu_ans.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問2-1 確率 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r406_houtei.pdf",
-   "step": "c3jitsu-renritsu",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問2-2 方程式の利用",
-   "pages": 1,
-   "note": "ハンバーグの分量（比例式）・ソースのカロリーから方程式"
-  },
-  {
-   "file": "c3_jitsu_r406_houtei_ans.pdf",
-   "step": "c3jitsu-renritsu",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問2-2 方程式の利用 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r406_hirei.pdf",
-   "step": "c3jitsu-hirei",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問3-1 比例と反比例",
-   "pages": 1,
-   "note": "比例の例を参考に、反比例の表の空欄を求める"
-  },
-  {
-   "file": "c3_jitsu_r406_hirei_ans.pdf",
-   "step": "c3jitsu-hirei",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問3-1 比例と反比例 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r406_ichiji.pdf",
-   "step": "c3jitsu-ichiji",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問3-2 一次関数",
-   "pages": 1,
-   "note": "直線 y＝−x＋4 と ℓ、正方形PQRS。Aの座標・ℓの式・四角形OBRQの面積"
-  },
-  {
-   "file": "c3_jitsu_r406_ichiji_ans.pdf",
-   "step": "c3jitsu-ichiji",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問3-2 一次関数 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r406_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問4 平面図形（合同・面積）",
-   "pages": 1,
-   "note": "AB∥DCの四角形と中点E。角・△AEF≡△DECの証明・周の長さ・面積の比"
-  },
-  {
-   "file": "c3_jitsu_r406_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問4 平面図形（合同・面積） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r406_kuukan.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問5 空間図形",
-   "pages": 1,
-   "note": "直角が集まる三角錐。垂直な辺・体積・展開図の△BCD・高さ"
-  },
-  {
-   "file": "c3_jitsu_r406_kuukan_ans.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r4-3-06",
-   "title": "令和4年度 3年・6月 大問5 空間図形 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r409_d1.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・展開・因数分解・おうぎ形の弧・度数分布表（正しいとは限らないもの）・垂線の作図"
-  },
-  {
-   "file": "c3_jitsu_r409_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r409_kakuritsu.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問2-1 確率",
-   "pages": 1,
-   "note": "さいころの目の数だけ箱Aと箱Bの玉を移す。個数・説明・確率"
-  },
-  {
-   "file": "c3_jitsu_r409_kakuritsu_ans.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問2-1 確率 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r409_renritsu.pdf",
-   "step": "c3jitsu-renritsu",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問2-2 連立方程式の利用",
-   "pages": 1,
-   "note": "家から公園は歩き、公園から駅は走る。道のりと時間の連立方程式"
-  },
-  {
-   "file": "c3_jitsu_r409_renritsu_ans.pdf",
-   "step": "c3jitsu-renritsu",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問2-2 連立方程式の利用 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r409_hirei.pdf",
-   "step": "c3jitsu-hirei",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問3 比例と反比例",
-   "pages": 1,
-   "note": "y＝12/x の特徴（下線部の正誤）・直線ABの傾き・平行四辺形APQBと直線PQ"
-  },
-  {
-   "file": "c3_jitsu_r409_hirei_ans.pdf",
-   "step": "c3jitsu-hirei",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問3 比例と反比例 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r409_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問4 平面図形（合同・長さ）",
-   "pages": 1,
-   "note": "二等辺三角形と角の二等分線・垂線。角・△DBE≡△DBFの証明・面積からDEの長さ"
-  },
-  {
-   "file": "c3_jitsu_r409_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問4 平面図形（合同・長さ） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r409_kuukan.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問5 空間図形",
-   "pages": 1,
-   "note": "直角三角形の三角柱。体積・表面積・四角錐の体積からCP・三角錐の表面積"
-  },
-  {
-   "file": "c3_jitsu_r409_kuukan_ans.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r4-3-09",
-   "title": "令和4年度 3年・9月 大問5 空間図形 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r609_d1.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・方程式・因数分解・連立方程式・さいころの確率・平方根の正誤・面積を2等分する線分の作図"
-  },
-  {
-   "file": "c3_jitsu_r609_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r609_kuukan.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問2 空間図形",
-   "pages": 1,
-   "note": "1辺6cmの立方体。平面と平行な直線・対角線の展開図・三角錐ABCFの体積・表面積の差"
-  },
-  {
-   "file": "c3_jitsu_r609_kuukan_ans.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問2 空間図形 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r609_data.pdf",
-   "step": "c3jitsu-data",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問3 データの活用",
-   "pages": 2,
-   "note": "読書時間の箱ひげ図（範囲・四分位範囲・読み取れること）と、ヒストグラムに合わない箱ひげ図"
-  },
-  {
-   "file": "c3_jitsu_r609_data_ans.pdf",
-   "step": "c3jitsu-data",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問3 データの活用 こたえ",
-   "pages": 2,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r609_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問4 平面図形（合同・角・面積）",
-   "pages": 1,
-   "note": "長方形とAE＝AFの点F。△ABE≡△AGFの証明・角・ECの長さ・△FEGの面積"
-  },
-  {
-   "file": "c3_jitsu_r609_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問4 平面図形（合同・角・面積） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r609_ichiji.pdf",
-   "step": "c3jitsu-ichiji",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問5 一次関数",
-   "pages": 1,
-   "note": "y＝−x＋16 と y＝1/2x＋1。あてはまらない特徴・交点P・ABの長さ・正方形になる点A"
-  },
-  {
-   "file": "c3_jitsu_r609_ichiji_ans.pdf",
-   "step": "c3jitsu-ichiji",
-   "test": "r6-3-09",
-   "title": "令和6年度 3年・9月 大問5 一次関数 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r209_d1.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・平方根・方程式の解・反比例・カードの確率・30°の作図"
-  },
-  {
-   "file": "c3_jitsu_r209_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r209_data.pdf",
-   "step": "c3jitsu-data",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問2-1 データの活用",
-   "pages": 1,
-   "note": "漢字テストの度数（中央値から求める）・正しいものを選ぶ・平均値から2人の得点（過程も書く）"
-  },
-  {
-   "file": "c3_jitsu_r209_data_ans.pdf",
-   "step": "c3jitsu-data",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問2-1 データの活用 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r209_renritsu.pdf",
-   "step": "c3jitsu-renritsu",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問2-2 連立方程式の利用",
-   "pages": 1,
-   "note": "碁石の正方形と正三角形。碁石の数を式で・連立方程式で x、y"
-  },
-  {
-   "file": "c3_jitsu_r209_renritsu_ans.pdf",
-   "step": "c3jitsu-renritsu",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問2-2 連立方程式の利用 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r209_ichiji.pdf",
-   "step": "c3jitsu-ichiji",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問3 一次関数（図形の移動）",
-   "pages": 1,
-   "note": "2つの正方形の図形が長方形を通りすぎるときの重なる面積。比例・式・面積が3/5になるとき"
-  },
-  {
-   "file": "c3_jitsu_r209_ichiji_ans.pdf",
-   "step": "c3jitsu-ichiji",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問3 一次関数（図形の移動） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r209_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問4 平面図形（平行四辺形）",
-   "pages": 1,
-   "note": "平行四辺形の証明（穴うめ）・四角形ABCEの面積・∠ACE"
-  },
-  {
-   "file": "c3_jitsu_r209_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問4 平面図形（平行四辺形） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r209_kuukan.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問5 空間図形",
-   "pages": 1,
-   "note": "立方体の表面積・四角形AJGK・体積の比・切断した立体の体積"
-  },
-  {
-   "file": "c3_jitsu_r209_kuukan_ans.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r2-3-09",
-   "title": "令和2年度 3年・9月 大問5 空間図形 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_teiki_matome2b.pdf",
-   "step": "c3-teiki-matome",
-   "title": "定期テスト対策 学習のまとめ(2) 類題②",
-   "pages": 2,
-   "note": "A3で印刷（2枚）。類題①と同じ並びで数字・図・証明の形を変えたもの。1枚目＝［1］〜［6］、2枚目＝［7］〜［10］"
-  },
-  {
-   "file": "c3_teiki_matome2b_ans.pdf",
-   "step": "c3-teiki-matome",
-   "title": "定期テスト対策 学習のまとめ(2) 類題② こたえ",
-   "pages": 2,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r310_d1.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問1 小問集合",
-   "pages": 1,
-   "note": "計算・平方根・二次方程式・変域・度数分布表（かならずいえること）・接する円の中心の作図"
-  },
-  {
-   "file": "c3_jitsu_r310_d1_ans.pdf",
-   "step": "c3jitsu-d1",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問1 小問集合 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r310_kakuritsu.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問2-1 確率",
-   "pages": 1,
-   "note": "箱A・Bから玉を2個。和が8以上の確率・積が6の倍数になりやすいのはどちらか（理由を説明）"
-  },
-  {
-   "file": "c3_jitsu_r310_kakuritsu_ans.pdf",
-   "step": "c3jitsu-kakuritsu",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問2-1 確率 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r310_renritsu.pdf",
-   "step": "c3jitsu-renritsu",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問2-2 方程式の利用",
-   "pages": 1,
-   "note": "ダンスコンテストの発表の流れ。終わる時刻・交代時間を方程式で（過程も書く）"
-  },
-  {
-   "file": "c3_jitsu_r310_renritsu_ans.pdf",
-   "step": "c3jitsu-renritsu",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問2-2 方程式の利用 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r310_hirei.pdf",
-   "step": "c3jitsu-hirei",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問3-1 比例と反比例",
-   "pages": 1,
-   "note": "反比例 y＝6/x の x と y の関係（積が一定）"
-  },
-  {
-   "file": "c3_jitsu_r310_hirei_ans.pdf",
-   "step": "c3jitsu-hirei",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問3-1 比例と反比例 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r310_ichiji.pdf",
-   "step": "c3jitsu-ichiji",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問3-2 一次関数",
-   "pages": 1,
-   "note": "y＝−x＋3 上の2点A・B。△OABの面積・面積が等しくなる点Pと直線AP"
-  },
-  {
-   "file": "c3_jitsu_r310_ichiji_ans.pdf",
-   "step": "c3jitsu-ichiji",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問3-2 一次関数 こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r310_zukei.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問4 平面図形（合同・面積）",
-   "pages": 1,
-   "note": "角の二等分線と∠ADE＝∠ADC。角・△AED≡△ACDの証明・DEの長さ・面積の比"
-  },
-  {
-   "file": "c3_jitsu_r310_zukei_ans.pdf",
-   "step": "c3jitsu-zukei",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問4 平面図形（合同・面積） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_jitsu_r310_kuukan.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問5 空間図形（正四角錐）",
-   "pages": 1,
-   "note": "高さ3cm・底面積12cm²の正四角錐。ねじれの位置・1辺・体積・表面積"
-  },
-  {
-   "file": "c3_jitsu_r310_kuukan_ans.pdf",
-   "step": "c3jitsu-kuukan",
-   "test": "r3-3-10",
-   "title": "令和3年度 3年・10月 大問5 空間図形（正四角錐） こたえ",
-   "pages": 1,
-   "note": "問題に赤字で答え・途中式を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r8_d1.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問1 計算",
-   "pages": 1,
-   "note": "整数・分数・文字式・単項式の乗除・平方根・式の展開（6問）"
-  },
-  {
-   "file": "c3_shishikan_r8_d1_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問1 計算 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r8_d2.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問2 小問集合",
-   "pages": 2,
-   "note": "2次方程式・式の値・比と割合・四分位範囲・確率・長方形の角・標本調査・素数（8問）"
-  },
-  {
-   "file": "c3_shishikan_r8_d2_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問2 小問集合 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r8_kansu.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問3 関数 y＝ax²",
-   "pages": 1,
-   "note": "放物線と直線。a・△OABの面積・△PAB＝2/3△OABとなる点P・台形を2等分する直線の傾き"
-  },
-  {
-   "file": "c3_shishikan_r8_kansu_ans.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問3 関数 y＝ax² 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r8_en.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問4 円と相似",
-   "pages": 2,
-   "note": "会話文。正三角形・円周角・半径・∠ECB＝90°・△EBC∽△CBHの理由・CEの長さ"
-  },
-  {
-   "file": "c3_shishikan_r8_en_ans.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問4 円と相似 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r8_kuukan.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問5 空間図形",
-   "pages": 1,
-   "note": "1辺4cmの正四角錐。対角線・AQ＋QPが最小となる点Q（OQ：QB）・四角錐Q−ABCDの体積・QR"
-  },
-  {
-   "file": "c3_shishikan_r8_kuukan_ans.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r8",
-   "title": "尚志館 令和8年度 本試験 大問5 空間図形 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r5_d1.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問1 計算",
-   "pages": 1,
-   "note": "整数・分数・文字式・単項式の乗除・平方根・式の展開（6問）"
-  },
-  {
-   "file": "c3_shishikan_r5_d1_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問1 計算 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r5_d2.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問2 小問集合",
-   "pages": 2,
-   "note": "平方根と自然数・式の値・余りの問題・比例式・円周角・平均・四分位数・じゃんけんの確率（8問）"
-  },
-  {
-   "file": "c3_shishikan_r5_d2_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問2 小問集合 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r5_kansu.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問3 関数 y＝ax²",
-   "pages": 1,
-   "note": "放物線上の正六角形。a・点C・面積・面積を3等分する直線の式"
-  },
-  {
-   "file": "c3_shishikan_r5_kansu_ans.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問3 関数 y＝ax² 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r5_en.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問4 円と相似（証明）",
-   "pages": 2,
-   "note": "会話文。垂直2等分線・円周角の定理の逆・△OAQ∽△OQRの証明"
-  },
-  {
-   "file": "c3_shishikan_r5_en_ans.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問4 円と相似（証明） 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r5_kuukan.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問5 空間図形（三角すい）",
-   "pages": 2,
-   "note": "会話文。△BCDの面積・△ABH≡△ACH≡△ADHの説明・BH・AH・体積"
-  },
-  {
-   "file": "c3_shishikan_r5_kuukan_ans.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r5",
-   "title": "尚志館 令和5年度 本試験 大問5 空間図形（三角すい） 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r6_d1.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問1 計算",
-   "pages": 1,
-   "note": "整数・分数・文字式・単項式の乗除・平方根・式の展開（6問）"
-  },
-  {
-   "file": "c3_shishikan_r6_d1_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問1 計算 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r6_d2.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問2 小問集合",
-   "pages": 2,
-   "note": "平方根の大小・標本調査・平均・仕事算・立方体の切断・並び方・円周角・素因数分解（8問）"
-  },
-  {
-   "file": "c3_shishikan_r6_d2_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問2 小問集合 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r6_kansu.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問3 関数 y＝ax²",
-   "pages": 1,
-   "note": "a・変域・△OACと△OABの面積比・AP＋PBが最小となる点P"
-  },
-  {
-   "file": "c3_shishikan_r6_kansu_ans.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問3 関数 y＝ax² 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r6_zukei.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問4 平面図形（垂心）",
-   "pages": 3,
-   "note": "会話文。垂心の説明（円周角の定理の逆）・正方形と合同・IG⊥JFの説明・△IDM≡△EDNの証明"
-  },
-  {
-   "file": "c3_shishikan_r6_zukei_ans.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問4 平面図形（垂心） 解答・解説",
-   "pages": 3,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r6_kuukan.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問5 空間図形",
-   "pages": 1,
-   "note": "直角をもつ三角すいOABC。体積・△ABCの面積・垂線の長さ・切断した立体の体積"
-  },
-  {
-   "file": "c3_shishikan_r6_kuukan_ans.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r6",
-   "title": "尚志館 令和6年度 本試験 大問5 空間図形 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r7_d1.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問1 計算",
-   "pages": 1,
-   "note": "整数・分数・文字式・単項式の乗除・平方根・式の展開（6問）"
-  },
-  {
-   "file": "c3_shishikan_r7_d1_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問1 計算 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r7_d2.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問2 小問集合",
-   "pages": 2,
-   "note": "式の値・連立方程式の解・反比例・さいころの確率・平均値と四分位範囲・円周角・連続する奇数・標本調査（8問）"
-  },
-  {
-   "file": "c3_shishikan_r7_d2_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問2 小問集合 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r7_kansu.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問3 関数（直線と放物線）",
-   "pages": 1,
-   "note": "y＝−√3x と y＝√3/2x²。a・b・△OABの面積・垂線AH・回転体の体積"
-  },
-  {
-   "file": "c3_shishikan_r7_kansu_ans.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問3 関数（直線と放物線） 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r7_zukei.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問4 平面図形（正方形と直角二等辺三角形）",
-   "pages": 2,
-   "note": "会話文。中点連結の定理・△ADC≡△ABGの証明・∠PMQ＝90°の説明"
-  },
-  {
-   "file": "c3_shishikan_r7_zukei_ans.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問4 平面図形（正方形と直角二等辺三角形） 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r7_kuukan.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問5 空間図形（四角すい）",
-   "pages": 1,
-   "note": "四角すいO−ABCD。ねじれの位置・OA・切断した立体の体積・切断面の面積（問題文に高さの条件がなく(2)〜(4)は確認中）"
-  },
-  {
-   "file": "c3_shishikan_r7_kuukan_ans.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r7",
-   "title": "尚志館 令和7年度 本試験 大問5 空間図形（四角すい） 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの（(2)〜(4)は条件を確認中）",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r3_d1.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問1 計算",
-   "pages": 1,
-   "note": "整数・分数と小数・文字式・単項式の乗除・平方根・式の展開（6問）"
-  },
-  {
-   "file": "c3_shishikan_r3_d1_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問1 計算 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r3_d2.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問2 小問集合",
-   "pages": 2,
-   "note": "比例式・おうぎ形・2次方程式の解・割合・カードの確率・中央値と最頻値と平均値・平行線と比（7問）"
-  },
-  {
-   "file": "c3_shishikan_r3_d2_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問2 小問集合 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r3_kansu.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問3 関数 y＝1/2x²",
-   "pages": 1,
-   "note": "点A・B・直線BDの式・傾きの変化・四角形ABCDとCPQDの面積比"
-  },
-  {
-   "file": "c3_shishikan_r3_kansu_ans.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問3 関数 y＝1/2x² 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r3_kuukan.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問4 空間図形（四角すい）",
-   "pages": 1,
-   "note": "会話文。台形BCDEの面積・AC・AN・四角すいA−BCDEの体積"
-  },
-  {
-   "file": "c3_shishikan_r3_kuukan_ans.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問4 空間図形（四角すい） 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r3_zukei.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問5 平面図形（シムソン線）",
-   "pages": 3,
-   "note": "会話文。対頂角・円周角の定理とその逆・円に内接する四角形・∠BPD＝∠CPFの証明"
-  },
-  {
-   "file": "c3_shishikan_r3_zukei_ans.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r3",
-   "title": "尚志館 令和3年度 本試験 大問5 平面図形（シムソン線） 解答・解説",
-   "pages": 3,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r4_d1.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問1 計算",
-   "pages": 1,
-   "note": "整数・分数・文字式・平方根・単項式の乗除・式の展開（6問）"
-  },
-  {
-   "file": "c3_shishikan_r4_d1_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問1 計算 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r4_d2.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問2 小問集合",
-   "pages": 2,
-   "note": "球の体積・硬貨の確率・2次方程式・平方根と自然数・得点・連立方程式・角の二等分線と角・正三角形と三平方（8問）"
-  },
-  {
-   "file": "c3_shishikan_r4_d2_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問2 小問集合 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r4_kansu.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問3 関数 y＝ax²",
-   "pages": 1,
-   "note": "a・変域・変化の割合・直線AB・面積比・x軸のまわりの回転体の体積"
-  },
-  {
-   "file": "c3_shishikan_r4_kansu_ans.pdf",
-   "step": "c3shi-kansu",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問3 関数 y＝ax² 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r4_kuukan.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問4 空間図形（立方体と三角すい）",
-   "pages": 2,
-   "note": "会話文。三角すいG−PCQ。合同な三角形・表面積・面積比・点Cから平面GPQまでの距離"
-  },
-  {
-   "file": "c3_shishikan_r4_kuukan_ans.pdf",
-   "step": "c3shi-kuukan",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問4 空間図形（立方体と三角すい） 解答・解説",
-   "pages": 2,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_r4_zukei.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問5 平面図形（円と相似）",
-   "pages": 1,
-   "note": "トレミーの定理。△BAE∽△CADの穴うめ・線分の比・△ABC∽△AEDの証明・AB×CD＋AD×BC＝AC×BDの証明"
-  },
-  {
-   "file": "c3_shishikan_r4_zukei_ans.pdf",
-   "step": "c3shi-en",
-   "test": "shi-r4",
-   "title": "尚志館 令和4年度 本試験 大問5 平面図形（円と相似） 解答・解説",
-   "pages": 1,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_souji_menseki_A.pdf",
-   "step": "c3-souji-menseki",
-   "title": "相似比と面積比 A",
-   "pages": 4,
-   "note": "その1＝相似比⇔面積比・面積を求める／その2＝図で考える・円と正方形・面積比から長さ／その3＝図形の中の面積比（DE∥BC・ちょうちょ形・中点）／その4＝練習・利用（☆台形）"
-  },
-  {
-   "file": "c3_souji_menseki_A_ans.pdf",
-   "step": "c3-souji-menseki",
-   "title": "相似比と面積比 A こたえ",
-   "pages": 4,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_en_shuukaku_A.pdf",
-   "step": "c3-en-shuukaku",
-   "title": "円周角の定理（角度を求める） A",
-   "pages": 4,
-   "note": "その1＝中心角と円周角・同じ弧／その2＝直径・三角形と組み合わせる／その3＝弧と円周角（等しい弧・比例・等分）／その4＝練習（☆あり）"
-  },
-  {
-   "file": "c3_en_shuukaku_A_ans.pdf",
-   "step": "c3-en-shuukaku",
-   "title": "円周角の定理（角度を求める） A こたえ",
-   "pages": 4,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_nyushi_shou1.pdf",
-   "step": "c3-nyushi-shou",
-   "title": "入試対策 小問集合①（＋円周角の定理 練習）",
-   "pages": 4,
-   "note": "その1＝計算12問／その2＝方程式・関数・確率・データ10問／その3＝図形の小問8問／その4＝円周角の定理 練習6問"
-  },
-  {
-   "file": "c3_nyushi_shou1_ans.pdf",
-   "step": "c3-nyushi-shou",
-   "title": "入試対策 小問集合① こたえ",
-   "pages": 4,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_nyushi_shou2.pdf",
-   "step": "c3-nyushi-shou",
-   "title": "入試対策 小問集合②（＋円周角の定理 練習）",
-   "pages": 4,
-   "note": "①と同じ形で問題を変えたもの。その1＝計算12問／その2＝方程式・関数・確率・図形10問／その3・その4＝円周角の定理 練習 各6問"
-  },
-  {
-   "file": "c3_nyushi_shou2_ans.pdf",
-   "step": "c3-nyushi-shou",
-   "title": "入試対策 小問集合② こたえ",
-   "pages": 4,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_en_shuukaku_B.pdf",
-   "step": "c3-en-shuukaku",
-   "title": "円周角の定理（角度を求める） B",
-   "pages": 4,
-   "note": "A と同じ形で数と図を変えたもの。その1＝中心角と円周角・同じ弧／その2＝直径・三角形と組み合わせる／その3＝弧と円周角／その4＝練習（☆あり）"
-  },
-  {
-   "file": "c3_en_shuukaku_B_ans.pdf",
-   "step": "c3-en-shuukaku",
-   "title": "円周角の定理（角度を求める） B こたえ",
-   "pages": 4,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_en_shuukaku_C.pdf",
-   "step": "c3-en-shuukaku",
-   "title": "円周角の定理（角度を求める）C",
-   "pages": 4,
-   "note": "A・B と同じ形で数と図を変えたもの。その1 中心角と円周角・同じ弧／その2 直径・三角形と組み合わせる／その3 弧と円周角／その4 練習（☆あり）"
-  },
-  {
-   "file": "c3_en_shuukaku_C_ans.pdf",
-   "step": "c3-en-shuukaku",
-   "title": "円周角の定理（角度を求める）C こたえ",
-   "pages": 4,
-   "note": "問題に赤で書き込んだ形",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_yosou1.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-yosou1",
-   "title": "尚志館 令和9年度 予想問題① 大問1・大問2（別バージョン）",
-   "pages": 4,
-   "note": "過去問（令和3〜8年度）の大問1・2の型で数値・場面を変えた類題。1p 計算6問／2〜4p 小問集合12問（2次方程式・式の値・平方根・整数・連立方程式・割合・確率・四分位・標本調査・円周角・三平方）"
-  },
-  {
-   "file": "c3_shishikan_yosou1_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-yosou1",
-   "title": "尚志館 令和9年度 予想問題① 大問1・大問2（別バージョン） 解答・解説",
-   "pages": 4,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  },
-  {
-   "file": "c3_shishikan_yosou2.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-yosou2",
-   "title": "尚志館 令和9年度 予想問題② 大問1・大問2（別バージョン）",
-   "pages": 5,
-   "note": "1〜2p＝予想問題①でできなかった問題の類題（√an が整数になる n・標本調査・正三角形と三平方の定理 各3問・ポイントつき）／3p 計算6問／4〜5p 小問集合10問"
-  },
-  {
-   "file": "c3_shishikan_yosou2_ans.pdf",
-   "step": "c3shi-shou",
-   "test": "shi-yosou2",
-   "title": "尚志館 令和9年度 予想問題② 大問1・大問2（別バージョン） 解答・解説",
-   "pages": 5,
-   "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
-   "ans": true
-  }
- ]
+  "_memo": "教材ライブラリ（中3）：中3のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c3_ から始める。このファイルは中3の作成チャットだけが書く。",
+  "updated": "2026-12-14",
+  "items": [
+    {
+      "file": "c3_teiki_niji_ax2.pdf",
+      "step": "c3-teiki-niji-ax2",
+      "title": "定期テスト対策 二次方程式・y＝ax²（①②）",
+      "pages": 2,
+      "note": "A3で印刷。1ページ＝1パターン（①②）。左＝［1］二次方程式7問・［2］文章題など3問／右＝［3］式・グラフ・穴うめ・変域"
+    },
+    {
+      "file": "c3_teiki_niji_ax2_ans.pdf",
+      "step": "c3-teiki-niji-ax2",
+      "title": "定期テスト対策 二次方程式・y＝ax²（①②）こたえ",
+      "pages": 2,
+      "note": "途中の式とグラフつき",
+      "ans": true
+    },
+    {
+      "file": "c3_souji_nagasa_A.pdf",
+      "step": "c3-souji-nagasa",
+      "title": "相似比と長さ A",
+      "pages": 4,
+      "note": "その1＝相似比・比例式／その2＝向きが違う・図なし・四角形／その3＝重なった図形／その4＝利用"
+    },
+    {
+      "file": "c3_souji_nagasa_A_ans.pdf",
+      "step": "c3-souji-nagasa",
+      "title": "相似比と長さ A こたえ",
+      "pages": 2,
+      "note": "途中の式つき",
+      "ans": true
+    },
+    {
+      "file": "c3_tenkai_kiso_F.pdf",
+      "step": "c3-tahan-tenkai",
+      "title": "式の展開 基礎 パターンF",
+      "pages": 2,
+      "note": "乗法公式の基本練習（2ページ）"
+    },
+    {
+      "file": "c3_tenkai_kiso_G.pdf",
+      "step": "c3-tahan-tenkai",
+      "title": "式の展開 基礎 パターンG",
+      "pages": 2,
+      "note": "乗法公式の基本練習（2ページ）"
+    },
+    {
+      "file": "c3_tenkai_kiso_L.pdf",
+      "step": "c3-tahan-tenkai",
+      "title": "式の展開 基礎 パターンL",
+      "pages": 4,
+      "note": "乗法公式の基本練習（4ページ）"
+    },
+    {
+      "file": "c3_tenkai_kiso_L_ans.pdf",
+      "step": "c3-tahan-tenkai",
+      "title": "式の展開 基礎 パターンL こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_r_tenkai1.pdf",
+      "step": "c3-tahan-tenkai",
+      "title": "展開と因数分解の基本（ポイント・例・書きこみ欄つき）",
+      "pages": 4,
+      "note": "展開・因数分解が苦手な子用。その1 分配法則・(a+b)(c+d)／その2 (x+a)(x+b)（たして・かけて）／その3 (x+a)²・(x+a)(x−a)（2倍・2乗）／その4 因数分解の入口（共通因数・かけて q たして p）。各8問"
+    },
+    {
+      "file": "c3_r_tenkai1_ans.pdf",
+      "step": "c3-tahan-tenkai",
+      "title": "展開と因数分解の基本 こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_inshu_kiso_H.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "因数分解 基礎 パターンH",
+      "pages": 2,
+      "note": "公式の基本練習（2ページ）"
+    },
+    {
+      "file": "c3_inshu_yasashii_O.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "因数分解 やさしい パターンO",
+      "pages": 2,
+      "note": "公式の基本練習（2ページ）"
+    },
+    {
+      "file": "c3_inshu_futsuu_N.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "因数分解 ふつう パターンN",
+      "pages": 2,
+      "note": "公式・標準（2ページ）"
+    },
+    {
+      "file": "c3_tenkai_inshu_E.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "展開・因数分解 基礎 パターンE",
+      "pages": 4,
+      "note": "展開2ページ＋因数分解2ページ"
+    },
+    {
+      "file": "c3_tenkai_inshu_P.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "展開1・因数分解2 やさしい パターンP",
+      "pages": 3,
+      "note": "展開1ページ＋因数分解2ページ"
+    },
+    {
+      "file": "c3_tenkai_inshu_M.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "展開1・因数分解3 やさしい パターンM",
+      "pages": 4,
+      "note": "展開1ページ＋因数分解3ページ"
+    },
+    {
+      "file": "c3_tenkai_inshu_M_ans.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "展開1・因数分解3 やさしい パターンM こたえ",
+      "pages": 3,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_tenkai_inshu_root_J.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "展開・因数分解・ルート パターンJ",
+      "pages": 4,
+      "note": "展開1ページ＋因数分解2ページ＋平方根の計算1ページ"
+    },
+    {
+      "file": "c3_tenkai_inshu_root_J_ans.pdf",
+      "step": "c3-tahan-inshu",
+      "title": "展開・因数分解・ルート パターンJ こたえ",
+      "pages": 3,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_r_tenkai2.pdf",
+      "step": "c3-tahan-riyou",
+      "title": "展開・因数分解の練習と計算（ポイント・例・書きこみ欄つき）",
+      "pages": 4,
+      "note": "展開と因数分解の基本（c3_r_tenkai1）の続き。その1 展開の練習（①〜④の形を見分ける）／その2 因数分解の練習（①〜④）／その3 √ の入った (a+b)²（(√7+2)² など）／その4 √ の入った和と差の積・(x+a)(x+b)。各8問"
+    },
+    {
+      "file": "c3_r_tenkai2_ans.pdf",
+      "step": "c3-tahan-riyou",
+      "title": "展開・因数分解の練習と計算 こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_niji_miwake.pdf",
+      "step": "c3-niji-miwake",
+      "title": "二次方程式 解き方の見分け方",
+      "pages": 4,
+      "note": "1ページ目＝考え方（2ページ目は白紙）。練習1・2 ア〜エのどの方法で解くか"
+    },
+    {
+      "file": "c3_niji_kihon_A.pdf",
+      "step": "c3-niji-miwake",
+      "title": "二次方程式（基本）A",
+      "pages": 8,
+      "note": "見分け方つき・80問（8ページ）"
+    },
+    {
+      "file": "c3_niji_kihon_A_ans.pdf",
+      "step": "c3-niji-miwake",
+      "title": "二次方程式（基本）A こたえ",
+      "pages": 4,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_niji_kihon_B.pdf",
+      "step": "c3-niji-miwake",
+      "title": "二次方程式（基本）B",
+      "pages": 8,
+      "note": "Aと同じ形・別の問題（8ページ）"
+    },
+    {
+      "file": "c3_niji_kihon_B_ans.pdf",
+      "step": "c3-niji-miwake",
+      "title": "二次方程式（基本）B こたえ",
+      "pages": 4,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_niji_riyou.pdf",
+      "step": "c3-niji-riyou",
+      "title": "二次方程式の利用①〜④",
+      "pages": 4,
+      "note": "① 数／② 図形（面積）／③ 動く点など／④ チャレンジ"
+    },
+    {
+      "file": "c3_ax2_heniki.pdf",
+      "step": "c3-ax2-henka",
+      "title": "関数 y＝ax²（変域まで）",
+      "pages": 4,
+      "note": "1 式／2 式を求める／3 グラフ／4 変域（4ページ）"
+    },
+    {
+      "file": "c3_souji_shoumei.pdf",
+      "step": "c3-souji-joken",
+      "title": "相似の証明 1〜4",
+      "pages": 4,
+      "note": "1 2組の角／2 辺の比／3 図形の性質を使う／4 証明して長さを求める"
+    },
+    {
+      "file": "c3_souji_nagasa_old.pdf",
+      "step": "c3-souji-nagasa",
+      "title": "相似比を使って長さを求める 1〜4",
+      "pages": 4,
+      "note": "1 記号から対応／2 平行線でできる相似／3 角が等しい相似／4 いろいろな場面"
+    },
+    {
+      "file": "c3_souji_nagasa_old_ans.pdf",
+      "step": "c3-souji-nagasa",
+      "title": "相似比を使って長さを求める こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_souji_nagasa_hatten.pdf",
+      "step": "c3-souji-nagasa",
+      "title": "相似比を使って長さを求める 発展",
+      "pages": 4,
+      "note": "対応の順番と比から式を立てる（4ページ）"
+    },
+    {
+      "file": "c3_souji_nagasa_hatten_ans.pdf",
+      "step": "c3-souji-nagasa",
+      "title": "相似比を使って長さを求める 発展 こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_teiki_tenkai_heihou.pdf",
+      "step": "c3-teiki-tenkai-heihou",
+      "title": "定期テスト対策 展開・因数分解・平方根",
+      "pages": 4,
+      "note": "式の展開／因数分解／平方根の計算(1)(2)（4ページ）"
+    },
+    {
+      "file": "c3_teiki_tenkai_heihou_ans.pdf",
+      "step": "c3-teiki-tenkai-heihou",
+      "title": "定期テスト対策 展開・因数分解・平方根 こたえ",
+      "pages": 1,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_teiki_niji_ax2_v1.pdf",
+      "step": "c3-teiki-niji-ax2",
+      "title": "定期テスト対策 二次方程式・y＝ax²（①②・前の版）",
+      "pages": 2,
+      "note": "c3_teiki_niji_ax2 とは別の問題。1ページ＝1パターン"
+    },
+    {
+      "file": "c3_teiki_niji_ax2_v1_ans.pdf",
+      "step": "c3-teiki-niji-ax2",
+      "title": "定期テスト対策 二次方程式・y＝ax²（①②・前の版）こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_teiki_niji_ax2_34.pdf",
+      "step": "c3-teiki-niji-ax2",
+      "title": "定期テスト対策 二次方程式・y＝ax²（③④）",
+      "pages": 2,
+      "note": "A3で印刷。1ページ＝1パターン（③④）"
+    },
+    {
+      "file": "c3_teiki_niji_ax2_34_ans.pdf",
+      "step": "c3-teiki-niji-ax2",
+      "title": "定期テスト対策 二次方程式・y＝ax²（③④）こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_C.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント C",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_C_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント C こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_D.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント D",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_D_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント D こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_E.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント E",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_E_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント E こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_F.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント F",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_F_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント F こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_G.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント G",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_G_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント G こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_H.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント H",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_H_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント H こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_I.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント I",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）。こたえなし"
+    },
+    {
+      "file": "c3_soufukushuu_J.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント J",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_J_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント J こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_K.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント K",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_K_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント K こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_L.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント L",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_L_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント L こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_N.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント N",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_N_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント N こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_O.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント O",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_O_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント O こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_P.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント P",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）。こたえなし"
+    },
+    {
+      "file": "c3_soufukushuu_Q.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント Q",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_Q_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント Q こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_soufukushuu_R.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント R",
+      "pages": 4,
+      "note": "大問1 基本（計算など）／大問2 連立方程式・文字式の利用／大問3〜 一次関数（4ページ）"
+    },
+    {
+      "file": "c3_soufukushuu_R_ans.pdf",
+      "step": "c3-nyushi-sou",
+      "title": "中学数学 総復習プリント R こたえ",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_keisan_renshuu_C.pdf",
+      "step": "c3-nyushi-keisan",
+      "title": "中学数学 計算練習①〜④ C",
+      "pages": 4,
+      "note": "① 正負の数・文字式／② 単項式の乗除・式の値・等式の変形／③ 一次方程式・比例式／④ 連立方程式"
+    },
+    {
+      "file": "c3_keisan_renshuu_C_ans.pdf",
+      "step": "c3-nyushi-keisan",
+      "title": "中学数学 計算練習①〜④ C こたえ",
+      "pages": 1,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_keisan_renshuu_D.pdf",
+      "step": "c3-nyushi-keisan",
+      "title": "中学数学 計算練習①〜④ D",
+      "pages": 4,
+      "note": "① 正負の数・文字式／② 単項式の乗除・式の値・等式の変形／③ 一次方程式・比例式／④ 連立方程式"
+    },
+    {
+      "file": "c3_keisan_renshuu_D_ans.pdf",
+      "step": "c3-nyushi-keisan",
+      "title": "中学数学 計算練習①〜④ D こたえ",
+      "pages": 1,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_keisan_renshuu_E.pdf",
+      "step": "c3-nyushi-keisan",
+      "title": "中学数学 計算練習①〜④ E",
+      "pages": 4,
+      "note": "① 正負の数・文字式／② 単項式の乗除・式の値・等式の変形／③ 一次方程式・比例式／④ 連立方程式"
+    },
+    {
+      "file": "c3_keisan_renshuu_E_ans.pdf",
+      "step": "c3-nyushi-keisan",
+      "title": "中学数学 計算練習①〜④ E こたえ",
+      "pages": 1,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_ichiji_jissen_B.pdf",
+      "step": "c3-nyushi-kansu",
+      "title": "一次関数 実践編（高校入試型）パターンB",
+      "pages": 6,
+      "note": "1ページ目＝解説（2ページ目は白紙）"
+    },
+    {
+      "file": "c3_sakusen_1.pdf",
+      "step": "c3-nyushi-sakusen",
+      "title": "作戦プリント（試作）1・2 文章題",
+      "pages": 6,
+      "note": "答えは出さずに ①求めるもの ②材料 ③道具 ④作戦 を書く"
+    },
+    {
+      "file": "c3_sakusen_2.pdf",
+      "step": "c3-nyushi-sakusen",
+      "title": "作戦プリント（試作）A 図形など",
+      "pages": 6,
+      "note": "①求めるもの ②道具 ③材料 ④作戦"
+    },
+    {
+      "file": "c3_sakusen_2_ans.pdf",
+      "step": "c3-nyushi-sakusen",
+      "title": "作戦プリント（試作）A 解答例",
+      "pages": 6,
+      "note": "①〜④は一例",
+      "ans": true
+    },
+    {
+      "file": "c3_sakusen_fukugou.pdf",
+      "step": "c3-nyushi-sakusen",
+      "title": "作戦プリント 複合問題",
+      "pages": 1,
+      "note": "問題文から材料を選ぶ（1ページ）"
+    },
+    {
+      "file": "c3_sakusen_kansu_zukei.pdf",
+      "step": "c3-nyushi-sakusen",
+      "title": "作戦プリント 関数・図形（横向き）",
+      "pages": 2,
+      "note": "左に問題・右に①〜④（2ページ）"
+    },
+    {
+      "file": "c3_kansu_tokikata_quiz.pdf",
+      "step": "c3-nyushi-sakusen",
+      "title": "関数 解き方を考えるクイズ（横向き）",
+      "pages": 11,
+      "note": "問題は解かずに、ゴール→必要なもの→出し方をクイズで選ぶ（11ページ）"
+    },
+    {
+      "file": "c3_check_zenki.pdf",
+      "step": "c3check-check",
+      "title": "中3前期 習熟度チェック（中1・中2の計算）",
+      "pages": 4,
+      "note": ""
+    },
+    {
+      "file": "c3_check_zenki_ans.pdf",
+      "step": "c3check-check",
+      "title": "中3前期 習熟度チェック こたえ・診断シート",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_check_kouki.pdf",
+      "step": "c3check-check",
+      "title": "中3後期 習熟度チェック（中1〜中2＋展開・因数分解など）",
+      "pages": 4,
+      "note": ""
+    },
+    {
+      "file": "c3_check_kouki_ans.pdf",
+      "step": "c3check-check",
+      "title": "中3後期 習熟度チェック こたえ・診断シート",
+      "pages": 2,
+      "note": "",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_d1.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和8年度 3年・9月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算（正負・平方根・展開）・不等式・確率・空間図形・√5の整数部分と小数部分",
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和8年度 3年・9月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_renritsu.pdf",
+      "step": "c3jitsu-renritsu",
+      "title": "令和8年度 3年・9月 大問2 連立方程式の利用・整数",
+      "pages": 1,
+      "note": "文房具店のノートとおまけの鉛筆。連立方程式・倍数の説明・組み合わせの数え上げ",
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_renritsu_ans.pdf",
+      "step": "c3jitsu-renritsu",
+      "title": "令和8年度 3年・9月 大問2 連立方程式の利用・整数 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_data.pdf",
+      "step": "c3jitsu-data",
+      "title": "令和8年度 3年・9月 大問3 データの活用",
+      "pages": 2,
+      "note": "ヒストグラム（資料Ⅱ・Ⅲ）・最頻値・割合・箱ひげ図。紙飛行機の記録",
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_data_ans.pdf",
+      "step": "c3jitsu-data",
+      "title": "令和8年度 3年・9月 大問3 データの活用 こたえ",
+      "pages": 2,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和8年度 3年・9月 大問4 合同・平行線と面積",
+      "pages": 2,
+      "note": "台形ABCD・中点E・△AED≡△BEFの証明・面積と線分の長さ",
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和8年度 3年・9月 大問4 合同・平行線と面積 こたえ",
+      "pages": 2,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_ichiji.pdf",
+      "step": "c3jitsu-ichiji",
+      "title": "令和8年度 3年・9月 大問5 一次関数",
+      "pages": 1,
+      "note": "y＝−2x+12 と y＝x+6。交点・三角形の面積・面積を2等分する直線",
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu_ichiji_ans.pdf",
+      "step": "c3jitsu-ichiji",
+      "title": "令和8年度 3年・9月 大問5 一次関数 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-09"
+    },
+    {
+      "file": "c3_jitsu2_d1.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和8年度 3年・10月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・方程式・平方根・角錐の名称・関数でないもの・∠PBA=25°の作図",
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和8年度 3年・10月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_kakuritsu.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "title": "令和8年度 3年・10月 大問2-1 確率",
+      "pages": 1,
+      "note": "4枚の硬貨（500・100・50・10円）。表が出た合計が100円以下になる確率",
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_kakuritsu_ans.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "title": "令和8年度 3年・10月 大問2-1 確率 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_renritsu.pdf",
+      "step": "c3jitsu-renritsu",
+      "title": "令和8年度 3年・10月 大問2-2 連立方程式の利用",
+      "pages": 1,
+      "note": "子ども会の小学生・中学生とボールペン。式と計算を書く",
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_renritsu_ans.pdf",
+      "step": "c3jitsu-renritsu",
+      "title": "令和8年度 3年・10月 大問2-2 連立方程式の利用 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_data.pdf",
+      "step": "c3jitsu-data",
+      "title": "令和8年度 3年・10月 大問3 データの活用",
+      "pages": 2,
+      "note": "カバンの重さ。ヒストグラム・度数分布表・箱ひげ図（中央値・四分位範囲）",
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_data_ans.pdf",
+      "step": "c3jitsu-data",
+      "title": "令和8年度 3年・10月 大問3 データの活用 こたえ",
+      "pages": 2,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和8年度 3年・10月 大問4 図形（合同・面積）",
+      "pages": 2,
+      "note": "長方形ABCDとBE＝BC。△ABE≡△HCBの証明・角・面積比・回転体の体積",
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和8年度 3年・10月 大問4 図形（合同・面積） こたえ",
+      "pages": 2,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_ichiji.pdf",
+      "step": "c3jitsu-ichiji",
+      "title": "令和8年度 3年・10月 大問5 一次関数",
+      "pages": 1,
+      "note": "y＝ax−5 と y＝3/2x+9 が A(−4, 3) で交わる。a・面積・面積が等しい点E",
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_jitsu2_ichiji_ans.pdf",
+      "step": "c3jitsu-ichiji",
+      "title": "令和8年度 3年・10月 大問5 一次関数 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r8-3-10"
+    },
+    {
+      "file": "c3_teiki_matome.pdf",
+      "step": "c3-teiki-matome",
+      "title": "定期テスト対策 まとめ（二次方程式・y＝ax²・相似）①②",
+      "pages": 2,
+      "note": "A3で印刷。1ページ＝1パターン。左＝［1］二次方程式・［2］利用・［3］y＝ax²／右＝［4］相似と長さ・［5］相似の証明（穴うめ）"
+    },
+    {
+      "file": "c3_teiki_matome_ans.pdf",
+      "step": "c3-teiki-matome",
+      "title": "定期テスト対策 まとめ ①② こたえ",
+      "pages": 2,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_teiki_matome2.pdf",
+      "step": "c3-teiki-matome",
+      "title": "定期テスト対策 学習のまとめ(2) 類題",
+      "pages": 2,
+      "note": "A3で印刷（2枚）。学校の「学習のまとめ(2)」と同じ並びの類題。1枚目＝［1］〜［6］（二次方程式・y＝ax²・相似条件）、2枚目＝［7］〜［10］（放物線と直線・相似・証明・平行線と線分の比）"
+    },
+    {
+      "file": "c3_teiki_matome2_ans.pdf",
+      "step": "c3-teiki-matome",
+      "title": "定期テスト対策 学習のまとめ(2) 類題 こたえ",
+      "pages": 2,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu3_d1.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和5年度 3年・6月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・反比例・連立方程式・正十二角形の外角・箱ひげ図の読み取り・∠CAP=30°の作図",
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和5年度 3年・6月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_kakuritsu.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "title": "令和5年度 3年・6月 大問2-1 確率",
+      "pages": 1,
+      "note": "2つの箱の玉（2・6・15・24／3・4・12・30）。aがbの約数・bがaの約数の確率を比べて説明",
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_kakuritsu_ans.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "title": "令和5年度 3年・6月 大問2-1 確率 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_houtei.pdf",
+      "step": "c3jitsu-renritsu",
+      "title": "令和5年度 3年・6月 大問2-2 方程式の利用（割合）",
+      "pages": 1,
+      "note": "通学区域の円グラフ。B地区25％・C地区20％から全校生徒の人数を方程式で",
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_houtei_ans.pdf",
+      "step": "c3jitsu-renritsu",
+      "title": "令和5年度 3年・6月 大問2-2 方程式の利用（割合） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_ichiji.pdf",
+      "step": "c3jitsu-ichiji",
+      "title": "令和5年度 3年・6月 大問3 一次関数（動点と面積）",
+      "pages": 1,
+      "note": "長方形の辺上を動く点Pと△APDの面積。下線部の正誤・辺CD上の式",
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_ichiji_ans.pdf",
+      "step": "c3jitsu-ichiji",
+      "title": "令和5年度 3年・6月 大問3 一次関数（動点と面積） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和5年度 3年・6月 大問4 図形（合同・面積）",
+      "pages": 1,
+      "note": "正方形と対角線。△ABE≡△CBEの証明・角をaで表す・相似を使った面積",
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和5年度 3年・6月 大問4 図形（合同・面積） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_kuukan.pdf",
+      "step": "c3jitsu-kuukan",
+      "title": "令和5年度 3年・6月 大問5 空間図形（円錐）",
+      "pages": 1,
+      "note": "直角三角形を回転させた円錐。母線・体積・展開図のおうぎ形・表面積",
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu3_kuukan_ans.pdf",
+      "step": "c3jitsu-kuukan",
+      "title": "令和5年度 3年・6月 大問5 空間図形（円錐） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r5-3-06"
+    },
+    {
+      "file": "c3_jitsu4_d1.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和3年度 3年・6月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・単項式の除法・分数の式・連立方程式・反比例の式・カードの確率・面積を二等分する直線の作図",
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和3年度 3年・6月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_data.pdf",
+      "step": "c3jitsu-data",
+      "title": "令和3年度 3年・6月 大問2-1 データの活用（箱ひげ図）",
+      "pages": 1,
+      "note": "大縄跳びの並び方①②の箱ひげ図。範囲・合うヒストグラム・中央値と四分位範囲",
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_data_ans.pdf",
+      "step": "c3jitsu-data",
+      "title": "令和3年度 3年・6月 大問2-1 データの活用（箱ひげ図） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_moji.pdf",
+      "step": "c3jitsu-moji",
+      "title": "令和3年度 3年・6月 大問2-2 文字式の利用（規則性）",
+      "pages": 1,
+      "note": "青・白・黄の色紙を並べる。22枚目の色・横の長さ・青n枚のときの面積",
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_moji_ans.pdf",
+      "step": "c3jitsu-moji",
+      "title": "令和3年度 3年・6月 大問2-2 文字式の利用（規則性） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_ichiji.pdf",
+      "step": "c3jitsu-ichiji",
+      "title": "令和3年度 3年・6月 大問3 一次関数（料金プラン）",
+      "pages": 1,
+      "note": "携帯電話の3つの料金プラン。式・グラフの読み取り・Bがいちばん安くなる通話時間",
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_ichiji_ans.pdf",
+      "step": "c3jitsu-ichiji",
+      "title": "令和3年度 3年・6月 大問3 一次関数（料金プラン） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和3年度 3年・6月 大問4 図形（合同・面積）",
+      "pages": 1,
+      "note": "平行四辺形とADの中点E。△ABE≡△DFEの証明・長さ・角・面積比",
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和3年度 3年・6月 大問4 図形（合同・面積） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_kuukan.pdf",
+      "step": "c3jitsu-kuukan",
+      "title": "令和3年度 3年・6月 大問5 空間図形（直方体・角錐）",
+      "pages": 1,
+      "note": "直方体。辺と平行な面・表面積・六角錐の名称と体積",
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu4_kuukan_ans.pdf",
+      "step": "c3jitsu-kuukan",
+      "title": "令和3年度 3年・6月 大問5 空間図形（直方体・角錐） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r3-3-06"
+    },
+    {
+      "file": "c3_jitsu5_d1.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和7年度 3年・6月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・方程式・七角形の内角の和・ヒストグラムの代表値・2本の道路から等しい距離の点の作図",
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "title": "令和7年度 3年・6月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_kuukan.pdf",
+      "step": "c3jitsu-kuukan",
+      "title": "令和7年度 3年・6月 大問2 空間図形（円錐・回転体）",
+      "pages": 1,
+      "note": "円錐にかけたひもの最短・側面の面積・転がした回数・回転体の体積の差",
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_kuukan_ans.pdf",
+      "step": "c3jitsu-kuukan",
+      "title": "令和7年度 3年・6月 大問2 空間図形（円錐・回転体） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_moji.pdf",
+      "step": "c3jitsu-moji",
+      "title": "令和7年度 3年・6月 大問3-1(1) 文字式の利用（カレンダー）",
+      "pages": 1,
+      "note": "カレンダーの枠の4つの数の和・縦の列の第m週の数",
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_moji_ans.pdf",
+      "step": "c3jitsu-moji",
+      "title": "令和7年度 3年・6月 大問3-1(1) 文字式の利用（カレンダー） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_kakuritsu.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "title": "令和7年度 3年・6月 大問3-1(2) 確率（天気予報）",
+      "pages": 1,
+      "note": "カレンダーの12日間で晴れる確率・2週間で雨が降る時間",
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_kakuritsu_ans.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "title": "令和7年度 3年・6月 大問3-1(2) 確率（天気予報） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_renritsu.pdf",
+      "step": "c3jitsu-renritsu",
+      "title": "令和7年度 3年・6月 大問3-2 連立方程式の利用（牛乳パック）",
+      "pages": 1,
+      "note": "牛乳パックのたばとトイレットペーパー。先月の残りを使って連立方程式",
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_renritsu_ans.pdf",
+      "step": "c3jitsu-renritsu",
+      "title": "令和7年度 3年・6月 大問3-2 連立方程式の利用（牛乳パック） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和7年度 3年・6月 大問4 平面図形（平行線・比）",
+      "pages": 1,
+      "note": "角の二等分線と平行線。AF＝BGの証明の穴うめ・角・AE：EG",
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "title": "令和7年度 3年・6月 大問4 平面図形（平行線・比） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_hirei.pdf",
+      "step": "c3jitsu-hirei",
+      "title": "令和7年度 3年・6月 大問5 比例と反比例（双曲線と面積）",
+      "pages": 1,
+      "note": "y＝a/x 上の2点A・B。aの値・対称な点・三角形の面積・面積が等しい点P",
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu5_hirei_ans.pdf",
+      "step": "c3jitsu-hirei",
+      "title": "令和7年度 3年・6月 大問5 比例と反比例（双曲線と面積） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true,
+      "test": "r7-3-06"
+    },
+    {
+      "file": "c3_jitsu_r406_d1.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・文字式・連立方程式・比例の式・度数分布表の読み取り・紙を折った折り目の作図"
+    },
+    {
+      "file": "c3_jitsu_r406_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r406_kakuritsu.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問2-1 確率",
+      "pages": 1,
+      "note": "赤玉3個・白玉2個。戻して2回取り出すときの色が同じ・異なる確率を比べて説明"
+    },
+    {
+      "file": "c3_jitsu_r406_kakuritsu_ans.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問2-1 確率 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r406_houtei.pdf",
+      "step": "c3jitsu-renritsu",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問2-2 方程式の利用",
+      "pages": 1,
+      "note": "ハンバーグの分量（比例式）・ソースのカロリーから方程式"
+    },
+    {
+      "file": "c3_jitsu_r406_houtei_ans.pdf",
+      "step": "c3jitsu-renritsu",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問2-2 方程式の利用 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r406_hirei.pdf",
+      "step": "c3jitsu-hirei",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問3-1 比例と反比例",
+      "pages": 1,
+      "note": "比例の例を参考に、反比例の表の空欄を求める"
+    },
+    {
+      "file": "c3_jitsu_r406_hirei_ans.pdf",
+      "step": "c3jitsu-hirei",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問3-1 比例と反比例 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r406_ichiji.pdf",
+      "step": "c3jitsu-ichiji",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問3-2 一次関数",
+      "pages": 1,
+      "note": "直線 y＝−x＋4 と ℓ、正方形PQRS。Aの座標・ℓの式・四角形OBRQの面積"
+    },
+    {
+      "file": "c3_jitsu_r406_ichiji_ans.pdf",
+      "step": "c3jitsu-ichiji",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問3-2 一次関数 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r406_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問4 平面図形（合同・面積）",
+      "pages": 1,
+      "note": "AB∥DCの四角形と中点E。角・△AEF≡△DECの証明・周の長さ・面積の比"
+    },
+    {
+      "file": "c3_jitsu_r406_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問4 平面図形（合同・面積） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r406_kuukan.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問5 空間図形",
+      "pages": 1,
+      "note": "直角が集まる三角錐。垂直な辺・体積・展開図の△BCD・高さ"
+    },
+    {
+      "file": "c3_jitsu_r406_kuukan_ans.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r4-3-06",
+      "title": "令和4年度 3年・6月 大問5 空間図形 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r409_d1.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・展開・因数分解・おうぎ形の弧・度数分布表（正しいとは限らないもの）・垂線の作図"
+    },
+    {
+      "file": "c3_jitsu_r409_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r409_kakuritsu.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問2-1 確率",
+      "pages": 1,
+      "note": "さいころの目の数だけ箱Aと箱Bの玉を移す。個数・説明・確率"
+    },
+    {
+      "file": "c3_jitsu_r409_kakuritsu_ans.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問2-1 確率 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r409_renritsu.pdf",
+      "step": "c3jitsu-renritsu",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問2-2 連立方程式の利用",
+      "pages": 1,
+      "note": "家から公園は歩き、公園から駅は走る。道のりと時間の連立方程式"
+    },
+    {
+      "file": "c3_jitsu_r409_renritsu_ans.pdf",
+      "step": "c3jitsu-renritsu",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問2-2 連立方程式の利用 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r409_hirei.pdf",
+      "step": "c3jitsu-hirei",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問3 比例と反比例",
+      "pages": 1,
+      "note": "y＝12/x の特徴（下線部の正誤）・直線ABの傾き・平行四辺形APQBと直線PQ"
+    },
+    {
+      "file": "c3_jitsu_r409_hirei_ans.pdf",
+      "step": "c3jitsu-hirei",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問3 比例と反比例 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r409_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問4 平面図形（合同・長さ）",
+      "pages": 1,
+      "note": "二等辺三角形と角の二等分線・垂線。角・△DBE≡△DBFの証明・面積からDEの長さ"
+    },
+    {
+      "file": "c3_jitsu_r409_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問4 平面図形（合同・長さ） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r409_kuukan.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問5 空間図形",
+      "pages": 1,
+      "note": "直角三角形の三角柱。体積・表面積・四角錐の体積からCP・三角錐の表面積"
+    },
+    {
+      "file": "c3_jitsu_r409_kuukan_ans.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r4-3-09",
+      "title": "令和4年度 3年・9月 大問5 空間図形 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r609_d1.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・方程式・因数分解・連立方程式・さいころの確率・平方根の正誤・面積を2等分する線分の作図"
+    },
+    {
+      "file": "c3_jitsu_r609_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r609_kuukan.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問2 空間図形",
+      "pages": 1,
+      "note": "1辺6cmの立方体。平面と平行な直線・対角線の展開図・三角錐ABCFの体積・表面積の差"
+    },
+    {
+      "file": "c3_jitsu_r609_kuukan_ans.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問2 空間図形 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r609_data.pdf",
+      "step": "c3jitsu-data",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問3 データの活用",
+      "pages": 2,
+      "note": "読書時間の箱ひげ図（範囲・四分位範囲・読み取れること）と、ヒストグラムに合わない箱ひげ図"
+    },
+    {
+      "file": "c3_jitsu_r609_data_ans.pdf",
+      "step": "c3jitsu-data",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問3 データの活用 こたえ",
+      "pages": 2,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r609_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問4 平面図形（合同・角・面積）",
+      "pages": 1,
+      "note": "長方形とAE＝AFの点F。△ABE≡△AGFの証明・角・ECの長さ・△FEGの面積"
+    },
+    {
+      "file": "c3_jitsu_r609_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問4 平面図形（合同・角・面積） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r609_ichiji.pdf",
+      "step": "c3jitsu-ichiji",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問5 一次関数",
+      "pages": 1,
+      "note": "y＝−x＋16 と y＝1/2x＋1。あてはまらない特徴・交点P・ABの長さ・正方形になる点A"
+    },
+    {
+      "file": "c3_jitsu_r609_ichiji_ans.pdf",
+      "step": "c3jitsu-ichiji",
+      "test": "r6-3-09",
+      "title": "令和6年度 3年・9月 大問5 一次関数 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r209_d1.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・平方根・方程式の解・反比例・カードの確率・30°の作図"
+    },
+    {
+      "file": "c3_jitsu_r209_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r209_data.pdf",
+      "step": "c3jitsu-data",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問2-1 データの活用",
+      "pages": 1,
+      "note": "漢字テストの度数（中央値から求める）・正しいものを選ぶ・平均値から2人の得点（過程も書く）"
+    },
+    {
+      "file": "c3_jitsu_r209_data_ans.pdf",
+      "step": "c3jitsu-data",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問2-1 データの活用 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r209_renritsu.pdf",
+      "step": "c3jitsu-renritsu",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問2-2 連立方程式の利用",
+      "pages": 1,
+      "note": "碁石の正方形と正三角形。碁石の数を式で・連立方程式で x、y"
+    },
+    {
+      "file": "c3_jitsu_r209_renritsu_ans.pdf",
+      "step": "c3jitsu-renritsu",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問2-2 連立方程式の利用 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r209_ichiji.pdf",
+      "step": "c3jitsu-ichiji",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問3 一次関数（図形の移動）",
+      "pages": 1,
+      "note": "2つの正方形の図形が長方形を通りすぎるときの重なる面積。比例・式・面積が3/5になるとき"
+    },
+    {
+      "file": "c3_jitsu_r209_ichiji_ans.pdf",
+      "step": "c3jitsu-ichiji",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問3 一次関数（図形の移動） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r209_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問4 平面図形（平行四辺形）",
+      "pages": 1,
+      "note": "平行四辺形の証明（穴うめ）・四角形ABCEの面積・∠ACE"
+    },
+    {
+      "file": "c3_jitsu_r209_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問4 平面図形（平行四辺形） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r209_kuukan.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問5 空間図形",
+      "pages": 1,
+      "note": "立方体の表面積・四角形AJGK・体積の比・切断した立体の体積"
+    },
+    {
+      "file": "c3_jitsu_r209_kuukan_ans.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r2-3-09",
+      "title": "令和2年度 3年・9月 大問5 空間図形 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_teiki_matome2b.pdf",
+      "step": "c3-teiki-matome",
+      "title": "定期テスト対策 学習のまとめ(2) 類題②",
+      "pages": 2,
+      "note": "A3で印刷（2枚）。類題①と同じ並びで数字・図・証明の形を変えたもの。1枚目＝［1］〜［6］、2枚目＝［7］〜［10］"
+    },
+    {
+      "file": "c3_teiki_matome2b_ans.pdf",
+      "step": "c3-teiki-matome",
+      "title": "定期テスト対策 学習のまとめ(2) 類題② こたえ",
+      "pages": 2,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r310_d1.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問1 小問集合",
+      "pages": 1,
+      "note": "計算・平方根・二次方程式・変域・度数分布表（かならずいえること）・接する円の中心の作図"
+    },
+    {
+      "file": "c3_jitsu_r310_d1_ans.pdf",
+      "step": "c3jitsu-d1",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問1 小問集合 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r310_kakuritsu.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問2-1 確率",
+      "pages": 1,
+      "note": "箱A・Bから玉を2個。和が8以上の確率・積が6の倍数になりやすいのはどちらか（理由を説明）"
+    },
+    {
+      "file": "c3_jitsu_r310_kakuritsu_ans.pdf",
+      "step": "c3jitsu-kakuritsu",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問2-1 確率 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r310_renritsu.pdf",
+      "step": "c3jitsu-renritsu",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問2-2 方程式の利用",
+      "pages": 1,
+      "note": "ダンスコンテストの発表の流れ。終わる時刻・交代時間を方程式で（過程も書く）"
+    },
+    {
+      "file": "c3_jitsu_r310_renritsu_ans.pdf",
+      "step": "c3jitsu-renritsu",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問2-2 方程式の利用 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r310_hirei.pdf",
+      "step": "c3jitsu-hirei",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問3-1 比例と反比例",
+      "pages": 1,
+      "note": "反比例 y＝6/x の x と y の関係（積が一定）"
+    },
+    {
+      "file": "c3_jitsu_r310_hirei_ans.pdf",
+      "step": "c3jitsu-hirei",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問3-1 比例と反比例 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r310_ichiji.pdf",
+      "step": "c3jitsu-ichiji",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問3-2 一次関数",
+      "pages": 1,
+      "note": "y＝−x＋3 上の2点A・B。△OABの面積・面積が等しくなる点Pと直線AP"
+    },
+    {
+      "file": "c3_jitsu_r310_ichiji_ans.pdf",
+      "step": "c3jitsu-ichiji",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問3-2 一次関数 こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r310_zukei.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問4 平面図形（合同・面積）",
+      "pages": 1,
+      "note": "角の二等分線と∠ADE＝∠ADC。角・△AED≡△ACDの証明・DEの長さ・面積の比"
+    },
+    {
+      "file": "c3_jitsu_r310_zukei_ans.pdf",
+      "step": "c3jitsu-zukei",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問4 平面図形（合同・面積） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_jitsu_r310_kuukan.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問5 空間図形（正四角錐）",
+      "pages": 1,
+      "note": "高さ3cm・底面積12cm²の正四角錐。ねじれの位置・1辺・体積・表面積"
+    },
+    {
+      "file": "c3_jitsu_r310_kuukan_ans.pdf",
+      "step": "c3jitsu-kuukan",
+      "test": "r3-3-10",
+      "title": "令和3年度 3年・10月 大問5 空間図形（正四角錐） こたえ",
+      "pages": 1,
+      "note": "問題に赤字で答え・途中式を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r8_d1.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問1 計算",
+      "pages": 1,
+      "note": "整数・分数・文字式・単項式の乗除・平方根・式の展開（6問）"
+    },
+    {
+      "file": "c3_shishikan_r8_d1_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問1 計算 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r8_d2.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問2 小問集合",
+      "pages": 2,
+      "note": "2次方程式・式の値・比と割合・四分位範囲・確率・長方形の角・標本調査・素数（8問）"
+    },
+    {
+      "file": "c3_shishikan_r8_d2_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問2 小問集合 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r8_kansu.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問3 関数 y＝ax²",
+      "pages": 1,
+      "note": "放物線と直線。a・△OABの面積・△PAB＝2/3△OABとなる点P・台形を2等分する直線の傾き"
+    },
+    {
+      "file": "c3_shishikan_r8_kansu_ans.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問3 関数 y＝ax² 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r8_en.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問4 円と相似",
+      "pages": 2,
+      "note": "会話文。正三角形・円周角・半径・∠ECB＝90°・△EBC∽△CBHの理由・CEの長さ"
+    },
+    {
+      "file": "c3_shishikan_r8_en_ans.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問4 円と相似 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r8_kuukan.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問5 空間図形",
+      "pages": 1,
+      "note": "1辺4cmの正四角錐。対角線・AQ＋QPが最小となる点Q（OQ：QB）・四角錐Q−ABCDの体積・QR"
+    },
+    {
+      "file": "c3_shishikan_r8_kuukan_ans.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r8",
+      "title": "尚志館 令和8年度 本試験 大問5 空間図形 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r5_d1.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問1 計算",
+      "pages": 1,
+      "note": "整数・分数・文字式・単項式の乗除・平方根・式の展開（6問）"
+    },
+    {
+      "file": "c3_shishikan_r5_d1_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問1 計算 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r5_d2.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問2 小問集合",
+      "pages": 2,
+      "note": "平方根と自然数・式の値・余りの問題・比例式・円周角・平均・四分位数・じゃんけんの確率（8問）"
+    },
+    {
+      "file": "c3_shishikan_r5_d2_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問2 小問集合 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r5_kansu.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問3 関数 y＝ax²",
+      "pages": 1,
+      "note": "放物線上の正六角形。a・点C・面積・面積を3等分する直線の式"
+    },
+    {
+      "file": "c3_shishikan_r5_kansu_ans.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問3 関数 y＝ax² 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r5_en.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問4 円と相似（証明）",
+      "pages": 2,
+      "note": "会話文。垂直2等分線・円周角の定理の逆・△OAQ∽△OQRの証明"
+    },
+    {
+      "file": "c3_shishikan_r5_en_ans.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問4 円と相似（証明） 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r5_kuukan.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問5 空間図形（三角すい）",
+      "pages": 2,
+      "note": "会話文。△BCDの面積・△ABH≡△ACH≡△ADHの説明・BH・AH・体積"
+    },
+    {
+      "file": "c3_shishikan_r5_kuukan_ans.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r5",
+      "title": "尚志館 令和5年度 本試験 大問5 空間図形（三角すい） 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r6_d1.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問1 計算",
+      "pages": 1,
+      "note": "整数・分数・文字式・単項式の乗除・平方根・式の展開（6問）"
+    },
+    {
+      "file": "c3_shishikan_r6_d1_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問1 計算 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r6_d2.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問2 小問集合",
+      "pages": 2,
+      "note": "平方根の大小・標本調査・平均・仕事算・立方体の切断・並び方・円周角・素因数分解（8問）"
+    },
+    {
+      "file": "c3_shishikan_r6_d2_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問2 小問集合 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r6_kansu.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問3 関数 y＝ax²",
+      "pages": 1,
+      "note": "a・変域・△OACと△OABの面積比・AP＋PBが最小となる点P"
+    },
+    {
+      "file": "c3_shishikan_r6_kansu_ans.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問3 関数 y＝ax² 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r6_zukei.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問4 平面図形（垂心）",
+      "pages": 3,
+      "note": "会話文。垂心の説明（円周角の定理の逆）・正方形と合同・IG⊥JFの説明・△IDM≡△EDNの証明"
+    },
+    {
+      "file": "c3_shishikan_r6_zukei_ans.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問4 平面図形（垂心） 解答・解説",
+      "pages": 3,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r6_kuukan.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問5 空間図形",
+      "pages": 1,
+      "note": "直角をもつ三角すいOABC。体積・△ABCの面積・垂線の長さ・切断した立体の体積"
+    },
+    {
+      "file": "c3_shishikan_r6_kuukan_ans.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r6",
+      "title": "尚志館 令和6年度 本試験 大問5 空間図形 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r7_d1.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問1 計算",
+      "pages": 1,
+      "note": "整数・分数・文字式・単項式の乗除・平方根・式の展開（6問）"
+    },
+    {
+      "file": "c3_shishikan_r7_d1_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問1 計算 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r7_d2.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問2 小問集合",
+      "pages": 2,
+      "note": "式の値・連立方程式の解・反比例・さいころの確率・平均値と四分位範囲・円周角・連続する奇数・標本調査（8問）"
+    },
+    {
+      "file": "c3_shishikan_r7_d2_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問2 小問集合 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r7_kansu.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問3 関数（直線と放物線）",
+      "pages": 1,
+      "note": "y＝−√3x と y＝√3/2x²。a・b・△OABの面積・垂線AH・回転体の体積"
+    },
+    {
+      "file": "c3_shishikan_r7_kansu_ans.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問3 関数（直線と放物線） 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r7_zukei.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問4 平面図形（正方形と直角二等辺三角形）",
+      "pages": 2,
+      "note": "会話文。中点連結の定理・△ADC≡△ABGの証明・∠PMQ＝90°の説明"
+    },
+    {
+      "file": "c3_shishikan_r7_zukei_ans.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問4 平面図形（正方形と直角二等辺三角形） 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r7_kuukan.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問5 空間図形（四角すい）",
+      "pages": 1,
+      "note": "四角すいO−ABCD。ねじれの位置・OA・切断した立体の体積・切断面の面積（問題文に高さの条件がなく(2)〜(4)は確認中）"
+    },
+    {
+      "file": "c3_shishikan_r7_kuukan_ans.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r7",
+      "title": "尚志館 令和7年度 本試験 大問5 空間図形（四角すい） 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの（(2)〜(4)は条件を確認中）",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r3_d1.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問1 計算",
+      "pages": 1,
+      "note": "整数・分数と小数・文字式・単項式の乗除・平方根・式の展開（6問）"
+    },
+    {
+      "file": "c3_shishikan_r3_d1_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問1 計算 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r3_d2.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問2 小問集合",
+      "pages": 2,
+      "note": "比例式・おうぎ形・2次方程式の解・割合・カードの確率・中央値と最頻値と平均値・平行線と比（7問）"
+    },
+    {
+      "file": "c3_shishikan_r3_d2_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問2 小問集合 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r3_kansu.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問3 関数 y＝1/2x²",
+      "pages": 1,
+      "note": "点A・B・直線BDの式・傾きの変化・四角形ABCDとCPQDの面積比"
+    },
+    {
+      "file": "c3_shishikan_r3_kansu_ans.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問3 関数 y＝1/2x² 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r3_kuukan.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問4 空間図形（四角すい）",
+      "pages": 1,
+      "note": "会話文。台形BCDEの面積・AC・AN・四角すいA−BCDEの体積"
+    },
+    {
+      "file": "c3_shishikan_r3_kuukan_ans.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問4 空間図形（四角すい） 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r3_zukei.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問5 平面図形（シムソン線）",
+      "pages": 3,
+      "note": "会話文。対頂角・円周角の定理とその逆・円に内接する四角形・∠BPD＝∠CPFの証明"
+    },
+    {
+      "file": "c3_shishikan_r3_zukei_ans.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r3",
+      "title": "尚志館 令和3年度 本試験 大問5 平面図形（シムソン線） 解答・解説",
+      "pages": 3,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r4_d1.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問1 計算",
+      "pages": 1,
+      "note": "整数・分数・文字式・平方根・単項式の乗除・式の展開（6問）"
+    },
+    {
+      "file": "c3_shishikan_r4_d1_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問1 計算 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r4_d2.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問2 小問集合",
+      "pages": 2,
+      "note": "球の体積・硬貨の確率・2次方程式・平方根と自然数・得点・連立方程式・角の二等分線と角・正三角形と三平方（8問）"
+    },
+    {
+      "file": "c3_shishikan_r4_d2_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問2 小問集合 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r4_kansu.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問3 関数 y＝ax²",
+      "pages": 1,
+      "note": "a・変域・変化の割合・直線AB・面積比・x軸のまわりの回転体の体積"
+    },
+    {
+      "file": "c3_shishikan_r4_kansu_ans.pdf",
+      "step": "c3shi-kansu",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問3 関数 y＝ax² 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r4_kuukan.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問4 空間図形（立方体と三角すい）",
+      "pages": 2,
+      "note": "会話文。三角すいG−PCQ。合同な三角形・表面積・面積比・点Cから平面GPQまでの距離"
+    },
+    {
+      "file": "c3_shishikan_r4_kuukan_ans.pdf",
+      "step": "c3shi-kuukan",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問4 空間図形（立方体と三角すい） 解答・解説",
+      "pages": 2,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_r4_zukei.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問5 平面図形（円と相似）",
+      "pages": 1,
+      "note": "トレミーの定理。△BAE∽△CADの穴うめ・線分の比・△ABC∽△AEDの証明・AB×CD＋AD×BC＝AC×BDの証明"
+    },
+    {
+      "file": "c3_shishikan_r4_zukei_ans.pdf",
+      "step": "c3shi-en",
+      "test": "shi-r4",
+      "title": "尚志館 令和4年度 本試験 大問5 平面図形（円と相似） 解答・解説",
+      "pages": 1,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_souji_menseki_A.pdf",
+      "step": "c3-souji-menseki",
+      "title": "相似比と面積比 A",
+      "pages": 4,
+      "note": "その1＝相似比⇔面積比・面積を求める／その2＝図で考える・円と正方形・面積比から長さ／その3＝図形の中の面積比（DE∥BC・ちょうちょ形・中点）／その4＝練習・利用（☆台形）"
+    },
+    {
+      "file": "c3_souji_menseki_A_ans.pdf",
+      "step": "c3-souji-menseki",
+      "title": "相似比と面積比 A こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_en_shuukaku_A.pdf",
+      "step": "c3-en-shuukaku",
+      "title": "円周角の定理（角度を求める） A",
+      "pages": 4,
+      "note": "その1＝中心角と円周角・同じ弧／その2＝直径・三角形と組み合わせる／その3＝弧と円周角（等しい弧・比例・等分）／その4＝練習（☆あり）"
+    },
+    {
+      "file": "c3_en_shuukaku_A_ans.pdf",
+      "step": "c3-en-shuukaku",
+      "title": "円周角の定理（角度を求める） A こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_nyushi_shou1.pdf",
+      "step": "c3-nyushi-shou",
+      "title": "入試対策 小問集合①（＋円周角の定理 練習）",
+      "pages": 4,
+      "note": "その1＝計算12問／その2＝方程式・関数・確率・データ10問／その3＝図形の小問8問／その4＝円周角の定理 練習6問"
+    },
+    {
+      "file": "c3_nyushi_shou1_ans.pdf",
+      "step": "c3-nyushi-shou",
+      "title": "入試対策 小問集合① こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_nyushi_shou2.pdf",
+      "step": "c3-nyushi-shou",
+      "title": "入試対策 小問集合②（＋円周角の定理 練習）",
+      "pages": 4,
+      "note": "①と同じ形で問題を変えたもの。その1＝計算12問／その2＝方程式・関数・確率・図形10問／その3・その4＝円周角の定理 練習 各6問"
+    },
+    {
+      "file": "c3_nyushi_shou2_ans.pdf",
+      "step": "c3-nyushi-shou",
+      "title": "入試対策 小問集合② こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_en_shuukaku_B.pdf",
+      "step": "c3-en-shuukaku",
+      "title": "円周角の定理（角度を求める） B",
+      "pages": 4,
+      "note": "A と同じ形で数と図を変えたもの。その1＝中心角と円周角・同じ弧／その2＝直径・三角形と組み合わせる／その3＝弧と円周角／その4＝練習（☆あり）"
+    },
+    {
+      "file": "c3_en_shuukaku_B_ans.pdf",
+      "step": "c3-en-shuukaku",
+      "title": "円周角の定理（角度を求める） B こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_en_shuukaku_C.pdf",
+      "step": "c3-en-shuukaku",
+      "title": "円周角の定理（角度を求める）C",
+      "pages": 4,
+      "note": "A・B と同じ形で数と図を変えたもの。その1 中心角と円周角・同じ弧／その2 直径・三角形と組み合わせる／その3 弧と円周角／その4 練習（☆あり）"
+    },
+    {
+      "file": "c3_en_shuukaku_C_ans.pdf",
+      "step": "c3-en-shuukaku",
+      "title": "円周角の定理（角度を求める）C こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_yosou1.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-yosou1",
+      "title": "尚志館 令和9年度 予想問題① 大問1・大問2（別バージョン）",
+      "pages": 4,
+      "note": "過去問（令和3〜8年度）の大問1・2の型で数値・場面を変えた類題。1p 計算6問／2〜4p 小問集合12問（2次方程式・式の値・平方根・整数・連立方程式・割合・確率・四分位・標本調査・円周角・三平方）"
+    },
+    {
+      "file": "c3_shishikan_yosou1_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-yosou1",
+      "title": "尚志館 令和9年度 予想問題① 大問1・大問2（別バージョン） 解答・解説",
+      "pages": 4,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_yosou2.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-yosou2",
+      "title": "尚志館 令和9年度 予想問題② 大問1・大問2（別バージョン）",
+      "pages": 5,
+      "note": "1〜2p＝予想問題①でできなかった問題の類題（√an が整数になる n・標本調査・正三角形と三平方の定理 各3問・ポイントつき）／3p 計算6問／4〜5p 小問集合10問"
+    },
+    {
+      "file": "c3_shishikan_yosou2_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-yosou2",
+      "title": "尚志館 令和9年度 予想問題② 大問1・大問2（別バージョン） 解答・解説",
+      "pages": 5,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    },
+    {
+      "file": "c3_nyushi_shou3.pdf",
+      "step": "c3-nyushi-shou",
+      "title": "入試対策 小問集合③（＋円周角の定理 練習）",
+      "pages": 4,
+      "note": "②と同じ形で問題を変えたもの。その1＝計算12問／その2＝方程式・関数・確率・図形10問／その3・その4＝円周角の定理 練習 各6問（その4の後半は円周角の定理の逆・弧の長さ）"
+    },
+    {
+      "file": "c3_nyushi_shou3_ans.pdf",
+      "step": "c3-nyushi-shou",
+      "title": "入試対策 小問集合③ こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_r_tenkai3.pdf",
+      "step": "c3-tahan-riyou",
+      "title": "展開・因数分解の練習③（ポイント・例・書きこみ欄つき）",
+      "pages": 4,
+      "note": "展開・因数分解の練習と計算（c3_r_tenkai2）の続き。数を変えた定着用。その1 展開の練習（①〜④の形を見分ける）／その2 因数分解の練習（共通因数・①〜④）／その3 展開と因数分解のまぜ（かっこがある→展開、ない→因数分解）／その4 くふうして計算（103²・52×48・64²−36² など）。各8問"
+    },
+    {
+      "file": "c3_r_tenkai3_ans.pdf",
+      "step": "c3-tahan-riyou",
+      "title": "展開・因数分解の練習③ こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_shishikan_yosou3.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-yosou3",
+      "title": "尚志館 令和9年度 予想問題③ 大問1・大問2（別バージョン）",
+      "pages": 4,
+      "note": "予想問題②の3〜5pと同じ型で数・場面を変えた問題。1p 計算6問／2〜4p 小問集合12問（解の公式・式の値・√an が整数になる n・小数部分・連立方程式・速さ・確率・標本調査・度数分布・変化の割合・円周角・正三角形と三平方）"
+    },
+    {
+      "file": "c3_shishikan_yosou3_ans.pdf",
+      "step": "c3shi-shou",
+      "test": "shi-yosou3",
+      "title": "尚志館 令和9年度 予想問題③ 大問1・大問2（別バージョン） 解答・解説",
+      "pages": 4,
+      "note": "問題に赤字で答え・解説（途中式・考え方）を書き込んだもの",
+      "ans": true
+    }
+  ]
 }
