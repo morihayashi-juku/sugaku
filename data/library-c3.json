@@ -2370,6 +2370,21 @@
       "ans": true
     },
     {
+      "file": "c3_r_tenkai4.pdf",
+      "step": "c3-tahan-riyou",
+      "title": "展開・因数分解の練習と計算④（ポイント・例・書きこみ欄つき）",
+      "pages": 4,
+      "note": "12/14 先生の希望「展開公式1ページ・因数分解1ページ・展開公式を使った計算（ルートあり）2ページ」。その1 展開の練習（①〜④の形を見分ける）／その2 因数分解の練習（①〜④）／その3 √ の入った (a+b)²／その4 √ の入った和と差の積・(x+a)(x+b)。①〜③と同じ式はなし。各8問"
+    },
+    {
+      "file": "c3_r_tenkai4_ans.pdf",
+      "step": "c3-tahan-riyou",
+      "title": "展開・因数分解の練習と計算④ こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
       "file": "c3_shishikan_yosou3.pdf",
       "step": "c3shi-shou",
       "test": "shi-yosou3",
