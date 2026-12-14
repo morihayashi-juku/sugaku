@@ -2355,6 +2355,21 @@
       "ans": true
     },
     {
+      "file": "c3_nyushi_kansu1.pdf",
+      "step": "c3-nyushi-kansu",
+      "title": "入試対策 関数①（宮崎県 一般入試の関数の大問型）",
+      "pages": 4,
+      "note": "宮崎県の入試の関数の大問（写真）と同じ形で数を変えた類題。その1 y=ax² と直線・長方形が正方形になるとき（t を使う）／その2 2つの放物線・グラフの特徴（○か直す）・面積の比から a／その3 反比例・線分上の格子点・面積を2等分する直線／その4 y=−½x²・変域・四角形の面積・原点を通り2等分する直線"
+    },
+    {
+      "file": "c3_nyushi_kansu1_ans.pdf",
+      "step": "c3-nyushi-kansu",
+      "title": "入試対策 関数① こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
       "file": "c3_r_tenkai3.pdf",
       "step": "c3-tahan-riyou",
       "title": "展開・因数分解の練習③（ポイント・例・書きこみ欄つき）",
