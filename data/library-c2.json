@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（中2）：中2のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c2_ から始める。このファイルは中2の作成チャットだけが書く。",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
   {
    "file": "c2_goudou_shoumei_L1_A.pdf",
@@ -999,6 +999,21 @@
    "title": "実力テスト対策 大問1 予想問題①〜④ こたえ",
    "pages": 4,
    "note": "問題に赤で途中式・答え・作図の線を書きこんだ形",
+   "ans": true
+  },
+  {
+   "file": "c2_jitsu_goudou1.pdf",
+   "step": "c2teiki-jitsu",
+   "title": "実力テスト対策④ 合同の証明（4ページ）",
+   "pages": 4,
+   "note": "①中点・対頂角・平行線（穴うめ2問）②正方形と合同（穴うめ＋角度）③正三角形2つ（証明を書く＋角度・☆∠APB）④直角二等辺三角形と垂線（証明を書く・斜辺と1つの鋭角＋長さ・☆台形の面積）"
+  },
+  {
+   "file": "c2_jitsu_goudou1_ans.pdf",
+   "step": "c2teiki-jitsu",
+   "title": "実力テスト対策④ 合同の証明 こたえ",
+   "pages": 4,
+   "note": "問題に赤で証明・途中式・答えを書きこんだ形",
    "ans": true
   }
  ]
