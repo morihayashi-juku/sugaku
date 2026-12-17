@@ -1,6 +1,6 @@
 {
   "_memo": "教材ライブラリ（中3）：中3のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は c3_ から始める。このファイルは中3の作成チャットだけが書く。",
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "items": [
     {
       "file": "c3_teiki_niji_ax2.pdf",
@@ -2365,6 +2365,21 @@
       "file": "c3_nyushi_kansu1_ans.pdf",
       "step": "c3-nyushi-kansu",
       "title": "入試対策 関数① こたえ",
+      "pages": 4,
+      "note": "問題に赤で書き込んだ形",
+      "ans": true
+    },
+    {
+      "file": "c3_nyushi_mix1.pdf",
+      "step": "c3-nyushi-shou",
+      "title": "入試対策 大問1＋関数（大問1 2ページ・関数 2ページ）",
+      "pages": 4,
+      "note": "その1 大問1 計算8問／その2 大問1 小問8問（方程式・連立・二次方程式・反比例・変化の割合・確率・√28n・標本調査）／その3 関数 y=ax²（a・変域・直線・△OAB・面積が等しい点）／その4 関数 y=⅓x²（直線・格子点・△ABC・2等分する直線）"
+    },
+    {
+      "file": "c3_nyushi_mix1_ans.pdf",
+      "step": "c3-nyushi-shou",
+      "title": "入試対策 大問1＋関数 こたえ",
       "pages": 4,
       "note": "問題に赤で書き込んだ形",
       "ans": true
