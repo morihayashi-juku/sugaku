@@ -445,13 +445,12 @@
   {
    "id": "11",
    "label": "⑪",
-   "title": "図形の性質 ここまでの復習",
+   "title": "ここまでの復習（1学期＋2学期）",
    "steps": [
-    "k1-zukei-sankaku",
-    "k1-zukei-en"
+    "k1-fukushuu-review"
    ],
    "cur": true,
-   "note": "A4 4ページ・各ページにポイントつき（三角形と比・外心内心重心・チェバ／メネラウス・円）",
+   "note": "A4 4ページ・各ページにポイントつき（数と式・2次関数・図形と計量・図形の性質）。図形の性質だけの復習 k1_fukushuu_zukei_1 は予備",
    "groups": [
     {
      "kind": "lesson",
@@ -459,7 +458,12 @@
      "label": "金曜 12/18（授業）",
      "items": [
       {
-       "file": "k1_fukushuu_zukei_1.pdf"
+       "file": "k1_fukushuu_matome_1.pdf"
+      },
+      {
+       "file": "k1_fukushuu_zukei_1.pdf",
+       "copies": 0,
+       "note": "予備（図形の性質だけの復習）"
       }
      ]
     },
@@ -469,7 +473,12 @@
      "label": "金曜 12/18 のこたえ（先生用）",
      "items": [
       {
-       "file": "k1_fukushuu_zukei_1_ans.pdf"
+       "file": "k1_fukushuu_matome_1_ans.pdf"
+      },
+      {
+       "file": "k1_fukushuu_zukei_1_ans.pdf",
+       "copies": 0,
+       "note": "予備（図形の性質だけの復習）"
       }
      ]
     }
@@ -477,7 +486,7 @@
   }
  ],
  "now": {
-  "step": "k1-zukei-en",
-  "text": "図形の性質：ここまでの復習（三角形と比〜円）"
+  "step": "k1-fukushuu-review",
+  "text": "ここまでの復習（1学期＋2学期）"
  }
 }
