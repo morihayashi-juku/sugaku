@@ -1,6 +1,6 @@
 {
   "_memo": "中3前半組の教材と記録。sets の最後に足し、前の cur を消して新しいほうに \"cur\": true。月曜も木曜も授業（自習はない）なので、groups は曜日ごとに作り、グループに \"day\": \"mon\" または \"day\": \"thu\" を書く（書かないと、lesson・hw・teacher は木曜に出て、月曜には出ない）。kind は lesson（授業）／hw（宿題）／teacher（こたえ・先生用）。items は library-c3.json の file 名（copies・note は上書きできる）。log は新しいものを上に。now（今どこのステップか）は最初の教材を足すときに {step, text} で書く。",
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "name": "中3前半",
   "badge": "中3前",
   "longName": "中3 前半組（月・木）",
@@ -27,6 +27,12 @@
     ]
   ],
   "log": [
+    {
+      "date": "2026-12-21",
+      "text": "月曜：入試対策 確率・データ・文章題①（さいころ・玉とカード・箱ひげ図・方程式の文章題）。",
+      "set": "c3a13",
+      "step": "c3-nyushi-sonota"
+    },
     {
       "date": "2026-12-17",
       "text": "木曜：入試対策 大問1（計算・小問 2ページ）＋関数（2ページ）。円と相似は予備に（A さんは円と相似）。",
@@ -499,12 +505,43 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": "c3a13",
+      "label": "⑬",
+      "title": "入試対策 確率・データ・文章題①",
+      "steps": [
+        "c3-nyushi-sonota"
       ],
-      "cur": true
+      "cur": true,
+      "note": "月12/21＋その週の木曜。",
+      "groups": [
+        {
+          "kind": "lesson",
+          "label": "月曜（授業）",
+          "day": "mon",
+          "items": [
+            {
+              "file": "c3_nyushi_sonota1.pdf"
+            }
+          ]
+        },
+        {
+          "kind": "teacher",
+          "label": "月曜 こたえ（先生用）",
+          "day": "mon",
+          "items": [
+            {
+              "file": "c3_nyushi_sonota1_ans.pdf"
+            }
+          ]
+        }
+      ]
     }
   ],
   "now": {
-    "step": "c3-nyushi-kansu",
-    "text": "月曜＝入試対策（今は関数の大問型）、木曜＝学校の進度の単元（円周角の定理）。"
+    "step": "c3-nyushi-sonota",
+    "text": "月曜＝入試対策（今は確率・データ・文章題＝大問2の型）、木曜＝学校の進度の単元。"
   }
 }
