@@ -330,16 +330,19 @@ def grid(items):
     return f'<div class="grid2">{"".join(items)}</div>'
 
 
+TAG = ""  # 練習2 などのとき "練習2 "
+
+
 def header(no, title):
-    return f"""<div class="hd"><div class="ht"><span class="tag">数学Ⅱ 不等式の表す領域 その{no}</span>{title}<span class="key">解答</span></div>
+    return f"""<div class="hd"><div class="ht"><span class="tag">数学Ⅱ 不等式の表す領域 {TAG}その{no}</span>{title}<span class="key">解答</span></div>
 <div class="nm">名前（　　　　　　　　）</div></div>"""
 
 
 GUIDE = '<div class="guide">図の中に、境界線をかいて、領域を斜線でぬろう。境界線を含むときは<b>実線</b>、含まないときは<b>点線</b>。</div>'
 
 
-def page1():
-    items = [line_item(1, 1, ">"), line_item(2, -3, "<"), line_item(-1, 2, ">="),
+def page1(items=None):
+    items = items or [line_item(1, 1, ">"), line_item(2, -3, "<"), line_item(-1, 2, ">="),
              line_item(3, 0, "<="), line_item(-2, 4, ">"), line_item(R(1, 2), -1, "<=")]
     ex1 = line_item(1, 2, ">")
     ex2 = line_item(1, 2, "<=")
@@ -360,8 +363,8 @@ def page1():
 </section>"""
 
 
-def page2():
-    items = [general_item(1, 1, -3, "<"), general_item(2, -1, 4, ">"), general_item(1, 2, -4, ">="),
+def page2(items=None):
+    items = items or [general_item(1, 1, -3, "<"), general_item(2, -1, 4, ">"), general_item(1, 2, -4, ">="),
              general_item(3, -1, -3, "<="), general_item(2, 3, 6, "<"), general_item(1, -2, 2, ">")]
     cells = [cell(i + 1, it, "general") for i, it in enumerate(items)]
     return f"""<section class="page">
@@ -376,8 +379,8 @@ def page2():
 </section>"""
 
 
-def page3():
-    items = [simple_axis("x", ">", 2), simple_axis("x", "<=", -1), simple_axis("y", "<", 2),
+def page3(items=None):
+    items = items or [simple_axis("x", ">", 2), simple_axis("x", "<=", -1), simple_axis("y", "<", 2),
              axis_item(0, 2, 6, ">="), axis_item(1, 0, -4, ">="), axis_item(3, 0, 6, "<")]
     ex1 = simple_axis("x", ">", 1)
     ex2 = simple_axis("y", "<=", -1)
@@ -397,8 +400,8 @@ def page3():
 </section>"""
 
 
-def page4():
-    items = [circle_item(0, 0, 4, "<"), circle_item(0, 0, 9, ">="), circle_item(0, 0, 16, "<="),
+def page4(items=None):
+    items = items or [circle_item(0, 0, 4, "<"), circle_item(0, 0, 9, ">="), circle_item(0, 0, 16, "<="),
              circle_item(0, 0, 1, ">"), circle_item(1, 2, 4, "<"), circle_item(-2, 0, 9, ">=")]
     ex1 = circle_item(0, 0, 9, "<")
     ex2 = circle_item(0, 0, 9, ">=")
