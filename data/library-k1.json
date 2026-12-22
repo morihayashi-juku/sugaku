@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ（高1）：高1のプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。組の JSON からは file 名で呼ぶ。ファイル名は k1_ から始める。このファイルは高1の作成チャットだけが書く。",
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "items": [
   {
    "file": "k1_niji_matome_kiso.pdf",
@@ -751,6 +751,21 @@
    "file": "k1_fukushuu_matome_1_ans.pdf",
    "step": "k1-fukushuu-review",
    "title": "ここまでの復習（1学期＋2学期） こたえ",
+   "pages": 4,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
+  },
+  {
+   "file": "k1_keiryou_zukei_1.pdf",
+   "step": "k1-fukushuu-review",
+   "title": "図形と計量・図形の性質の練習",
+   "pages": 4,
+   "note": "A4 4ページ（その1 三角比 8問／その2 正弦定理・余弦定理・面積 8問／その3 図形の性質 三角形 図つき4問／その4 図形の性質 円 図つき4問）。各ページにポイントつき"
+  },
+  {
+   "file": "k1_keiryou_zukei_1_ans.pdf",
+   "step": "k1-fukushuu-review",
+   "title": "図形と計量・図形の性質の練習 こたえ",
    "pages": 4,
    "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
    "ans": true
