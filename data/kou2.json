@@ -1,6 +1,6 @@
 {
  "_memo": "高2の教材と記録。sets の最後に足し、前の cur を消して新しいほうに \"cur\": true。火曜も金曜も授業（自習はない）なので、groups は曜日ごとに作り、グループに \"day\": \"tue\" または \"day\": \"fri\" を書く（書かないと、lesson・hw・teacher は金曜に出て、火曜には出ない）。kind は lesson（授業）／hw（宿題）／teacher（こたえ・先生用）。items は library-k2.json の file 名（copies・note は上書きできる）。log は新しいものを上に。now（今どこのステップか）は最初の教材を足すときに {step, text} で書く。",
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "name": "高2",
  "badge": "高2",
  "longName": "高2（火・金）",
@@ -26,6 +26,11 @@
   ]
  ],
  "log": [
+  {
+   "date": "2026-12-22",
+   "text": "不等式の表す領域 練習2（12/18 と同じ形で数を変えた・A4 2ページ）を作成。今日（火12/22）の授業用に回③へ入れた",
+   "set": "k2-3"
+  },
   {
    "date": "2026-12-18",
    "text": "学校は「軌跡と領域」の不等式の表す領域（直線・x＝a・y＝b・円）を学習中。演習プリント k2_ryouiki_1（A4 4ページ）を作成し、今日（金12/18）の授業用に回③へ入れた",
@@ -190,6 +195,26 @@
      "items": [
       {
        "file": "k2_ryouiki_1_ans.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "lesson",
+     "label": "火曜（授業）12/22 練習2",
+     "day": "tue",
+     "items": [
+      {
+       "file": "k2_ryouiki_2.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "teacher",
+     "label": "火曜のこたえ（12/22 練習2）",
+     "day": "tue",
+     "items": [
+      {
+       "file": "k2_ryouiki_2_ans.pdf"
       }
      ]
     }
