@@ -368,6 +368,43 @@ def ans_pages(groups):
     return out
 
 
+# ================= 表紙（12/24 先生の希望） =================
+CVCSS = """<style>
+.cvp { display:flex; flex-direction:column; }
+.cv-top { text-align:center; border:2px solid #222; border-radius:4px; padding:5mm 4mm 4mm; margin:2mm 0 5mm; }
+.cv-top .cg { font-size:12pt; letter-spacing:0.1em; }
+.cv-top .ct { font-size:30pt; font-weight:700; letter-spacing:0.25em; margin:1.5mm 0 1mm; }
+.cv-top .cs { font-size:12pt; }
+.cv-name { font-size:13pt; margin:0 0 5mm auto; width:110mm; border-bottom:1.2px solid #222; padding:0 0 1mm 2mm; }
+.cv-how { border:1.2px solid #333; border-radius:3px; padding:2.5mm 4mm; font-size:10.5pt; line-height:1.75; margin-bottom:4mm; }
+.cv-how .cb { font-weight:700; }
+.cv-rng { font-size:9.5pt; line-height:1.6; background:#f1f1f1; padding:1.5mm 3mm; margin-bottom:4mm; }
+table.cv-tb { width:100%; border-collapse:collapse; font-size:10.5pt; }
+table.cv-tb th, table.cv-tb td { border:1px solid #333; padding:0 2mm; height:11.5mm; text-align:center; }
+table.cv-tb th { background:#e8e8e8; height:8mm; font-size:10pt; }
+table.cv-tb td.cl { text-align:left; font-size:9.5pt; }
+.cv-ft { margin-top:auto; text-align:center; font-size:11pt; padding-top:3mm; }
+</style>"""
+
+
+def cover(sub, rng="", naiyou=None):
+    naiyou = naiyou or THEME
+    rows = "".join(f'<tr><td>{d}日目</td><td>　月　　日</td><td class="cl">{naiyou[d]}</td><td>　　／{len(REC[d])}</td><td></td><td></td></tr>'
+                   for d in range(1, 11))
+    rng = f'<div class="cv-rng">{rng}</div>' if rng else ""
+    return f"""<section class="page cvp">{CVCSS}
+<div class="cv-top"><div class="cg">中学2年　数学</div><div class="ct">冬休みの宿題</div><div class="cs">{sub}</div></div>
+<div class="cv-name">名前</div>
+<div class="cv-how"><span class="cb">やり方</span><br>
+① 1日1ページ。<span class="cb">プリントに直接</span>、途中の式も書いてとく。<br>
+② 終わったら、うしろ（12〜15ページ）の<span class="cb">解答・解説</span>で自分で丸つけをする。<br>
+③ まちがえた問題は、解説を読んで<span class="cb">もう一度とき直す</span>。<br>
+④ 下の表に、やった日・点数を書いて、丸つけ・直しが終わったら ○ をつける。</div>
+{rng}<table class="cv-tb"><tr><th style="width:15mm">日</th><th style="width:24mm">やった日</th><th>内容</th><th style="width:20mm">点数</th><th style="width:15mm">丸つけ</th><th style="width:15mm">直し</th></tr>{rows}</table>
+<div class="cv-ft">冬休みあけに、この宿題を持ってこよう。1月の実力テストでがんばろう！</div>
+</section>"""
+
+
 DAYS = [d1, d2, d3, d4, d5, d6, d7, d8, d9, d10]
 GROUPS = [[1, 2, 3], [4, 5, 6], [7, 8], [9, 10]]
 
@@ -388,9 +425,12 @@ def main():
     from c3_jitsu_test import OUT
     prob = problems()
     kai = ans_pages(GROUPS)
+    cv = cover("実力テストの範囲ぜんぶの練習　10日分",
+               "1日1ページ：上の(1)〜(4)は大問1（計算・小問）の練習、下は1日1テーマ"
+               "（連立方程式・データの活用・合同の証明・空間図形・一次関数）。")
     with sync_playwright() as pw:
         br = pw.chromium.launch()
-        for name, body in (("c2_fuyu_hw", prob + kai), ("c2_fuyu_hw_ans", kai)):
+        for name, body in (("c2_fuyu_hw", cv + prob + kai), ("c2_fuyu_hw_ans", kai)):
             hp = pathlib.Path(f"/tmp/{name}.html")
             hp.write_text(build(body, "mondai"), encoding="utf-8")
             pg = br.new_page(viewport={"width": 794, "height": 1123})
