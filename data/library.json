@@ -1,6 +1,6 @@
 {
  "_memo": "教材ライブラリ：作ったプリントはすべてここに1回だけ書く。step は data/common.json のステップ id。こたえは ans: true。生徒の JSON からは file 名で呼ぶ。",
- "updated": "2026-12-14",
+ "updated": "2026-12-24",
  "items": [
   {
    "file": "seifu_shisoku_A.pdf",
@@ -1161,6 +1161,22 @@
    "title": "図形の用語・記号を覚える（3回目）B＋加減と乗除の計算（K）（こたえ）",
    "pages": 4,
    "note": "問題に赤で答えを書きこんだ形",
+   "ans": true
+  },
+  {
+   "file": "c1_fukushuu_1.pdf",
+   "step": "c1mix-fukushuu",
+   "title": "中1の復習（やさしめ）",
+   "pages": 4,
+   "note": "A4 4ページ・各8問。その1 基本の計算（計算の順序・分数のたし算とひき算）／その2 正負の数／その3 文字の計算と方程式／その4 比例と反比例",
+   "ans": false
+  },
+  {
+   "file": "c1_fukushuu_1_ans.pdf",
+   "step": "c1mix-fukushuu",
+   "title": "中1の復習（やさしめ）（こたえ）",
+   "pages": 4,
+   "note": "A4 4ページ・各8問。その1 基本の計算（計算の順序・分数のたし算とひき算）／その2 正負の数／その3 文字の計算と方程式／その4 比例と反比例",
    "ans": true
   }
  ]
