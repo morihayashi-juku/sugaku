@@ -371,38 +371,50 @@ def ans_pages(groups):
 # ================= 表紙（12/24 先生の希望） =================
 CVCSS = """<style>
 .cvp { display:flex; flex-direction:column; }
-.cv-top { text-align:center; border:2px solid #222; border-radius:4px; padding:5mm 4mm 4mm; margin:2mm 0 5mm; }
-.cv-top .cg { font-size:12pt; letter-spacing:0.1em; }
-.cv-top .ct { font-size:30pt; font-weight:700; letter-spacing:0.25em; margin:1.5mm 0 1mm; }
-.cv-top .cs { font-size:12pt; }
-.cv-name { font-size:13pt; margin:0 0 5mm auto; width:110mm; border-bottom:1.2px solid #222; padding:0 0 1mm 2mm; }
-.cv-how { border:1.2px solid #333; border-radius:3px; padding:2.5mm 4mm; font-size:10.5pt; line-height:1.75; margin-bottom:4mm; }
+.cv-top { text-align:center; border:2.5px solid #222; border-radius:5px; padding:14mm 6mm 12mm; margin:14mm 0 16mm; }
+.cv-top .cg { font-size:15pt; letter-spacing:0.12em; }
+.cv-top .ct { font-size:42pt; font-weight:700; letter-spacing:0.3em; margin:4mm 0 3mm; }
+.cv-top .cs { font-size:14pt; }
+.cv-name { font-size:16pt; margin:0 0 16mm auto; width:125mm; border-bottom:1.5px solid #222; padding:0 0 2mm 2mm; }
+.cv-how { border:1.4px solid #333; border-radius:4px; padding:5mm 6mm; font-size:12.5pt; line-height:2; margin-bottom:7mm; }
 .cv-how .cb { font-weight:700; }
-.cv-rng { font-size:9.5pt; line-height:1.6; background:#f1f1f1; padding:1.5mm 3mm; margin-bottom:4mm; }
-table.cv-tb { width:100%; border-collapse:collapse; font-size:10.5pt; }
-table.cv-tb th, table.cv-tb td { border:1px solid #333; padding:0 2mm; height:11.5mm; text-align:center; }
-table.cv-tb th { background:#e8e8e8; height:8mm; font-size:10pt; }
-table.cv-tb td.cl { text-align:left; font-size:9.5pt; }
-.cv-ft { margin-top:auto; text-align:center; font-size:11pt; padding-top:3mm; }
+.cv-how .ch { font-size:13.5pt; }
+.cv-rng { font-size:11pt; line-height:1.8; background:#f1f1f1; padding:3mm 5mm; }
+.cv-ft { margin-top:auto; text-align:center; font-size:13pt; padding:4mm 0 6mm; }
+.ck-ttl { font-size:18pt; font-weight:700; text-align:center; letter-spacing:0.15em; margin:4mm 0 2mm; }
+.ck-sub { font-size:10.5pt; text-align:center; margin-bottom:5mm; }
+table.cv-tb { width:100%; border-collapse:collapse; font-size:11.5pt; }
+table.cv-tb th, table.cv-tb td { border:1.1px solid #333; padding:0 2mm; height:21mm; text-align:center; }
+table.cv-tb th { background:#e8e8e8; height:10mm; font-size:11pt; }
+table.cv-tb td.cl { text-align:left; font-size:10.5pt; }
+.ck-ft { margin-top:auto; font-size:10.5pt; line-height:1.7; border-top:1px dashed #888; padding-top:2mm; }
 </style>"""
 
 
 def cover(sub, rng="", naiyou=None):
+    """表紙（1ページ）とチェック表（1ページ）。A3 に2ページずつ両面で刷るので別のページにした（12/24 先生の希望）。"""
     naiyou = naiyou or THEME
     rows = "".join(f'<tr><td>{d}日目</td><td>　月　　日</td><td class="cl">{naiyou[d]}</td><td>　　／{len(REC[d])}</td><td></td><td></td></tr>'
                    for d in range(1, 11))
     rng = f'<div class="cv-rng">{rng}</div>' if rng else ""
-    return f"""<section class="page cvp">{CVCSS}
+    hyoushi = f"""<section class="page cvp">{CVCSS}
 <div class="cv-top"><div class="cg">中学2年　数学</div><div class="ct">冬休みの宿題</div><div class="cs">{sub}</div></div>
 <div class="cv-name">名前</div>
-<div class="cv-how"><span class="cb">やり方</span><br>
+<div class="cv-how"><span class="cb ch">やり方</span><br>
 ① 1日1ページ。<span class="cb">プリントに直接</span>、途中の式も書いてとく。<br>
-② 終わったら、うしろ（12〜15ページ）の<span class="cb">解答・解説</span>で自分で丸つけをする。<br>
+② 終わったら、うしろ（13〜16ページ）の<span class="cb">解答・解説</span>で自分で丸つけをする。<br>
 ③ まちがえた問題は、解説を読んで<span class="cb">もう一度とき直す</span>。<br>
-④ 下の表に、やった日・点数を書いて、丸つけ・直しが終わったら ○ をつける。</div>
-{rng}<table class="cv-tb"><tr><th style="width:15mm">日</th><th style="width:24mm">やった日</th><th>内容</th><th style="width:20mm">点数</th><th style="width:15mm">丸つけ</th><th style="width:15mm">直し</th></tr>{rows}</table>
+④ 次のページの<span class="cb">チェック表</span>に、やった日・点数を書き、丸つけ・直しが終わったら ○ をつける。</div>
+{rng}
 <div class="cv-ft">冬休みあけに、この宿題を持ってこよう。1月の実力テストでがんばろう！</div>
 </section>"""
+    check = f"""<section class="page cvp">
+<div class="ck-ttl">チェック表</div>
+<div class="ck-sub">1日やったら書きこもう。丸つけ・直しが終わったら ○ をつける。</div>
+<table class="cv-tb"><tr><th style="width:16mm">日</th><th style="width:26mm">やった日</th><th>内容</th><th style="width:22mm">点数</th><th style="width:17mm">丸つけ</th><th style="width:17mm">直し</th></tr>{rows}</table>
+<div class="ck-ft">まちがえが多かった日は、冬休みのうちにもう一度とき直してみよう。</div>
+</section>"""
+    return hyoushi + check
 
 
 DAYS = [d1, d2, d3, d4, d5, d6, d7, d8, d9, d10]

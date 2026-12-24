@@ -259,7 +259,7 @@ def main():
     cv = H.cover("実力テスト 大問1（計算・小問集合）の練習　10日分",
                  "1日1ページ8問：(1)(2) 数の計算　(3)(4) 文字式の計算　(5) 方程式・連立方程式　"
                  "(6) 素因数分解・式の値・比例と反比例など　(7) おうぎ形　(8) 平行線と角・多角形の角",
-                 {d: "計算・方程式・おうぎ形・" + ("多角形の角" if d % 2 == 0 and d != 10 else "平行線と角") for d in range(1, 11)})
+                 {d: "大問1　(8) は" + ("多角形の角" if d % 2 == 0 and d != 10 else "平行線と角") for d in range(1, 11)})
     with sync_playwright() as pw:
         br = pw.chromium.launch()
         for name, body in (("c2_fuyu_hw_d1", cv + prob + kai), ("c2_fuyu_hw_d1_ans", kai)):
