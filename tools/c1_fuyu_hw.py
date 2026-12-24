@@ -6,7 +6,7 @@
 1日のページ：左＝①② 四則（整数・小数）③④ 分数、右＝⑤⑥ 正負の数 ⑦⑧ 文字式。
 1〜3日目＝やさしい、4〜7日目＝ふつう、8〜10日目＝少しむずかしい。
 答えはすべて sympy で確かめる（途中も割りきれる・答えは約分ずみ）。
-出力：pdf/c1_fuyu_hw.pdf（11p）・pdf/c1_fuyu_hw_ans.pdf
+出力：pdf/c1_fuyu_hw.pdf（16p＝表紙・記録・10日分・解答と途中式4ページ。A3 に2ページずつ両面で4枚）・pdf/c1_fuyu_hw_ans.pdf（解答の4ページだけ）
 """
 import random
 from decimal import Decimal
@@ -311,6 +311,7 @@ EXTRA = """
 .cv-tbl th { background: #eee; border: .8pt solid #555; padding: 1.5mm; font-size: 10pt; }
 .cv-tbl td { border: .8pt solid #555; height: 10.5mm; text-align: center; }
 .cv-tbl td.l { text-align: left; padding-left: 3mm; font-size: 9.5pt; }
+.rec td { height: 15mm; font-size: 12pt; }
 .cv-foot { margin-top: auto; text-align: center; font-size: 11pt; color: #444; }
 /* こたえ */
 .at { width: 100%; border-collapse: collapse; margin-top: 4mm; font-size: 12pt; }
@@ -324,18 +325,28 @@ LAB = ["四則", "四則", "分数", "分数", "正負", "正負", "文字式", 
 
 
 def cover(days):
-    rows = "".join(f"<tr><td>{i + 1}日目</td><td>月　　日</td><td class=l>四則・分数・正負の数・文字式</td><td>／8</td><td></td></tr>" for i in range(DAYS))
-    return f"""<div class="page cover">
-<div class=cv-top><div class=g>中学1年　数学</div><h1>冬休みの宿題</h1><div class=s>基本の計算トレーニング　10日分</div></div>
-<div class=cv-name>名前<span></span></div>
-<div class=cv-box>
+    """表紙（1ページ目）と記録のページ（2ページ目）。A3 に2ページずつ両面で印刷すると、16ページで4枚になる"""
+    rows = "".join(f"<tr><td>{i + 1}日目</td><td>月　　日</td><td class=l>{LV[i]}</td><td>／8</td><td></td><td></td></tr>" for i in range(DAYS))
+    p1 = f"""<div class="page cover">
+<div class=cv-top style="margin-top:40mm"><div class=g>中学1年　数学</div><h1 style="font-size:40pt">冬休みの宿題</h1>
+<div class=s>基本の計算トレーニング　10日分</div>
+<div class=s style="margin-top:6mm">四則計算 ・ 分数 ・ 正負の数 ・ 文字式</div></div>
+<div class=cv-name style="margin-top:30mm">名前<span></span></div>
+<div class=cv-box style="margin-top:22mm">
 <b>やり方</b><br>
 ① 1日1ページ。<b>プリントに直接</b>、途中の式も書いて計算する。<br>
-② 終わったら、<b>こたえ</b>を見て自分で丸つけをする。<br>
+② 終わったら、<b>うしろの「こたえ」</b>（途中の式つき）を見て、自分で丸つけをする。<br>
 ③ まちがえた問題は、正しい答えを<b>赤</b>で書いて、もう一度ときなおす。<br>
-④ 下の表に、やった日と点数を書く。（1〜3日目はやさしめ、だんだんレベルアップ）</div>
-<table class=cv-tbl><tr><th>日</th><th>やった日</th><th>内容</th><th>点数</th><th>丸つけ</th></tr>{rows}</table>
+④ 次のページの表に、やった日と点数を書く。<br>
+⑤ 1〜3日目はやさしめ。だんだんレベルアップするよ。</div>
 <div class=cv-foot>冬休みあけに、この宿題を持ってこよう。</div></div>"""
+    p2 = f"""<div class="page cover">{head("がんばり記録", "やった日・点数を書こう。丸つけ・ときなおしがすんだら ○ をつける", name=False)}
+<table class="cv-tbl rec"><tr><th>日</th><th>やった日</th><th>レベル</th><th>点数</th><th>丸つけ</th><th>ときなおし</th></tr>{rows}</table>
+<div class=cv-box style="margin-top:8mm"><b>まちがえやすかった問題メモ</b>（何日目の何番か・どこでまちがえたか）<div style="height:40mm"></div></div></div>"""
+    return p1 + p2
+
+
+LV = ["やさしめ"] * 3 + ["ふつう"] * 4 + ["少しむずかしい"] * 3
 
 
 def day_page(d, probs):
@@ -348,19 +359,54 @@ def day_page(d, probs):
             f"<div class=grid><div class=col>{''.join(cells[:4])}</div><div class=col>{''.join(cells[4:])}</div></div></div>")
 
 
-def ans_doc(days):
+ANS_CSS = """
+.ad { margin-top: 5mm; border: .8pt solid #888; border-radius: 2mm; padding: 1.5mm 3mm 2mm; }
+.ad .h { font-weight: 700; font-size: 11pt; border-bottom: .6pt solid #bbb; padding-bottom: 1mm; display: flex; justify-content: space-between; }
+.ad .h small { font-weight: 400; font-size: 8.5pt; color: #555; }
+.ag { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(4, auto); column-gap: 5mm; }
+.ai { font-size: 12pt; padding: 2.2mm 0; border-bottom: .4pt dotted #ccc; line-height: 1.5; font-family: 'Noto Serif CJK JP', serif; }
+.ai .no { font-family: 'Noto Sans CJK JP'; font-size: 10.5pt; margin-right: 1mm; }
+.ai .fin { color: #d0021b; font-weight: 700; }
+.ai .katex { font-size: 1em; }
+"""
+SPLIT = [range(0, 3), range(3, 6), range(6, 8), range(8, 10)]
+
+
+def solution(i, q, a):
+    """途中式（最後が答え）。答えが合っているかもたしかめる"""
+    import c1_steps as cs
+    if i >= 6:
+        var = "x" if "x" in q else "a"
+        st = cs.moji_steps(q, var)
+        assert st[-1] == a, (q, st, a)
+    else:
+        st = cs.num_steps(q)
+        assert st and cs.parse(st[-1]).v == cs.parse(a).v and st[-1] == cs.render(cs.parse(a)), (q, st, a)
+    return st
+
+
+def ans_pages(days):
     pages = []
-    for part in (range(0, 10),):
-        th = "".join(f"<th>{CIRC[i]} {LAB[i]}</th>" for i in range(8))
-        rows = "".join("<tr><td class=d>" + f"{d + 1}日目</td>" + "".join(f"<td>{fm(a)}</td>" for _, a in days[d]) + "</tr>" for d in part)
-        pages.append(f"<div class=page>{head('冬休みの宿題 こたえ', '1日目〜10日目　（まちがえた問題は、正しい答えを赤で書いて、もう一度とこう）', name=False)}"
-                     f"<table class=at><tr><th></th>{th}</tr>{rows}</table></div>")
-    return f"<html><head><meta charset=utf-8><style>{CSS + EXTRA}</style></head><body>{''.join(pages)}</body></html>"
+    for pi, part in enumerate(SPLIT):
+        blocks = ""
+        for d in part:
+            items = ""
+            for i, (q, a) in enumerate(days[d]):
+                st = solution(i, q, a)
+                mid = "".join(f"{fm('=' + t)}" for t in st[:-1])
+                items += (f"<div class=ai><span class=no>{CIRC[i]}</span>{fm(q)}{mid}"
+                          f"<span class=fin>{fm('=' + st[-1])}</span></div>")
+            blocks += f"<div class=ad><div class=h>{d + 1}日目<small>{TIPS[d]}</small></div><div class=ag>{items}</div></div>"
+        sub = f"{part[0] + 1}日目〜{part[-1] + 1}日目（{pi + 1}/{len(SPLIT)}）　まちがえた問題は、正しい答えを赤で書いて、もう一度とこう"
+        pages.append(f"<div class=page>{head('冬休みの宿題　こたえ', sub, name=False)}{blocks}</div>")
+    return pages
 
 
 if __name__ == "__main__":
     days = make()
     for d, probs in enumerate(days):
         print(d + 1, " | ".join(f"{q} = {a}" for q, a in probs))
-    prob = f"<html><head><meta charset=utf-8><style>{CSS + EXTRA}</style></head><body>{cover(days)}{''.join(day_page(d, p) for d, p in enumerate(days))}</body></html>"
-    write_pdfs([(prob, f"{NAME}.pdf"), (ans_doc(days), f"{NAME}_ans.pdf")])
+    ans = "".join(ans_pages(days))
+    style = f"<style>{CSS + EXTRA + ANS_CSS}</style>"
+    prob = f"<html><head><meta charset=utf-8>{style}</head><body>{cover(days)}{''.join(day_page(d, p) for d, p in enumerate(days))}{ans}</body></html>"
+    write_pdfs([(prob, f"{NAME}.pdf"), (f"<html><head><meta charset=utf-8>{style}</head><body>{ans}</body></html>", f"{NAME}_ans.pdf")])
