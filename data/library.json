@@ -1194,6 +1194,38 @@
    "pages": 4,
    "note": "問題のファイルの13〜16ページと同じもの",
    "ans": true
+  },
+  {
+   "file": "c1_fukushuu_houteishiki.pdf",
+   "step": "c1mix-fukushuu",
+   "title": "中1の復習（方程式まで）",
+   "pages": 4,
+   "note": "A4 4ページ・各8問。その1 正負の数／その2 文字式／その3 方程式の基本／その4 いろいろな方程式（答えが分数・( )・分数のある方程式・文章題2問）",
+   "ans": false
+  },
+  {
+   "file": "c1_fukushuu_houteishiki_ans.pdf",
+   "step": "c1mix-fukushuu",
+   "title": "中1の復習（方程式まで）（こたえ）",
+   "pages": 2,
+   "note": "こたえは別紙の一覧（問題・途中式・答え）。その1 正負の数／その2 文字式／その3 方程式の基本／その4 いろいろな方程式（答えが分数・( )・分数のある方程式・文章題2問）",
+   "ans": true
+  },
+  {
+   "file": "c1_fukushuu_mojishiki.pdf",
+   "step": "c1mix-fukushuu",
+   "title": "中1の復習（文字式まで）",
+   "pages": 4,
+   "note": "A4 4ページ・各8問。その1 四則と分数の計算／その2 正負の数／その3 文字式の表し方と式の値／その4 文字式の計算",
+   "ans": false
+  },
+  {
+   "file": "c1_fukushuu_mojishiki_ans.pdf",
+   "step": "c1mix-fukushuu",
+   "title": "中1の復習（文字式まで）（こたえ）",
+   "pages": 2,
+   "note": "こたえは別紙の一覧（問題・途中式・答え）。その1 四則と分数の計算／その2 正負の数／その3 文字式の表し方と式の値／その4 文字式の計算",
+   "ans": true
   }
  ]
 }
