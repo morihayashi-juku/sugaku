@@ -14,7 +14,7 @@ from fractions import Fraction as Fr
 import sympy as sp
 
 from heimen_kihon import EXTRA as H_EXTRA, ANS as H_ANS, fpage, hk
-from mathlib import fm, problem_doc, write_pdfs
+from mathlib import CIRC, answer_doc, fm, problem_doc, write_pdfs
 
 TITLE = "中1の復習"
 NAME = "c1_fukushuu_1"
@@ -102,5 +102,35 @@ def build(answer):
     return html.replace("</head>", css + "</head>").replace("</body>", p4 + "</body>")
 
 
+def answer_sheet():
+    """こたえは別紙（12/24 先生の希望「答えは別で」）：問題・途中式・答えの一覧"""
+    fills = calc_fills(P1) + calc_fills(P2) + p3_fills()
+    secs, n = [], 0
+    for sec in SECS:
+        rows = []
+        for q in sec["probs"]:
+            work, final = fills[n]
+            ws = [w for w in work.split("<br>") if w]
+            if n >= 20:   # 方程式は →（式を変形）でつなぐ
+                st = "".join(f"<span class=hint>→</span><span class=st>{w}</span>" for w in ws)
+            else:
+                st = "".join(f"<span class=st>{w}</span>" for w in ws)
+            rows.append(f"<div class=a><div class=row>{CIRC[n]}&nbsp;{fm(q)}&nbsp;{st}<span class=hint>→</span>"
+                        f"<span class=res>{final}</span></div></div>")
+            n += 1
+        secs.append({"label": f"{sec['label']}　{sec['sub']}", "rows": rows})
+    rows = []
+    for p in P4:
+        rows.append(f"<div class=a><div style='font-family:Noto Sans CJK JP;font-size:9.5pt'>{CIRC[n]} {p['q']}</div>"
+                    f"<div class=w4>{p['work']}</div><div class=row><span class=res>{p['al']}</span></div></div>")
+        n += 1
+    secs.append({"label": "その4　比例と反比例（式 → 聞かれているもの → わかっていること → 代入）", "rows": rows})
+    html = answer_doc(TITLE, secs, pages=[3])
+    css = ("<style>.a .st{color:#111;margin-right:2mm}.a .res{color:#d0021b}.a .res .hv{visibility:visible}"
+           ".w4{font-size:10pt;color:#333;line-height:1.7;margin:1mm 0 0 5mm}.w4 .katex{font-size:1em}"
+           ".agrid .sec{margin-top:2mm}.a{padding:1.4mm 0}</style>")
+    return html.replace("</head>", css + "</head>")
+
+
 if __name__ == "__main__":
-    write_pdfs([(build(False), f"{NAME}.pdf"), (build(True), f"{NAME}_ans.pdf")])
+    write_pdfs([(build(False), f"{NAME}.pdf"), (answer_sheet(), f"{NAME}_ans.pdf")])
