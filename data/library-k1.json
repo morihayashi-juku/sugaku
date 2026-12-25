@@ -786,6 +786,21 @@
    "ans": true
   },
   {
+   "file": "k1_keiryou_zukei_2s.pdf",
+   "step": "k1-fukushuu-review",
+   "title": "三角比・図形の性質の復習（12問）",
+   "pages": 4,
+   "note": "A4 4ページ。「三角比・図形の性質の復習」（24問）から12問を選んで、書くところを広くした版（三角比4・正弦余弦定理と面積4・三角形2・円2）"
+  },
+  {
+   "file": "k1_keiryou_zukei_2s_ans.pdf",
+   "step": "k1-fukushuu-review",
+   "title": "三角比・図形の性質の復習（12問） こたえ",
+   "pages": 4,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
+  },
+  {
    "file": "k1_sankakuhi_kihon_1.pdf",
    "step": "k1-fukushuu-review",
    "title": "三角比の復習（基本からていねいに）",

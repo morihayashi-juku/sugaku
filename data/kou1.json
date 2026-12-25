@@ -519,7 +519,7 @@
   {
    "id": "13",
    "label": "⑬",
-   "title": "三角比の復習／三角比・図形の性質の復習",
+   "title": "三角比・図形の性質の復習（12問）",
    "steps": [
     "k1-keiryou-teiri",
     "k1-zukei-sankaku",
@@ -534,10 +534,7 @@
      "label": "金曜 12/25（授業）",
      "items": [
       {
-       "file": "k1_sankakuhi_kihon_1.pdf"
-      },
-      {
-       "file": "k1_keiryou_zukei_2.pdf"
+       "file": "k1_keiryou_zukei_2s.pdf"
       }
      ]
     },
@@ -547,10 +544,7 @@
      "label": "金曜 12/25 のこたえ（先生用）",
      "items": [
       {
-       "file": "k1_sankakuhi_kihon_1_ans.pdf"
-      },
-      {
-       "file": "k1_keiryou_zukei_2_ans.pdf"
+       "file": "k1_keiryou_zukei_2s_ans.pdf"
       }
      ]
     }
@@ -559,6 +553,6 @@
  ],
  "now": {
   "step": "k1-fukushuu-review",
-  "text": "三角比の復習（基本からていねいに）"
+  "text": "三角比・図形の性質の復習（12問）"
  }
 }
