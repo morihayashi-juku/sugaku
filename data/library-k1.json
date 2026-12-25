@@ -784,6 +784,21 @@
    "pages": 4,
    "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
    "ans": true
+  },
+  {
+   "file": "k1_sankakuhi_kihon_1.pdf",
+   "step": "k1-fukushuu-review",
+   "title": "三角比の復習（基本からていねいに）",
+   "pages": 6,
+   "note": "A4 6ページ（①直角三角形の三角比／②鈍角の三角比／③相互関係／④正弦定理／⑤余弦定理／⑥面積とまとめ）。各ページ ポイント → 例題 → 穴うめと練習6問。1ページだけでも使える"
+  },
+  {
+   "file": "k1_sankakuhi_kihon_1_ans.pdf",
+   "step": "k1-fukushuu-review",
+   "title": "三角比の復習（基本からていねいに） こたえ",
+   "pages": 6,
+   "note": "問題プリントに赤字で答えと途中式を書きこんだもの",
+   "ans": true
   }
  ]
 }
